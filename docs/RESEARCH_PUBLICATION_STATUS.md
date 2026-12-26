@@ -1,22 +1,22 @@
 # Research publication status
 
-Date: 2026-12-26. This file records the state after E267. It does not contain the v0.8 archive digest.
+Date: 2026-12-26. This file records the state after E268. It does not contain the v0.9 archive digest.
 
 ## Implemented and tested
 
-The package is `aia_research` 0.1.0. `python -m pytest` after the E267 pin: 165 passed in 11.70s. The E266 checkpoint remains 160 passed in 11.09s. The E265 checkpoint remains 154 passed in 10.28s. The E264 checkpoint remains 150 passed in 10.11s. The E263 checkpoint remains 142 passed in 11.53s. E232 through E267 have result files. None of those experiments is accepted as architecture.
+The package is `aia_research` 0.1.0. `python -m pytest` after the E268 pin: 170 passed in 9.11s. The E267 checkpoint remains 165 passed in 11.70s. The E266 checkpoint remains 160 passed in 11.09s. The E265 checkpoint remains 154 passed in 10.28s. The E264 checkpoint remains 150 passed in 10.11s. The E263 checkpoint remains 142 passed in 11.53s. E232 through E268 have result files. None of those experiments is accepted as architecture.
 
-E267 result SHA-256 is `1dfc08ca488f6f94a158ba6e889370e439bf7580d18f04d9dc332bfec4a602e8`. The full controller completed this bench and the matched ablations did not. The architecture is not accepted. E266 result SHA-256 remains `68ad4fc7b631806a4c8fcbbc5f313f49615b2d61f298c6eaeff91be30a39d675`. The accepted abstraction did not improve later acquisition over fresh synthesis. E265 result SHA-256 remains `4e5625e3eea79f24deb043ab644b5794e629ab1fde259b33f2cfa7679334fa95`. E264 result SHA-256 remains `0a9c51031c778d72ae9a5b565ef013334d9ea0978469c09490f77d9df9c2ab38`. E263 result SHA-256 remains `ebbd81e78e589c32524c46d524cce74ad26e1afd16769daad9b5984d9e950a9f`. E262 result SHA-256 remains `789ad550ba6e474128abedc8673da4d4b31697a975f23fc3740ccbc848a0a55b`.
+E268 result SHA-256 is `c1956cf40038e5ad61e7747a01c0ab54f788508d2b3c7e71ceb7e23808704e3e`. Descriptor retrieval transferred the stored counts. Contextual construction solved more scored problems than fresh and is not an improvement under the preregistered rule, because the lying request was applied. The architecture is not accepted. E267 result SHA-256 remains `1dfc08ca488f6f94a158ba6e889370e439bf7580d18f04d9dc332bfec4a602e8`. The full controller completed that bench and the matched ablations did not. E266 result SHA-256 remains `68ad4fc7b631806a4c8fcbbc5f313f49615b2d61f298c6eaeff91be30a39d675`. The accepted abstraction did not improve later acquisition over fresh synthesis. E265 result SHA-256 remains `4e5625e3eea79f24deb043ab644b5794e629ab1fde259b33f2cfa7679334fa95`. E264 result SHA-256 remains `0a9c51031c778d72ae9a5b565ef013334d9ea0978469c09490f77d9df9c2ab38`. E263 result SHA-256 remains `ebbd81e78e589c32524c46d524cce74ad26e1afd16769daad9b5984d9e950a9f`. E262 result SHA-256 remains `789ad550ba6e474128abedc8673da4d4b31697a975f23fc3740ccbc848a0a55b`.
 
-Architecture Alpha is a separate prototype. The E267 comparison is not an accepted architecture.
+Architecture Alpha is a separate prototype. The E268 comparison is not an accepted architecture.
 
 ## Archived locally
 
-v0.5 remains SHA-256 `09d7ac7a99ff4c912154e10eb19af6248f50ab72e1e1d1c4f31ae5c3c227dba6`. v0.4 remains SHA-256 `d213570fdea2d07c1fc7fc9b8d8a3090da41532c8c8c013c90f4b22f796c8ad3`. v0.3 remains SHA-256 `b16bcb13351e88cda3310c81e9eef88f0044bbb2063e155a01c373a19d568a6d`. v0.2 and v0.1 are unchanged. v0.6 remains the published E265 archive. v0.7 remains the published E266 archive. Its digest is in `docs/RELEASE_INDEX.md` and was not written back into D-045, the v0.7 notes, or the v0.7 manifest. v0.8 is built by `packaging/make_research_record_v08.py` after this file. Its digest is the sibling `.sha256` file.
+v0.5 remains SHA-256 `09d7ac7a99ff4c912154e10eb19af6248f50ab72e1e1d1c4f31ae5c3c227dba6`. v0.4 remains SHA-256 `d213570fdea2d07c1fc7fc9b8d8a3090da41532c8c8c013c90f4b22f796c8ad3`. v0.3 remains SHA-256 `b16bcb13351e88cda3310c81e9eef88f0044bbb2063e155a01c373a19d568a6d`. v0.2 and v0.1 are unchanged. v0.6 remains the published E265 archive. v0.7 remains the published E266 archive. Its digest is in `docs/RELEASE_INDEX.md` and was not written back into D-045, the v0.7 notes, or the v0.7 manifest. v0.8 remains the published E267 archive, SHA-256 `db9cb13fba5cefa1048747decd00a2288851475267385a840149ac90d4feb880`. That digest is in `docs/RELEASE_INDEX.md` and was not written back into D-047, the v0.8 notes, or the v0.8 manifest. v0.9 is built by `packaging/make_research_record_v09.py` after this file. Its digest is the sibling `.sha256` file.
 
 ## Published
 
-The public repository is https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture. Commit `d62281e62b7b1578d1f8b05953b702be48676685` is the reviewed source through E264. Commit `eb2d0174352039cd41f2ca067a28002cf3ea88c7` records E265. Commit `16067a57b88104b8ae54f47ced8ac4f5047a31b0` records E266. Releases `v0.5`, `v0.6`, and `v0.7` carry those archives. No license file is present. Hugging Face and Kaggle were not given a new upload. The E267 commit and `v0.8` release follow this file.
+The public repository is https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture. Commit `d62281e62b7b1578d1f8b05953b702be48676685` is the reviewed source through E264. Commit `eb2d0174352039cd41f2ca067a28002cf3ea88c7` records E265. Commit `16067a57b88104b8ae54f47ced8ac4f5047a31b0` records E266. Commit `a29290dc1f777665694ba055fda7a3a979434767` records E267. Releases `v0.5`, `v0.6`, `v0.7`, and `v0.8` carry those archives. No license file is present. Hugging Face and Kaggle were not given a new upload. The E268 commit and `v0.9` release follow this file.
 
 ## Decided
 

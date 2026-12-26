@@ -82,6 +82,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `integrated-round` writes E267 once. One controller coordinates a task state, a checkpoint episode, gate-keyed procedure retrieval, the existing constructor, held-out approval, and a six-step trace. Four arms differ by persistence scope, whether construction stays available, and whether episodes are stored. On this bench the full arm completed every scored problem and the ablations did not. Nothing is installed. D-047 records the run. The three loops remain a scaffold.
 
+`transfer-round` writes E268 once. A descriptor records the schema, direction, and pivot of an approved program. Exact-key retrieval still reads the context name. Contextual retrieval matches the descriptor. Construction still reads training rows only. On stream 268 the descriptor match transferred the stored counts, and the same match applied a lying request. That incorrect application keeps the largest scored count from counting as an improvement over fresh. A separate block compares the frozen E267 controller with a fixed count schedule and is not part of the retrieval score. Nothing is installed. D-049 records the run. The three loops remain a scaffold.
+
 ## Not changed
 
 - Interface schema files.
