@@ -76,6 +76,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `constructive-round` writes E264 once. The candidate searches a finite fold class with training rows only, inside the same 4-trial budget. The count family is outside the closed grammar. The search did not acquire it. Nothing is installed. D-041 records the run. The three loops remain a scaffold.
 
+`adaptive-round` writes E265 once. Three strategies share the same setup and then receive four incremental trials. Historical trials stay in the ledger and do not raise the declared cap. Example-driven synthesis acquires the count more often than the original allocation or a four-program fold draw. The threshold grammar is not installed. D-043 records the run. The three loops remain a scaffold.
+
 ## Not changed
 
 - Interface schema files.

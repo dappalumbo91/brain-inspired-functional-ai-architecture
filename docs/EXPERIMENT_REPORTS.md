@@ -948,6 +948,22 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Reading.** The closed constructor cannot express this family, and a uniform draw of two programs from a class of 96 did not find the one that does. That is a search-budget result. It is not a biological mechanism and it is not an accepted architecture.
 
+## E265 — adaptive program construction
+
+**Status.** One run. Not accepted. Not installed. E264 was not modified. Result SHA-256 `4e5625e3eea79f24deb043ab644b5794e629ab1fde259b33f2cfa7679334fa95`, 258553 bytes. A second `adaptive-round` refuses. The first attempt aborted before writing because a budget-exhausted report had no `stopped` field. The comparison rule was not changed.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-042 asked whether a different construction strategy can discover the same count inside four incremental trials. Historical setup trials are recorded separately and are not charged to one arm only. The declared cap stays 4.
+
+**Result.** All 20 replicates were identifiable. Held-out acquisition was 1 of 20 for original allocation, 2 of 20 for targeted fold search, and 20 of 20 for example-driven synthesis. Retention and longer sequences matched those counts. The related negative count was acquired on 0, 0, and 11 of 20. Original allocation used all four incremental trials on every replicate, so the related task was `budget_exhaustion` on 20 of 20. Targeted fold search acquired the count only when the target was among the four examined programs. Example-driven synthesis read training rows only, emitted four threshold programs, and retained `threshold:count:gt:0` on 18 replicates and `threshold:count:gt:0.25` on 2. Those two predicates agree on this alphabet. The related misses were 4 replicates with no incremental trial left and 5 replicates whose direction probe chose `gt`.
+
+**What did not fail.** Every arm kept `range`, `min`, and the first affine relationship on 20 of 20. Historical constructor trials were 2. No arm spent more than 4 incremental trials. Wall time was 0.058 seconds. Process time was 0.0625 seconds. Resident memory of the whole process was 219,774,976 bytes. No GPU library was loaded.
+
+**Abstraction.** The count schema was selected for both tasks. It was not installed. The grammar supplied iteration, predicate evaluation, conditional execution, and accumulation. No retained program composed `range` or `min`.
+
+**Reading.** Example-driven synthesis made better use of the four-trial cap on this family. That is a search comparison. It is not an accepted architecture and it is not general intelligence.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.
