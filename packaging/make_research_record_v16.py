@@ -1,0 +1,281 @@
+"""Build the v1.6 research-record zip. Do not overwrite v0.1 through v1.5."""
+
+from __future__ import annotations
+
+import hashlib
+import re
+import shutil
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ARCHIVE_NAME = "Brain_Inspired_Research_Record_v1.6.zip"
+FORBIDDEN = {
+    "Brain_Inspired_Implementation_Milestone_v0.1.zip",
+    "Brain_Inspired_Research_Record_v0.2.zip",
+    "Brain_Inspired_Research_Record_v0.3.zip",
+    "Brain_Inspired_Research_Record_v0.4.zip",
+    "Brain_Inspired_Research_Record_v0.5.zip",
+    "Brain_Inspired_Research_Record_v0.6.zip",
+    "Brain_Inspired_Research_Record_v0.7.zip",
+    "Brain_Inspired_Research_Record_v0.8.zip",
+    "Brain_Inspired_Research_Record_v0.9.zip",
+    "Brain_Inspired_Research_Record_v1.0.zip",
+    "Brain_Inspired_Research_Record_v1.1.zip",
+    "Brain_Inspired_Research_Record_v1.2.zip",
+    "Brain_Inspired_Research_Record_v1.3.zip",
+    "Brain_Inspired_Research_Record_v1.4.zip",
+    "Brain_Inspired_Research_Record_v1.5.zip",
+}
+CLOSED = {
+    "Brain_Inspired_Research_Record_v1.5.zip": "9589eccaeabca1f98e1a0f3fc087b9563d419182df66d8fd93a6072d0242d890",
+    "Brain_Inspired_Research_Record_v1.4.zip": "7b333148c973e8776cc7d4a007c3f0580122f34ba96575e76e012ffc20b1f248",
+    "Brain_Inspired_Research_Record_v1.3.zip": "f814e80f62f8747044078507d309b043a0d83519d47da01fca402637e2b82d68",
+    "Brain_Inspired_Research_Record_v1.2.zip": "27b31a9fbf8de86158218a81209059fb3a3ffbea8eff32863afbb3047459c982",
+    "Brain_Inspired_Research_Record_v1.1.zip": "8437a1207d2779070f10fb44bbaf7ff5dffb10f72126f6a1b51dfd6b9a99c9b8",
+    "Brain_Inspired_Research_Record_v1.0.zip": "38c465ccf14a5dc3570691220ea5f4db8af1f3b5c4b87e74487e9cc51f562c8d",
+    "Brain_Inspired_Research_Record_v0.9.zip": "2ff35d13b96a6fd4a7a98b7e7af64dde7f207fc14b287cf74c08297b4646a987",
+    "Brain_Inspired_Research_Record_v0.8.zip": "db9cb13fba5cefa1048747decd00a2288851475267385a840149ac90d4feb880",
+    "Brain_Inspired_Research_Record_v0.7.zip": "c297424d0c5bf9770d63d2e4e7c5dd7d29ada52aac1594243d9e9afc11f801aa",
+    "Brain_Inspired_Research_Record_v0.6.zip": "242f7ed53e61bfce83744842bc55b642b0cbaacd1b9f4fe49506d9c3c5a7fe73",
+    "Brain_Inspired_Research_Record_v0.5.zip": "09d7ac7a99ff4c912154e10eb19af6248f50ab72e1e1d1c4f31ae5c3c227dba6",
+    "Brain_Inspired_Research_Record_v0.4.zip": "d213570fdea2d07c1fc7fc9b8d8a3090da41532c8c8c013c90f4b22f796c8ad3",
+    "Brain_Inspired_Research_Record_v0.3.zip": "b16bcb13351e88cda3310c81e9eef88f0044bbb2063e155a01c373a19d568a6d",
+    "Brain_Inspired_Research_Record_v0.2.zip": "066eb51b5d10aacd8101f78f51447944232a063c0d739ebebbcfa53dc7ea717a",
+    "Brain_Inspired_Implementation_Milestone_v0.1.zip": "ff24c6cc0e7d84760e83dfb967060f2dd837bbd82536b5c81a8ab6b25fdf9934",
+}
+REDACTED_MEMBERS = {
+    "experiments/E225/result.json": "39f1f683ed20d32630bbd9b21c09a0f87f92020b1a9b2f193cba40e5f8fc4b23",
+    "experiments/E228/workbook_audit.json": "907c9d5347cffa8000a7a95a402789565e5a443aa24d47e52d25fe9f0ced0b75",
+}
+ORIGINAL_MEMBERS = {
+    "experiments/E225/result.json": "a6b207bb961f473e8095f0d8b16973204db021a914796fa6461ade7323f23be8",
+    "experiments/E228/workbook_audit.json": "ac64bccc3dbbbcb8a016c60effe31a2f8befc6f9888b7a3f9a8e46f85cc2c691",
+}
+E264_SHA = "0a9c51031c778d72ae9a5b565ef013334d9ea0978469c09490f77d9df9c2ab38"
+E265_SHA = "4e5625e3eea79f24deb043ab644b5794e629ab1fde259b33f2cfa7679334fa95"
+E266_SHA = "68ad4fc7b631806a4c8fcbbc5f313f49615b2d61f298c6eaeff91be30a39d675"
+E267_SHA = "1dfc08ca488f6f94a158ba6e889370e439bf7580d18f04d9dc332bfec4a602e8"
+E268_SHA = "c1956cf40038e5ad61e7747a01c0ab54f788508d2b3c7e71ceb7e23808704e3e"
+E269_SHA = "c0b8fae636b30fc0b31fc27406a95973177abb4d70c35e7373e8eb2f60a4cf0b"
+E270_SHA = "ff45de7bd607607fb4c711d4b72b1948d95b5176961e52b2671d3b43b3d3c3fb"
+E271_SHA = "a483a1cada22eb625147b63029f62c50c7d1af0c1594f00cc47e441239b54fab"
+E272_SHA = "85a567cb78ea0253a10a3535bb3ca0b2e6885f698e94436a2c096baf3d8c2123"
+E273_SHA = "ace3f23195cb12b31506250229478db9d304fc145f001432f5262e44c90eb4e5"
+E274_SHA = "d61fdda64a14367d66b864ee293bd9488656f4f5768012d6f688d785dba545af"
+V15_SHA = "9589eccaeabca1f98e1a0f3fc087b9563d419182df66d8fd93a6072d0242d890"
+V14_SHA = "7b333148c973e8776cc7d4a007c3f0580122f34ba96575e76e012ffc20b1f248"
+SKIP_DIR_PARTS = {".venv", "__pycache__", ".pytest_cache", ".git", "raw", "staging"}
+SKIP_RELATIVE = {
+    "reports/host_inventory.json",
+    "reports/experiment_outputs.json",
+    "experiments/D04/overview_text_sample.json",
+}
+SKIP_PREFIXES = ("logs/",)
+SKIP_SUFFIXES = {
+    ".pyc",
+    ".part",
+    ".sqlite",
+    ".sqlite-journal",
+    ".aux",
+    ".log",
+    ".out",
+    ".toc",
+    ".bbl",
+    ".blg",
+    ".fls",
+    ".fdb_latexmk",
+    ".synctex.gz",
+}
+TOKEN_PATTERN = re.compile(
+    rb"(ghp_[A-Za-z0-9]{20,}|gho_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|hf_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16})"
+)
+
+
+def _leak_needles() -> tuple[bytes, ...]:
+    user = "Users"
+    home = "damia"
+    return (
+        ("C:\\" + user + "\\").encode(),
+        ("C:/" + user + "/").encode(),
+        ("/" + user + "/" + home).encode(),
+        ("C:\\\\" + user + "\\\\").encode(),
+    )
+
+
+def include(path: Path) -> bool:
+    relative = path.relative_to(ROOT).as_posix()
+    parts = set(path.relative_to(ROOT).parts)
+    if parts & SKIP_DIR_PARTS:
+        return False
+    if relative.startswith(SKIP_PREFIXES) or relative in SKIP_RELATIVE:
+        return False
+    if path.suffix in SKIP_SUFFIXES or path.name.endswith(".synctex.gz"):
+        return False
+    if "packaging/out/" in relative or path.name in FORBIDDEN or path.name == ARCHIVE_NAME:
+        return False
+    return path.is_file()
+
+
+def _sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _require_closed_archives() -> None:
+    for name, digest in CLOSED.items():
+        for path in (ROOT / "packaging" / "out" / name, ROOT.parent / name):
+            if not path.exists():
+                raise SystemExit(f"missing closed archive {path.name}")
+            if _sha(path) != digest:
+                raise SystemExit(f"closed archive changed {path.name}")
+
+
+def _payload_for(path: Path) -> bytes:
+    relative = path.relative_to(ROOT).as_posix()
+    if relative in REDACTED_MEMBERS:
+        original = _sha(path)
+        if original != ORIGINAL_MEMBERS[relative]:
+            raise SystemExit(f"original experiment bytes changed {relative}")
+        redacted_path = ROOT / "packaging" / "public_export" / relative
+        payload = redacted_path.read_bytes()
+        if hashlib.sha256(payload).hexdigest() != REDACTED_MEMBERS[relative]:
+            raise SystemExit(f"redacted export changed {relative}")
+        return payload
+    return path.read_bytes()
+
+
+def main() -> None:
+    if ARCHIVE_NAME in FORBIDDEN:
+        raise SystemExit("refusing to overwrite a closed archive")
+    manifest = ROOT / "docs" / "RELEASE_MANIFEST_v1.6.md"
+    if not manifest.exists():
+        raise SystemExit("v1.6 manifest must exist before the zip is built")
+    for required in (
+        "LICENSE",
+        "NOTICE",
+        "LICENSING.md",
+        "paper/LICENSE",
+        "paper/main.tex",
+        "paper/main.pdf",
+        "docs/ZENODO_PREPARATION.md",
+    ):
+        if not (ROOT / required).is_file():
+            raise SystemExit(f"required member missing {required}")
+    if not (ROOT / "experiments" / "E273" / "result.json").is_file():
+        raise SystemExit("E273 result must exist before the v1.6 zip is built")
+    if _sha(ROOT / "experiments" / "E273" / "result.json") != E273_SHA:
+        raise SystemExit("E273 result hash changed before packaging")
+    if not (ROOT / "experiments" / "E274" / "result.json").is_file():
+        raise SystemExit("E274 result must exist before the v1.6 zip is built")
+    if _sha(ROOT / "experiments" / "E274" / "result.json") != E274_SHA:
+        raise SystemExit("E274 result hash changed before packaging")
+    _require_closed_archives()
+    out_dir = ROOT / "packaging" / "out"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    bundle = out_dir / ARCHIVE_NAME
+    if bundle.exists() or (ROOT.parent / bundle.name).exists():
+        raise SystemExit("v1.6 archive already exists")
+    files = [path for path in ROOT.rglob("*") if include(path)]
+    leaks = []
+    payloads: list[tuple[str, bytes]] = []
+    for path in sorted(files):
+        payload = _payload_for(path)
+        relative = path.relative_to(ROOT).as_posix()
+        if any(needle in payload for needle in _leak_needles()) or TOKEN_PATTERN.search(payload):
+            leaks.append(relative)
+        else:
+            payloads.append((relative, payload))
+    if leaks:
+        raise SystemExit("refusing to package files with local paths or token markers: " + ", ".join(leaks))
+    manifest_lines = []
+    with zipfile.ZipFile(bundle, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        for relative, payload in payloads:
+            digest = hashlib.sha256(payload).hexdigest()
+            manifest_lines.append(f"{digest}  {relative}")
+            archive.writestr(relative, payload)
+        archive.writestr("SHA256SUMS.txt", "\n".join(manifest_lines) + "\n")
+    with zipfile.ZipFile(bundle) as archive:
+        bad = archive.testzip()
+        if bad:
+            raise SystemExit(f"corrupt member {bad}")
+        names = set(archive.namelist())
+        if "docs/RELEASE_MANIFEST_v1.6.md" not in names:
+            raise SystemExit("release manifest missing from the archive")
+        for required in (
+            "LICENSE",
+            "paper/main.tex",
+            "paper/main.pdf",
+            "experiments/E264/result.json",
+            "experiments/E265/result.json",
+            "experiments/E266/result.json",
+            "experiments/E267/result.json",
+            "experiments/E268/result.json",
+            "experiments/E269/result.json",
+            "experiments/E270/result.json",
+            "experiments/E271/result.json",
+            "experiments/E272/result.json",
+            "experiments/E273/result.json",
+            "experiments/E274/result.json",
+        ):
+            if required not in names:
+                raise SystemExit(f"{required} missing from the archive")
+        pinned = {
+            "experiments/E264/result.json": E264_SHA,
+            "experiments/E265/result.json": E265_SHA,
+            "experiments/E266/result.json": E266_SHA,
+            "experiments/E267/result.json": E267_SHA,
+            "experiments/E268/result.json": E268_SHA,
+            "experiments/E269/result.json": E269_SHA,
+            "experiments/E270/result.json": E270_SHA,
+            "experiments/E271/result.json": E271_SHA,
+            "experiments/E272/result.json": E272_SHA,
+            "experiments/E273/result.json": E273_SHA,
+            "experiments/E274/result.json": E274_SHA,
+        }
+        for relative, digest in pinned.items():
+            if hashlib.sha256(archive.read(relative)).hexdigest() != digest:
+                raise SystemExit(f"{relative} member hash changed")
+        for relative, digest in REDACTED_MEMBERS.items():
+            if hashlib.sha256(archive.read(relative)).hexdigest() != digest:
+                raise SystemExit(f"redacted member mismatch {relative}")
+        if any(name in names for name in FORBIDDEN):
+            raise SystemExit("closed archive was nested in v1.6")
+        if V15_SHA.encode() not in archive.read("docs/RELEASE_INDEX.md"):
+            raise SystemExit("v1.5 digest missing from the release index")
+        if V14_SHA.encode() not in archive.read("docs/RELEASE_INDEX.md"):
+            raise SystemExit("v1.4 digest missing from the release index")
+        for info in archive.infolist():
+            if info.filename == "SHA256SUMS.txt":
+                continue
+            actual = hashlib.sha256(archive.read(info)).hexdigest()
+            expected = next(line.split("  ", 1)[0] for line in manifest_lines if line.endswith("  " + info.filename))
+            if actual != expected:
+                raise SystemExit(f"checksum mismatch {info.filename}")
+    for relative, digest in ORIGINAL_MEMBERS.items():
+        if _sha(ROOT / relative) != digest:
+            raise SystemExit(f"original file changed after packaging {relative}")
+    digest = _sha(bundle)
+    with zipfile.ZipFile(bundle) as archive:
+        needle = digest.encode()
+        for info in archive.infolist():
+            if needle in archive.read(info):
+                bundle.unlink()
+                raise SystemExit(f"archive digest was inserted into {info.filename}")
+    (out_dir / "Brain_Inspired_Research_Record_v1.6.sha256").write_text(
+        f"{digest}  {bundle.name}\n",
+        encoding="utf-8",
+    )
+    sibling = ROOT.parent / bundle.name
+    shutil.copyfile(bundle, sibling)
+    (ROOT.parent / "Brain_Inspired_Research_Record_v1.6.sha256").write_text(
+        f"{digest}  {bundle.name}\n",
+        encoding="utf-8",
+    )
+    _require_closed_archives()
+    if _sha(sibling) != digest:
+        raise SystemExit("sibling copy does not match the build")
+    print(f"members={len(manifest_lines)} bytes={bundle.stat().st_size} sha256={digest}")
+
+
+if __name__ == "__main__":
+    main()

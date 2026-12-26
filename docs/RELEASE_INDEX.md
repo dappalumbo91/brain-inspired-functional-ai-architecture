@@ -93,4 +93,14 @@ This index records archive digests that were not inserted into the historical de
 
 ## v1.5
 
-v1.5 is built after this index. Its digest is the sibling `Brain_Inspired_Research_Record_v1.5.sha256` file and the GitHub release body. Inserting that digest into this index, into D-060, or into `docs/RELEASE_MANIFEST_v1.5.md` before the zip closes would change the digest. The E273 comparison is commit `52cedd608ef31fcda79bd123a27c68629fb91a59`. v1.5 records that comparison and the manuscript through E273. It does not rebuild v1.4.
+- Commit: `eceac7520b400fb9941c9afa7a6efaa3687bbbec`
+- Experiment commit: `52cedd608ef31fcda79bd123a27c68629fb91a59`
+- Archive: `Brain_Inspired_Research_Record_v1.5.zip`
+- SHA-256: `9589eccaeabca1f98e1a0f3fc087b9563d419182df66d8fd93a6072d0242d890`
+- Size: 1773402 bytes. Zip entries: 291.
+- Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v1.5
+- This digest was not incorporated into D-060, `docs/RELEASE_NOTES_v1.5.md`, `docs/RELEASE_MANIFEST_v1.5.md`, or the release index that the v1.5 zip contains. Those files stay as published. The archive records E273 and the manuscript through E273. It does not rebuild v1.4. The sidecar asset digest is `c5f677c52573a565e9abdce7e426d4cb6de51308ff4c5991fc4544e67e5c14d7` and hashes the sidecar text.
+
+## v1.6
+
+v1.6 is built after this index. Its digest is the sibling `Brain_Inspired_Research_Record_v1.6.sha256` file and the GitHub release body. Inserting that digest into this index, into D-062, or into `docs/RELEASE_MANIFEST_v1.6.md` before the zip closes would change the digest. The E274 comparison is commit `e1f7b0d2f227307aebd84fd4cd90364fec838eb4`. v1.6 records that comparison and the manuscript through E274. It does not rebuild v1.5.
