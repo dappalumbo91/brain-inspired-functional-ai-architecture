@@ -80,6 +80,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `abstraction-round` writes E266 once. Four arms share the setup. Each later task has its own four trials, declared in advance as at most 24 incremental executions. One anti-unification step may propose an abstraction from retained source programs. On the replicates where that proposal was accepted, it tied exact retrieval and did not make a new threshold, an interval, or a sum easier to acquire. The abstraction is not installed. D-045 records the run. The three loops remain a scaffold.
 
+`integrated-round` writes E267 once. One controller coordinates a task state, a checkpoint episode, gate-keyed procedure retrieval, the existing constructor, held-out approval, and a six-step trace. Four arms differ by persistence scope, whether construction stays available, and whether episodes are stored. On this bench the full arm completed every scored problem and the ablations did not. Nothing is installed. D-047 records the run. The three loops remain a scaffold.
+
 ## Not changed
 
 - Interface schema files.

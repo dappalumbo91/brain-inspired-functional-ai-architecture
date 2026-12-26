@@ -57,6 +57,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("constructive-round")
     sub.add_parser("adaptive-round")
     sub.add_parser("abstraction-round")
+    sub.add_parser("integrated-round")
     sub.add_parser("milestone")
 
     args = parser.parse_args(argv)
@@ -220,6 +221,12 @@ def main(argv: list[str] | None = None) -> int:
         from aia_research.abstraction_round import write_abstraction_result
 
         written = write_abstraction_result(root)
+        print(json.dumps(written, indent=2))
+        return 0
+    if args.command == "integrated-round":
+        from aia_research.integrated_round import write_integrated_result
+
+        written = write_integrated_result(root)
         print(json.dumps(written, indent=2))
         return 0
     if args.command == "alpha-milestone":

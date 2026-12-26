@@ -982,6 +982,24 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Reading.** Reuse makes the same count available again. A library that freezes pivot 0 does not make a different threshold, an interval, or a sum easier to acquire. Fresh synthesis still reaches the new single-threshold tasks, and the procedure cap then blocks another stored copy of the original count. A compact library is not an accepted architecture.
 
+## E267 — integrated capability development
+
+**Status.** One run. Not accepted. Not installed. E266 was not modified. The E266 abstraction was not installed. Result SHA-256 `1dfc08ca488f6f94a158ba6e889370e439bf7580d18f04d9dc332bfec4a602e8`, 881627 bytes. A second `integrated-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-046 asked whether persistent memory, procedure retrieval, constructive learning, and multi-step coordination together solve more scored problems than matched arms that lack one of those mechanisms. The class cap stays 4. The counter is reset before each problem, so the declared maximum is 40 incremental executions. Historical setup trials stay separate.
+
+**Bench.** Three objects, a visible gate, and one event that replaces the marked reading after a checkpoint. Two problems are exposure. Eight are scored. The unfamiliar problem has four readings from the shifted alphabet and no training rows. The controller selects a stored procedure only for the gate that approved it.
+
+**Arms.** Fresh restores the setup snapshot before every problem and may construct. Retrieval keeps episodes and procedures and cannot construct after setup. Session construction keeps a procedure until the next break. Full keeps episodes and constructed procedures across both breaks.
+
+**Result.** Scored successes of 160 were 20, 40, 60, and 160. Scored constructor trials were 52, 0, 52, and 52. Exposure successes were 20, 0, 40, and 40. Fresh's only scored success is the below-count training problem. Retrieval's only scored successes are the checkpoint recall and the minimum that uses it, with zero constructor trials. Session construction acquires the below-count, reuses it, and composes the stored affine inside the same session, then loses the procedure and the checkpoint at the second break. Full completes every scored problem, including the length-4 shifted problem, by retrieving the below-count. On the below training problem the controller constructed `threshold:count:lt:0` and skipped the stored above procedure.
+
+**What did not fail.** Every arm kept `range`, `min`, and the first affine relationship on 20 of 20. Historical constructor trials were 2. Full used the same 52 scored trials as fresh. Wall time was 0.168 seconds. Process time was 0.047 seconds. Resident memory of the whole process was 224,194,560 bytes. The driver memory counter did not change. No GPU buffer was allocated.
+
+**Reading.** The four mechanisms are individually necessary for the tasks that name them, on this bench, at the same trial count. This is coordination of persistence, retrieval, construction, and a two-step composition. It is not learning-to-learn in the E266 sense, and it does not show a new abstraction. The registered improvement flags are the ablation difference required by D-046. `architecture_improvement_claimed` is false. A stored procedure is keyed to one gate. A higher count on this bench is not an accepted architecture.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.

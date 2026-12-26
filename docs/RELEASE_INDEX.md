@@ -1,0 +1,34 @@
+# Release index
+
+This index records archive digests that were not inserted into the historical decision entries or into the notes written before those zips closed. It does not change those files. The digest of an archive is written beside that zip. It is not inserted back into the manifest that the zip contains.
+
+## v0.5
+
+- Commit: `d62281e62b7b1578d1f8b05953b702be48676685`
+- Archive: `Brain_Inspired_Research_Record_v0.5.zip`
+- SHA-256: `09d7ac7a99ff4c912154e10eb19af6248f50ab72e1e1d1c4f31ae5c3c227dba6`
+- Size: 785963 bytes. Zip entries: 199.
+- Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v0.5
+
+## v0.6
+
+- Commit: `eb2d0174352039cd41f2ca067a28002cf3ea88c7`
+- Archive: `Brain_Inspired_Research_Record_v0.6.zip`
+- SHA-256: `242f7ed53e61bfce83744842bc55b642b0cbaacd1b9f4fe49506d9c3c5a7fe73`
+- Size: 818670 bytes. Zip entries: 206.
+- Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v0.6
+
+## v0.7
+
+- Commit: `16067a57b88104b8ae54f47ced8ac4f5047a31b0`
+- Archive: `Brain_Inspired_Research_Record_v0.7.zip`
+- SHA-256: `c297424d0c5bf9770d63d2e4e7c5dd7d29ada52aac1594243d9e9afc11f801aa`
+- Size: 913325 bytes. Zip entries: 214.
+- Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v0.7
+- This digest was not incorporated into D-045, `docs/RELEASE_NOTES_v0.7.md`, or `docs/RELEASE_MANIFEST_v0.7.md`. Those files stay as published. The digest is recorded here.
+
+## v0.8
+
+v0.8 is built after this index. Its digest is the sibling `Brain_Inspired_Research_Record_v0.8.sha256` file and the GitHub release body. It is not inserted into this index, into D-047, or into `docs/RELEASE_MANIFEST_v0.8.md`.
+
+No license has been chosen.
