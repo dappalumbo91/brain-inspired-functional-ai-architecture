@@ -1126,6 +1126,26 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Next step.** Ask whether the architecture can select or acquire a behavior outside these two counts. A thresholded sum is already in the proposer and has not been scored. Do not expand the grammar for that question, and do not combine it with the setpoint result.
 
+## E273 — thresholded-sum acquisition and retention
+
+**Status.** One run. Not accepted. Not installed. E272 was not modified. The closed grammar was not expanded. The earlier abstraction step was not called. Result SHA-256 `ace3f23195cb12b31506250229478db9d304fc145f001432f5262e44c90eb4e5`, 981196 bytes. A second `sum-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-059 asks whether the existing proposer can acquire a strict sum of values above 0, pass validation, retain the procedure, and reuse it on held-out rows. It does not ask the system to decide when a situation calls for a sum rather than a count. The pivot stays 0. E272's closed-over counts are not rerun. `architecture_improvement_claimed` is false.
+
+**Rule.** The executable form adds a value only when it is strictly greater than the baked-in pivot. The scored pivot is 0. The proposer reads training rows and does not receive a procedure name. Every emitted program is examined, up to four trials. Every zero-error training fit is validated. Exactly one approval can be retained. On this alphabet a negative pivot can fit the same training rows as pivot 0. The validation separator is `(-0.1, 0.5, 0.0)`, which is outside the training alphabet. A count output is not a completed sum.
+
+**Result.** Stream 273, 20 identifiable replicates, worst draw attempt 0, 120 sufficient held-out rows an arm. Persistent construction completed 120 sums, with 0 false executions. It found 40 training fits, approved 20, rejected 20, retained 20, and retrieved 20 after the session break. Constructor trials were 80. Fresh construction completed the same 120 sums with 80 trials and retrieved 0. Retrieval-only completed 0 and executed 0. The count control executed 120 count outputs, 38 of which matched the required number and 82 of which did not. Completed sums on that arm were 0. Empty training executed 0 rows on every arm. Sixty of the correct rows had a length outside the training lengths. Twenty contained the off-alphabet separator. Stream 2739 had the same completed-sum, trial, approval, and empty-training counts. The generator was not changed. The row-level alias count differed, and it was not retuned.
+
+**Comparison.** The relation against retrieval-only is `more_completed_sums_without_count_substitution`. That flag is true. Fresh construction is separate. Equal completed sums and equal trials make `construction_advantage_over_fresh` false. The parts are not one score. `operation_selection_claimed` is false. `architecture_improvement_claimed` is false.
+
+**What did not fail.** Every prefix kept `range`, `min`, and the first affine relationship, 160 of 160. Historical constructor trials were 2. Class caps stayed in place. Wall time was 0.078 seconds. Process time was 0.046875 seconds. Resident memory was 255,311,872 bytes. The driver memory counter stayed at 1169 MiB. `gpu_used` is false. Each reported cost, 390,625 ns, divides the whole-run process time by 120 completed sums. Those equal quotients are not exclusive costs and are not equal work. Persistent construction used 320 coordinator steps and 180 memory writes. Fresh construction used 300 coordinator steps and 160 memory writes.
+
+**Reading.** The existing proposer can select this strict sum from training rows. Validation can reject a nearby pivot that the training alphabet cannot separate. The approved procedure can be stored and used after the session break, including on a value that was not in the training alphabet. Executing a stored count does not solve the sum, even on the rows where the numbers match. Fresh construction reaches the same held-out count without keeping the procedure. The template was predefined. This is not a choice between counting and summation, and it is not an accepted architecture.
+
+**Next step.** Ask whether independent requirements can select the stored count or the stored thresholded sum. Do not combine that question with a new setpoint, and do not expand the grammar.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.

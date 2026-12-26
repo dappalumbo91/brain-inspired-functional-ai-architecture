@@ -92,6 +92,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `setpoint-round` writes E272 once. It does not revise E271. Generic parameter binding was not already present. The experimental prototype instantiates the existing strict count at an observed nonzero setpoint and, separately, can construct that count when training rows identify one direction. The scores are not combined. The closed grammar is not expanded. Nothing is installed. D-058 records the run. The three loops remain a scaffold. Setpoint binding is not a fourth loop.
 
+`sum-round` writes E273 once. It does not revise E272. The existing proposer can already emit a strict sum above a baked-in pivot. The experimental path asks that proposer for a sum above 0, approves one candidate on validation rows, and can retain it. A stored count is not scored as that sum. Fresh construction is reported separately. The closed grammar is not expanded. Nothing is installed. D-060 records the run. The three loops remain a scaffold. Acquiring this sum is not a fourth loop.
+
 ## Not changed
 
 - Interface schema files.
