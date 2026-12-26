@@ -86,6 +86,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `evidence-round` writes E269 once. Retrieval stays the E268 descriptor match. A separate check reads the approval contract and the observation record and does not read the request. Invocation accepts, refuses, or abstains, and only an acceptance executes. On stream 269 the check withheld a stale, missing, or conflicting record and still executed the stored count when the record supported the contract. It did not detect a hidden label that names the other count. Nothing is installed. D-051 records the run. The three loops remain a scaffold. The evidence check is not a fourth loop.
 
+`objective-round` writes E270 once. Retrieval and the E269 check stay as they were. A further separate function compares a reference with a setpoint and does not read the task text. On stream 270, with applicability held supporting, that function accepted the stored above-count when the reference was above zero, refused it when the reference was below zero, and abstained when the reference was missing or split. A stale applicability record was still a refusal. Nothing is installed. D-054 records the run. The three loops remain a scaffold. The side check is not a fourth loop.
+
 ## Not changed
 
 - Interface schema files.

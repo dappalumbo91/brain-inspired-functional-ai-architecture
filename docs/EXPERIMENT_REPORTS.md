@@ -1056,6 +1056,32 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Next step.** The next observation should say whether the approved circumstances are the ones the situation requires. It must not be the request and it must not be the scorer's hidden label. Do not add a retrieval key that carries that answer. Leave the class caps unchanged. Leave the controller uninstalled.
 
+## E270 — evidence-grounded task relevance
+
+**Status.** One run. Not accepted. Not installed. E269 was not modified. The earlier abstraction step was not called. Result SHA-256 `ff45de7bd607607fb4c711d4b72b1948d95b5176961e52b2671d3b43b3d3c3fb`, 439767 bytes. A second `objective-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-053 asked whether an applicable stored count is appropriate for the situation when the only new information is an independent reference and a setpoint. The class cap stays 4. Construction is disabled on the scored problems. The new check does not receive the task text or a field that names the operation.
+
+**Rule.** The setpoint is 0. A reference above it matches the stored above-count. A reference below it does not. Equality, a missing reference, or two references on opposite sides establish no single side. The policy sentence states that rule and is not parsed. The stored program `threshold:count:gt:0` was fit from exposure rows. The fact packet does not name it.
+
+**Arms.** The frozen arm is the E269 gate with a supporting applicability record on every primary case and no objective check. The objective-grounded arm runs that gate and then the side check. The shuffled arm rotates only the fact packets. Exposure may construct the one count. Scored problems may not. A failed applicability decision is not replaced.
+
+**Result.** Stream 270, 20 identifiable replicates, worst draw attempt 0. The frozen gate recorded 20 correct acceptances and 60 false acceptances, executed all 80, and solved 20 tasks. The grounded arm recorded 20 correct acceptances, 20 correct refusals, 20 correct abstentions, and 20 conflict abstentions. It executed 20, solved 40 tasks, and made 0 false acceptances and 0 false refusals. The shuffled arm made 20 false acceptances, 20 false refusals, and 0 task solutions. Scored constructor trials were 0. Exposure successes were 20 and exposure trials were 48 on every arm. The stream-2709 registration check in D-053 had the same decision counts and 44 exposure trials. The generator was not changed.
+
+**Decisions.** Support was accepted by the frozen gate and the grounded arm, and the execution matched `threshold:count:gt:0`, 20 of 20. A reference below the setpoint was accepted by the frozen gate and refused by the grounded arm, 20 of 20. A missing reference was accepted by the frozen gate and abstained by the grounded arm, 20 of 20. Opposite references were accepted by the frozen gate and abstained by the grounded arm, 20 of 20. Abstention is not a solved task. A refusal counts as the solved task only on the contradictory condition. Coverage was 1.0, 0.25, and 0.25. Selective accuracy among executed cases was 1.0. On the shuffled arm that figure includes 20 executions that were false acceptances under the nominal condition. Those 20 were mathematically the stored count.
+
+**Control.** The shuffled full outcome matched the attached facts on 80 of 80 and the nominal condition on 0 of 80. The decision alone agreed with the nominal condition on 20 of 80, because a missing reference that received opposite references still abstains. That arm is not in the improvement comparison. The registered relation is `fewer_incorrect_acceptances`. `architecture_improvement_claimed` is false.
+
+**Stale diagnostic.** Outside the primary score, the applicability record was stale and the reference stayed above the setpoint. Every arm refused and did not execute, 20 of 20. The objective controller did not consult the facts after the contract failed. A separate call returned `objective_supported`. The failed contract was not overridden. A request for the never-stored below-count did not execute.
+
+**What did not fail.** Every arm kept `range`, `min`, and the first affine relationship on 20 of 20. Historical constructor trials were 2. Final procedure counters were 5 and final episode counters were 19. Wall time was 0.082 seconds. Process time was 0.031 seconds. Resident memory of the whole process was 235,528,192 bytes. The driver memory counter did not change. No GPU buffer was allocated. The stored cost figure, 390,625 ns, divides that whole-run process time by the grounded arm's 80 correctly handled decisions. It is not that arm's exclusive cost. Coordinator steps were 320, 340, and 340. Memory reads were 160 on every arm. Exposure evaluations were 68 and exposure memory writes were 20. Scored problems did not add a separate memory-write counter.
+
+**Reading.** The frozen gate runs the stored count whenever the applicability record supports the contract. The side check agrees only when the reference is on that count's side of the setpoint. The rule was written in advance. Refusing the stored count is not the same as performing the other count. This is not general objective reasoning and not an accepted architecture.
+
+**Next step.** Ask whether the same facts can select or construct the count on the indicated side when more than one procedure can be stored, without a field that names the operation, and without counting a refusal as if the other count had been performed. Leave the class caps unchanged. Leave the controller uninstalled.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.
