@@ -4,6 +4,14 @@ This folder is the implementation workspace for the v1.8 / Phase 16 research han
 
 The package acquires a small set of real files, checks hashes and licenses, runs experiments E225–E231, and keeps a small runtime scaffold. It does not claim a general intelligence result.
 
+## License
+
+Original project-owned software is under the Apache License, Version 2.0. The text is [`LICENSE`](LICENSE). The scope, the third-party exclusions, and the treatment of releases v0.1 through v1.0 are in [`LICENSING.md`](LICENSING.md).
+
+Original manuscript text and original explanatory research prose are under CC BY 4.0. That notice is in [`paper/LICENSE`](paper/LICENSE). It does not license the software, and the software license does not by itself license the manuscript.
+
+Apache-2.0 allows commercial use by the owner and by others. It does not grant royalties or an exclusive right to sell the software. Third-party datasets and papers keep their own licenses.
+
 ## Environment
 
 Use the project virtual environment (CPython 3.11):

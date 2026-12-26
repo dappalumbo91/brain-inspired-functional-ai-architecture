@@ -1,0 +1,10 @@
+\section{Methods}
+Each numbered experiment is produced by a one-shot writer. A second call refuses if the result file exists. The official NumPy stream is drawn only by that writer. A preflight uses a different stream and is not the result. Seeds are \texttt{SeedSequence} values passed to \texttt{numpy.random.default\_rng}. The identity of a replicate can be rejected and redrawn up to a fixed attempt limit. The published result records the worst attempt.
+
+Comparisons and the treatment of abstention are written in the decision log before the official draw. Later decision entries record the scores. They do not rewrite the registration entry. Result files for earlier experiments are hashed before the new run and hashed again after it. A change fails the writer.
+
+Scoring separates task completion from incorrect application. A refusal counts as the solved task only when the task is to reject an unsupported or contradictory case. An abstention on missing or conflicting evidence is the recorded decision and is not a solved task. Coverage is the fraction of primary cases that execute. Selective accuracy is correctness among executed cases. A system that executes everything can score well on raw completion and still be unreliable. A system that refuses everything avoids false applications and does not use valid knowledge.
+
+The owner directed the architectural choices, the experiment designs, the preregistration, and the interpretation. AI coding agents assisted implementation and drafting of software and of this manuscript. That assistance is not an authorship claim, and this draft makes no legal assertion about the copyrightability of machine-assisted text. The owner is the person who decided what the record says.
+
+Reproducibility commands and checksums are in Appendix~\ref{app:repro}. The manuscript does not repeat every table in the experiment reports. Where a number appears here, the appendix names the result file.

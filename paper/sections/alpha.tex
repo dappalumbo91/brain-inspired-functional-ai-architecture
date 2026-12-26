@@ -1,0 +1,28 @@
+\section{Architecture Alpha}
+Alpha lives in \path{prototypes/architecture_alpha/}. It is not imported by the research runtime. A procedure is a named function from a tuple of numbers to a number. An evaluator approves a candidate on held-out rows. The approval token is an interface constraint. It is not a security boundary against a caller who can reach the evaluator. The registry stores an approved procedure and charges the procedure budget. The constructor proposes from training rows only. The request is not compiled into a program.
+
+The early grammar was a closed list of expressions. A count of elements greater than zero was outside that list. Later rounds added a threshold proposer: one threshold, a count or a sum, one direction, and at most four pivots taken from zero and the training values. An open interval, an inclusive bound, an unspecified pivot, and a learned maximum stayed outside the proposer. No program was added in order to score those traps.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, align=center, minimum width=3.1cm, minimum height=1.0cm, font=\small},
+  arr/.style={-{Stealth}, thick}
+]
+\node[box] (req) {Request\\descriptor};
+\node[box, right=1.1cm of req] (ret) {Retrieval\\match};
+\node[box, right=1.1cm of ret] (ver) {Applicability\\check};
+\node[box, below=0.9cm of ver] (obs) {Observation\\record};
+\node[box, right=1.1cm of ver] (dec) {Accept, refuse,\\or abstain};
+\draw[arr] (req) -- (ret);
+\draw[arr] (ret) -- (ver);
+\draw[arr] (obs) -- (ver);
+\draw[arr] (ver) -- (dec);
+\end{tikzpicture}
+\caption{E269 separates descriptor retrieval from the applicability check. The check receives the approval contract and the observation record. It does not receive the request. Only an acceptance executes. The figure is a schematic of that experiment, not a fourth loop and not a general controller.}
+\label{fig:e269}
+\end{figure}
+
+E267's controller is a trace of at most six steps over a task state, a checkpoint episode, gate-keyed retrieval, the constructor, and held-out approval. E268 adds a side descriptor of context, schema, direction, and pivot. Exact-key retrieval reads the context name. Contextual retrieval ignores the name and matches the descriptor. Several matches abstain. E269 leaves that match unchanged and adds the check in Figure~\ref{fig:e269}.
+
+Nothing in this prototype is installed. A passing synthetic milestone is not general intelligence.

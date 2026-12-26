@@ -1,0 +1,40 @@
+\appendix
+\section{Reproducibility}
+\label{app:repro}
+
+The canonical repository is \url{https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture}. Release v1.0 is commit \path{486a03ed18eeda30abc75cdd40b4c62a54fb3293}. Its research-record zip is SHA-256 \path{38c465ccf14a5dc3570691220ea5f4db8af1f3b5c4b87e74487e9cc51f562c8d} (1,071,447 bytes, 236 zip entries). That digest is not inside the zip.
+
+Table~\ref{tab:pins} lists the Alpha results cited above. Hashes are SHA-256 of the result files in that commit. Decisions D-041 through D-051 are the matching log entries. D-040, D-042, D-044, D-046, D-048, and D-050 are the registrations and are not rewritten with the scores.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Experiment & Result SHA-256 & Bytes \\
+\midrule
+E264 & \texttt{0a9c51031c778d72ae9a5b565ef01333} & 356,429 \\
+ & \texttt{4d9ea0978469c09490f77d9df9c2ab38} & \\
+E265 & \texttt{4e5625e3eea79f24deb043ab644b5794} & 258,553 \\
+ & \texttt{e629ab1fde259b33f2cfa7679334fa95} & \\
+E266 & \texttt{68ad4fc7b631806a4c8fcbbc5f313f49} & 1,522,619 \\
+ & \texttt{615b2d61f298c6eaeff91be30a39d675} & \\
+E267 & \texttt{1dfc08ca488f6f94a158ba6e889370e4} & 881,627 \\
+ & \texttt{39bf7580d18f04d9dc332bfec4a602e8} & \\
+E268 & \texttt{c1956cf40038e5ad61e7747a01c0ab54} & 1,413,469 \\
+ & \texttt{f788508d2b3c7e71ceb7e23808704e3e} & \\
+E269 & \texttt{c0b8fae636b30fc0b31fc27406a95973} & 376,683 \\
+ & \texttt{177abb4d70c35e7373e8eb2f60a4cf0b} & \\
+\bottomrule
+\end{tabular}
+\caption{Pinned result files. Each hash is split across two lines for the table. Earlier experiments E225 through E263 remain in the same repository and were not rewritten by these runs.}
+\label{tab:pins}
+\end{table}
+
+The suite at the E269 hash pin was 176 passed tests in 8.97 seconds. Earlier checkpoints remain the checkpoints of their own pins, including 170 passed in 9.11 seconds after E268 and 165 passed in 11.70 seconds after E267.
+
+Official commands, each of which refuses a second call, are \path{python -m aia_research constructive-round}, \path{adaptive-round}, \path{abstraction-round}, \path{integrated-round}, \path{transfer-round}, and \path{evidence-round}. Tests do not call the official runners.
+
+Class caps in \texttt{Budget} are 64, 8, 4, 32, and 4, in the order episodes, procedures, parameter slots, design rows, and constructor trials.
+
+This manuscript's PDF, when built, is a rendering of these sources. The scientific record is the result JSON and the decision log. A discrepancy is resolved in favor of those files.

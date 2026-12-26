@@ -1,0 +1,34 @@
+# Manuscript license
+
+Copyright 2026 Damian Arthur Palumbo.
+
+The original text and original figures in this `paper/` directory are licensed under the Creative Commons Attribution 4.0 International License.
+
+The official short notice is:
+
+> This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+
+The binding terms are that legal code. This file does not replace it. A download of the legal-code text was refused by the publisher while this notice was written, so the legal code was not retyped here.
+
+## Attribution
+
+If you share or adapt the manuscript, retain:
+
+- the creator, Damian Arthur Palumbo;
+- the copyright notice;
+- this license notice and the link to CC BY 4.0;
+- a statement of changes, if you made changes.
+
+Do not imply that the creator endorses your use.
+
+A suitable credit line is: Damian Arthur Palumbo, "Brain-Inspired Functional AI Architecture: Design Principles, Experimental Development, and Evaluation of Architecture Alpha," licensed under CC BY 4.0.
+
+## Scope
+
+This grant covers original prose and figures created for this manuscript. It does not cover:
+
+- the software, which is under the Apache License, Version 2.0, in the repository `LICENSE` file;
+- third-party papers, figures, datasets, or recordings that the manuscript cites;
+- the Pedraja, Hofmann, Goulet, and Engelmann 2020 article, which Crossref records under CC BY-NC-SA 4.0 and which is cited, not reproduced.
+
+Releases v0.1 through v1.0 do not contain this manuscript license.

@@ -1,6 +1,6 @@
 # Research publication status
 
-Date: 2026-12-26. This file records the state after E269. It does not contain the v1.0 archive digest.
+Date: 2026-12-26. This file records the license decision and the manuscript through E269. It does not contain the v1.1 archive digest.
 
 ## Implemented and tested
 
@@ -12,11 +12,11 @@ Architecture Alpha is a separate prototype. The E269 comparison is not an accept
 
 ## Archived locally
 
-v0.5 remains SHA-256 `09d7ac7a99ff4c912154e10eb19af6248f50ab72e1e1d1c4f31ae5c3c227dba6`. v0.4 remains SHA-256 `d213570fdea2d07c1fc7fc9b8d8a3090da41532c8c8c013c90f4b22f796c8ad3`. v0.3 remains SHA-256 `b16bcb13351e88cda3310c81e9eef88f0044bbb2063e155a01c373a19d568a6d`. v0.2 and v0.1 are unchanged. v0.6 remains the published E265 archive. v0.7 remains the published E266 archive. Its digest is in `docs/RELEASE_INDEX.md` and was not written back into D-045, the v0.7 notes, or the v0.7 manifest. v0.8 remains the published E267 archive, SHA-256 `db9cb13fba5cefa1048747decd00a2288851475267385a840149ac90d4feb880`. That digest is in `docs/RELEASE_INDEX.md` and was not written back into D-047, the v0.8 notes, or the v0.8 manifest. v0.9 remains the published E268 archive, SHA-256 `2ff35d13b96a6fd4a7a98b7e7af64dde7f207fc14b287cf74c08297b4646a987`. That digest is in `docs/RELEASE_INDEX.md` and was not written back into D-049, the v0.9 notes, or the v0.9 manifest. v1.0 is built by `packaging/make_research_record_v10.py` after this file. Its digest is the sibling `.sha256` file.
+v0.5 remains SHA-256 `09d7ac7a99ff4c912154e10eb19af6248f50ab72e1e1d1c4f31ae5c3c227dba6`. v0.4 remains SHA-256 `d213570fdea2d07c1fc7fc9b8d8a3090da41532c8c8c013c90f4b22f796c8ad3`. v0.3 remains SHA-256 `b16bcb13351e88cda3310c81e9eef88f0044bbb2063e155a01c373a19d568a6d`. v0.2 and v0.1 are unchanged. v0.6 remains the published E265 archive. v0.7 remains the published E266 archive. Its digest is in `docs/RELEASE_INDEX.md` and was not written back into D-045, the v0.7 notes, or the v0.7 manifest. v0.8 remains the published E267 archive, SHA-256 `db9cb13fba5cefa1048747decd00a2288851475267385a840149ac90d4feb880`. That digest is in `docs/RELEASE_INDEX.md` and was not written back into D-047, the v0.8 notes, or the v0.8 manifest. v0.9 remains the published E268 archive, SHA-256 `2ff35d13b96a6fd4a7a98b7e7af64dde7f207fc14b287cf74c08297b4646a987`. That digest is in `docs/RELEASE_INDEX.md` and was not written back into D-049, the v0.9 notes, or the v0.9 manifest. v1.0 is the published E269 archive, SHA-256 `38c465ccf14a5dc3570691220ea5f4db8af1f3b5c4b87e74487e9cc51f562c8d`. That digest is in `docs/RELEASE_INDEX.md` and was not written back into D-051, the v1.0 notes, or the v1.0 manifest. v1.1 is built by `packaging/make_research_record_v11.py` after this file. Its digest is the sibling `.sha256` file and is not inserted here.
 
 ## Published
 
-The public repository is https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture. Commit `d62281e62b7b1578d1f8b05953b702be48676685` is the reviewed source through E264. Commit `eb2d0174352039cd41f2ca067a28002cf3ea88c7` records E265. Commit `16067a57b88104b8ae54f47ced8ac4f5047a31b0` records E266. Commit `a29290dc1f777665694ba055fda7a3a979434767` records E267. Commit `8b73d549c2270947a10da64eaa593dd8cce76589` records E268. Releases `v0.5`, `v0.6`, `v0.7`, `v0.8`, and `v0.9` carry those archives. No license file is present. Hugging Face and Kaggle were not given a new upload. The E269 commit and `v1.0` release follow this file.
+The public repository is https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture. Commit `d62281e62b7b1578d1f8b05953b702be48676685` is the reviewed source through E264. Commit `eb2d0174352039cd41f2ca067a28002cf3ea88c7` records E265. Commit `16067a57b88104b8ae54f47ced8ac4f5047a31b0` records E266. Commit `a29290dc1f777665694ba055fda7a3a979434767` records E267. Commit `8b73d549c2270947a10da64eaa593dd8cce76589` records E268. Releases `v0.5`, `v0.6`, `v0.7`, `v0.8`, `v0.9`, and `v1.0` carry those archives. Commit `486a03ed18eeda30abc75cdd40b4c62a54fb3293` records E269. Those releases were published without a license file inside the archives. D-052 adds the license files and does not rebuild them. Hugging Face and Kaggle were not given a new upload.
 
 ## Decided
 
@@ -27,10 +27,11 @@ The public repository is https://github.com/dappalumbo91/brain-inspired-function
 
 ## Still open
 
-1. A license for original code. Apache-2.0 is a recommendation.
-2. A separate license for original documentation. CC BY 4.0 is a recommendation.
+1. External contributor terms. None are in force. No external commit exists.
+2. A Zenodo deposit. None has been made, and no DOI exists. See `docs/ZENODO_PREPARATION.md`.
+3. The WESAD license conflict, and any other third-party material named in `LICENSING.md`.
 
-A public repository without a LICENSE file does not grant general reuse. Third-party datasets and papers keep their own licenses.
+D-052 selects Apache-2.0 for original software and CC BY 4.0 for the manuscript and original explanatory prose. The two grants are separate. Archives v0.1 through v1.0 contain no license file and are unchanged. Third-party datasets and papers keep their own licenses.
 
 ## Platforms
 
@@ -38,4 +39,4 @@ GitHub is the canonical remote. Hugging Face waits for an original model or benc
 
 ## Blockers
 
-The license choice is open. Two frozen results still contain local paths on disk. The public commit and v0.5 carry the redacted copies described in `docs/PUBLIC_EXPORT_REDACTION.md`.
+The license choice is recorded in D-052. Two frozen results still contain local paths on disk. The public commit and v0.5 carry the redacted copies described in `docs/PUBLIC_EXPORT_REDACTION.md`.
