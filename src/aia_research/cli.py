@@ -64,6 +64,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("capability-round")
     sub.add_parser("setpoint-round")
     sub.add_parser("sum-round")
+    sub.add_parser("selection-round")
     sub.add_parser("milestone")
 
     args = parser.parse_args(argv)
@@ -269,6 +270,12 @@ def main(argv: list[str] | None = None) -> int:
         from aia_research.threshold_sum_round import write_threshold_sum_result
 
         written = write_threshold_sum_result(root)
+        print(json.dumps(written, indent=2))
+        return 0
+    if args.command == "selection-round":
+        from aia_research.operation_selection_round import write_operation_selection_result
+
+        written = write_operation_selection_result(root)
         print(json.dumps(written, indent=2))
         return 0
     if args.command == "alpha-milestone":

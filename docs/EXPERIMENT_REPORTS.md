@@ -1146,6 +1146,26 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Next step.** Ask whether independent requirements can select the stored count or the stored thresholded sum. Do not combine that question with a new setpoint, and do not expand the grammar.
 
+## E274 — objective-grounded selection between count and sum
+
+**Status.** One run. Not accepted. Not installed. E273 was not modified. The closed grammar was not expanded. No scored task constructed a procedure. Result SHA-256 `d61fdda64a14367d66b864ee293bd9488656f4f5768012d6f688d785dba545af`, 2488388 bytes. A second `selection-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-061 asks whether an independently generated physical record can select between the stored count and the stored thresholded sum, and whether the selected procedure then executes. The request does not name either operation. The map from an accommodation triple to a stored name was written in advance. This is a specified environment model, not unrestricted semantic understanding.
+
+**Rule.** Eligibility remains `value > 0`. Inventory uses `(storage_position, position, one_position_each)` and requires `threshold:count:gt:0`, dimension `object`. Material uses `(material_load, kilogram, add_mass_each)` and requires `threshold:sum:gt:0`, dimension `kilogram`. Incomplete measurements, duplicate identities, missing records, contradictory records, and unknown units abstain. A stale epoch refuses. A missing stored name does not call the other procedure. A completed task needs the required procedure, a numeric match, and the matching dimension.
+
+**Result.** Stream 274, 20 identifiable replicates, worst draw attempt 1, 280 tasks an arm. The evidence selector completed 160 tasks, 80 counts and 80 sums, with 0 incorrect executions, 100 correct abstentions, and 20 correct refusals. It followed the attached record on 280 of 280. Scored trials were 0. Fixed count completed 80 and recorded 180 incorrect executions, including 20 numerical coincidences. Fixed sum completed 80 and recorded 180 incorrect executions, including 20 numerical coincidences. The shuffled arm completed 0 nominal tasks, followed the swapped record on 280 of 280, and recorded 40 numerical coincidences. The request-only arm executed 0 and abstained on 280. Stream 2749 had the same decision counts. The generator was not changed. The worst attempt and the memory-read totals differed, and they were not retuned.
+
+**Comparison.** The relation is `more_environment_matched_tasks_without_more_incorrect_executions`. That flag is true. The request-only arm is separate. `new_reduction_invented` is false. `general_semantic_understanding_claimed` is false. `architecture_improvement_claimed` is false. A numerical coincidence is not a completed task.
+
+**What did not fail.** Every prefix kept `range`, `min`, and the first affine relationship, 100 of 100. Historical constructor trials were 2. Every scored arm ended at 6 procedures, 19 episodes, 2 parameter slots, 16 design rows, and 0 constructor trials. Wall time was 104,972,300 ns. Process time was 0.078125 seconds. Resident memory was 260,759,552 bytes. The driver memory counter stayed at 1085 MiB. `gpu_used` is false. The reported cost, 488,281 ns, divides the whole-run process time by 160 completed selector tasks. That quotient is not an exclusive cost.
+
+**Reading.** The same objects and the same request produce a count or a sum according to the attached accommodation record. The shuffled record produces the other procedure, and a matching number in the wrong dimension stays incorrect. The request alone is not enough. The two procedures and the map were predefined. E273 acquired the sum. E274 does not invent a reduction and does not show that the system learned when a sum is appropriate. This is not an accepted architecture.
+
+**Next step.** No further experiment is registered. Leave the controller uninstalled. Do not expand the grammar, and do not combine this result with a new setpoint.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.

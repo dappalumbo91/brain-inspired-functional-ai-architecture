@@ -94,6 +94,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `sum-round` writes E273 once. It does not revise E272. The existing proposer can already emit a strict sum above a baked-in pivot. The experimental path asks that proposer for a sum above 0, approves one candidate on validation rows, and can retain it. A stored count is not scored as that sum. Fresh construction is reported separately. The closed grammar is not expanded. Nothing is installed. D-060 records the run. The three loops remain a scaffold. Acquiring this sum is not a fourth loop.
 
+`selection-round` writes E274 once. It does not revise E273. The existing count and the existing thresholded sum are approved before scoring. A frozen map from a physical accommodation record to one stored name selects which procedure runs. The request does not name the operation. No scored task constructs a procedure. The closed grammar is not expanded. Nothing is installed. D-062 records the run. The three loops remain a scaffold. Selecting between these two procedures is not a fourth loop.
+
 ## Not changed
 
 - Interface schema files.
