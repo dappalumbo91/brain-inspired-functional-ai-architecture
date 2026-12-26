@@ -1,0 +1,2551 @@
+{
+  "experiment_id": "E250",
+  "follows": "E237",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "event_count": null,
+  "applied_to_stored_files": false,
+  "replaces_e237_scores": false,
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "not_applicable",
+    "biological_correspondence": "not_established",
+    "architectural_evidence": "not_established"
+  },
+  "convention": {
+    "source": "experiments/D04/overview_text_sample.json",
+    "stated_in_overview": "The overview says the sign is inverted relative to the classical convention and that a KCl offset of about 90 mV is present.",
+    "published_example_measured_mV": 270,
+    "published_example_classical_mV": -180,
+    "applied_to_traces": false
+  },
+  "counts": {
+    "traces": 174,
+    "stated_seconds": 160,
+    "unresolved": 14,
+    "missing_field_counts": {
+      "time_unit": 14,
+      "value_unit": 14,
+      "offset": 174,
+      "measurement_convention": 174
+    }
+  },
+  "unresolved_names": [
+    "cell_10_exp_1_r1_4.txt",
+    "cell_10_exp_2_r1_4.txt",
+    "cell_10_exp_3_r1_4.txt",
+    "cell_8_exp_1_r1.txt",
+    "cell_8_exp_1_r4.txt",
+    "cell_8_exp_2_r1.txt",
+    "cell_8_exp_2_r4.txt",
+    "cell_8_exp_3_r1.txt",
+    "cell_8_exp_3_r4.txt",
+    "cell_8_exp_4_r1.txt",
+    "cell_8_exp_4_r4.txt",
+    "cell_9_exp_1_r1_4.txt",
+    "cell_9_exp_2_r1_4.txt",
+    "cell_9_exp_3_r1_4.txt"
+  ],
+  "traces": [
+    {
+      "name": "cell_10_exp_1_r1_4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_10_exp_2_r1_4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_10_exp_3_r1_4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_1_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_1_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_1_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_1_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_2_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_2_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_2_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_2_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_3_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_3_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_3_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_3_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_4_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_4_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_4_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_1_exp_4_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_1_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_1_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_1_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_1_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_2_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_2_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_2_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_2_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_3_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_3_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_3_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_3_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_4_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_4_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_4_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_4_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_5_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_5_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_5_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_5_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_6_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_6_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_6_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_2_exp_6_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_1_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_1_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_1_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_1_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_2_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_2_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_2_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_2_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_3_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_3_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_3_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_3_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_4_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_4_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_4_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_4_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_5_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_5_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_5_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_5_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_6_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_6_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_6_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_6_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_7_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_7_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_7_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_7_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_8_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_8_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_8_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_8_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_9_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_9_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_9_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_3_exp_9_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_1_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_1_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_1_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_1_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_2_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_2_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_2_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_2_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_3_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_3_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_3_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_3_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_4_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_4_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_4_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_4_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_5_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_5_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_5_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_4_exp_5_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_1_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_1_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_1_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_1_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_2_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_2_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_2_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_2_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_3_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_3_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_3_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_3_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_4_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_4_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_4_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_4_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_5_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_5_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_5_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_5_exp_5_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_1_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_1_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_1_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_1_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_2_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_2_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_2_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_2_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_3_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_3_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_3_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_6_exp_3_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_1_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_1_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_1_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_1_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_2_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_2_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_2_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_2_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_3_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_3_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_3_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_3_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_4_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_4_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_4_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_4_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_5_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_5_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_5_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_5_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_6_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_6_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_6_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_6_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_7_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_7_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_7_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_7_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_8_r1.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_8_r2.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_8_r3.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_7_exp_8_r4.txt",
+      "time_unit": "s",
+      "value_unit": "V",
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": 100.00000000000213,
+      "sample_rate_status": "from_time_header",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_1_r1.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_1_r4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_2_r1.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.010000000000005116,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_2_r4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.01999999999999602,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_3_r1.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_3_r4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_4_r1.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.009999999999999787,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_8_exp_4_r4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_9_exp_1_r1_4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_9_exp_2_r1_4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    },
+    {
+      "name": "cell_9_exp_3_r1_4.txt",
+      "time_unit": null,
+      "value_unit": null,
+      "offset_stated_in_trace": false,
+      "convention_stated_in_trace": false,
+      "sample_rate_hz": null,
+      "sample_rate_status": "absent",
+      "median_dt": 0.019999999999999574,
+      "missing": [
+        "time_unit",
+        "value_unit",
+        "offset",
+        "measurement_convention"
+      ]
+    }
+  ],
+  "zip_sha256": "935b7d07ef4b19b9e3386b95e96d08c90557e4a07d0b7a736af7d5ea3396f1db",
+  "hypotheses": {
+    "H1_each_trace_lists_the_metadata_it_does_not_contain": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "Every inspected trace has a missing-field list. A sample rate in Hz is stored only when the parser status is from_time_header. 160 traces have that status."
+    },
+    "H2_traces_without_a_time_header_keep_unknown_units": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "14 traces without a Time (s) header keep a null time unit and a null sample rate. A regular numeric step, if present, is not converted into Hz."
+    },
+    "H3_the_overview_example_is_not_applied_and_no_events_are_counted": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "Offset and measurement convention are absent from the trace headers. The overview example still converts +270 to -180 and is not written back. event_count is null. The zip, the signal report, and the overview sample are unchanged."
+    }
+  },
+  "preserved_benchmarks": {
+    "E226": "fafdf95643302d523cf7ab2600eb5692c66e48fb7507c47c5bf8721a04fb3686",
+    "E227": "39e74d536c586d84400f3020a8da06ff65cb5fdd7c20930765a4058f6ea38159",
+    "E228": "b9c8b95b9ce7655556e6a0c4b44d4598c03386db58e6cf7b6e26adb2f97c84e5",
+    "E229": "fb35468c6658f79b8049040040480aebac1128f3a27f46f6197ea5879870fc89",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711",
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E236": "ddb77348370af2b772a1bdbe3fc2b1ad3b71629ae9b63f7f7ba13979cdf6b6f6",
+    "E237": "c9a2f26b47fecfddf8f0d376e73be24f702a34f29e7db6d7b37d00130fdce63e",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E240": "df75c0e4bb6aaf9d500d5c9a9473b4bfd28ff3435f20585371725faa79eb1e7d",
+    "E241": "c54b339d804a7e235b387a34f964ac34561cd4b49fbfdbf56f0d5a0dacf0b555",
+    "E242": "60de814ef565cec73a523bde29da1c85ffe0f8cf2fb973bc8bc003d49d4206fd",
+    "E243": "4bb269b642ba59984d4be896d9e84995533d904bf8c89816d38066d556b1de8f"
+  }
+}

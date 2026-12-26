@@ -1,0 +1,306 @@
+{
+  "analysis_id": "E227-F1",
+  "scored_run_unchanged": true,
+  "scored_summary": {
+    "passive": {
+      "rmse_mean": 0.747756493952786,
+      "rmse_std": 0.427308986939228,
+      "observations_mean": 40.0,
+      "observations_std": 0.0
+    },
+    "feedback": {
+      "rmse_mean": 0.38720408880327495,
+      "rmse_std": 0.15344802006215652,
+      "observations_mean": 40.0,
+      "observations_std": 0.0
+    },
+    "value_of_information": {
+      "rmse_mean": 0.4445825641270756,
+      "rmse_std": 0.13287319018548224,
+      "observations_mean": 27.25,
+      "observations_std": 1.8027756377319946
+    }
+  },
+  "scored_support_left_as_recorded": {
+    "feedback_lower_mean_rmse_than_passive": true,
+    "voi_lower_cost_without_higher_rmse": false
+  },
+  "trace": {
+    "analysis_id": "E227-F1-trace",
+    "domain": "synthetic_1d_tracking",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 40,
+    "scored_function": "aia_research.studies._track_policy",
+    "trace_matches_scored_function": true,
+    "what_the_policy_treats_as_valuable": {
+      "sample_when": "uncertainty > 0.45",
+      "uncertainty_on_sample": "0.55 * uncertainty + 0.45 * abs(observation - estimate)",
+      "uncertainty_on_skip": "min(2.5, uncertainty + 0.2)",
+      "actuation": "sensor += 0.7 * (estimate - sensor) only if a sample was taken",
+      "quantities_absent_from_the_decision": [
+        "predicted tracking error",
+        "observation cost as its own term",
+        "a wait penalty tied to the 0.35 process-noise scale",
+        "the true tracking error"
+      ]
+    },
+    "aggregate": {
+      "skip_step_count": 255,
+      "sample_step_count": 545,
+      "mean_abs_error_on_skip": 0.3947507345063615,
+      "mean_abs_error_on_sample": 0.45431169020538026,
+      "mean_sensor_gap_on_skip": 0.3974670895449122,
+      "mean_sensor_gap_on_sample": 0.4847666071489745,
+      "mean_uncertainty_on_skip": 0.3665194391308721,
+      "mean_uncertainty_on_sample": 0.6333036920491737,
+      "skipped_steps_with_abs_error_above_0_45": 90,
+      "fraction_of_skips_with_abs_error_above_0_45": 0.35294117647058826,
+      "mean_uncertainty_on_those_skips": 0.37461175763323856,
+      "sensor_frozen_on_every_skip": true,
+      "skip_run_count": 255,
+      "skip_run_length_mean": 1.0,
+      "skip_run_length_max": 1
+    },
+    "per_seed": [
+      {
+        "seed": 0,
+        "rmse": 0.22747351525385281,
+        "observations": 25.0,
+        "skip_count": 15,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 1,
+        "rmse": 0.3671115759673539,
+        "observations": 25.0,
+        "skip_count": 15,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 2,
+        "rmse": 0.5450441951354495,
+        "observations": 28.0,
+        "skip_count": 12,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 3,
+        "rmse": 0.5329545729139022,
+        "observations": 28.0,
+        "skip_count": 12,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 4,
+        "rmse": 0.5593997449225234,
+        "observations": 27.0,
+        "skip_count": 13,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 5,
+        "rmse": 0.4280746345754867,
+        "observations": 29.0,
+        "skip_count": 11,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 6,
+        "rmse": 0.5125320613426354,
+        "observations": 26.0,
+        "skip_count": 14,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 7,
+        "rmse": 0.5166862386537223,
+        "observations": 30.0,
+        "skip_count": 10,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 8,
+        "rmse": 0.43148034147247144,
+        "observations": 26.0,
+        "skip_count": 14,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 9,
+        "rmse": 0.6618488568932457,
+        "observations": 31.0,
+        "skip_count": 9,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 10,
+        "rmse": 0.7568142474188927,
+        "observations": 28.0,
+        "skip_count": 12,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 11,
+        "rmse": 0.26539338746581687,
+        "observations": 24.0,
+        "skip_count": 16,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 12,
+        "rmse": 0.36796097987040355,
+        "observations": 27.0,
+        "skip_count": 13,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 13,
+        "rmse": 0.5239718166875603,
+        "observations": 28.0,
+        "skip_count": 12,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 14,
+        "rmse": 0.27291040432622876,
+        "observations": 25.0,
+        "skip_count": 15,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 15,
+        "rmse": 0.41102483484308866,
+        "observations": 27.0,
+        "skip_count": 13,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 16,
+        "rmse": 0.3975020796779937,
+        "observations": 28.0,
+        "skip_count": 12,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 17,
+        "rmse": 0.3294996742359567,
+        "observations": 26.0,
+        "skip_count": 14,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 18,
+        "rmse": 0.4061275626048198,
+        "observations": 28.0,
+        "skip_count": 12,
+        "max_skip_run": 1
+      },
+      {
+        "seed": 19,
+        "rmse": 0.37784055828010954,
+        "observations": 29.0,
+        "skip_count": 11,
+        "max_skip_run": 1
+      }
+    ],
+    "notes": [
+      "The scored rule samples when uncertainty is greater than 0.45.",
+      "On a sample, uncertainty becomes 0.55 times its previous value plus 0.45 times the absolute innovation. That is a smoothed absolute residual, not a process-noise variance.",
+      "On a skip, uncertainty increases by 0.2, capped at 2.5. The truth's random-walk standard deviation is 0.35 and is not the increment.",
+      "The sampling rule does not take predicted tracking error, a separate observation cost, or a wait limit other than that flat increment.",
+      "The sensor moves only when a sample is taken. A skip leaves the sensor where it is while the truth keeps walking.",
+      "Across these seeds the sensor coordinate was unchanged on every skipped step.",
+      "Some skipped steps already had absolute tracking error above 0.45. The rule cannot respond to that error, because the error is not an input. The input is the uncertainty proxy, which is below 0.45 on every skip by construction.",
+      "Every skip on these seeds lasted one step. Adding 0.2 to the proxy put the next step back above 0.45."
+    ]
+  },
+  "probes": {
+    "analysis_id": "E227-F1-probes",
+    "predeclared_rule": "A probe supports a follow-up cost claim only if its mean RMSE is at most 1.05 times the scored feedback mean RMSE and its mean observation count is below 40. A pass does not replace the scored value-of-information result.",
+    "scored_feedback_rmse_mean": 0.38720408880327495,
+    "rmse_limit": 0.40656429324343873,
+    "observation_limit_exclusive": 40,
+    "iteration": "not_performed",
+    "probes": [
+      {
+        "id": "A_actuate_on_skip",
+        "factors_changed": [
+          "actuation continues on a skip"
+        ],
+        "factors_held": [
+          "sample when uncertainty > 0.45",
+          "skip growth +0.2"
+        ],
+        "question": "Does moving the sensor while refusing a sample keep the feedback error band at a lower observation count?",
+        "summary": {
+          "rmse_mean": 0.4472795461899885,
+          "rmse_std": 0.13106553398005588,
+          "observations_mean": 27.15,
+          "observations_std": 1.814415956487898
+        },
+        "predeclared_pass": false,
+        "replaces_scored_voi": false
+      },
+      {
+        "id": "B_process_std_growth",
+        "factors_changed": [
+          "on a skip, uncertainty grows by the 0.35 process-noise standard deviation"
+        ],
+        "factors_held": [
+          "sample when uncertainty > 0.45",
+          "sensor moves only on a sample"
+        ],
+        "question": "Does replacing the flat +0.2 growth with the known process-noise scale change the cost result?",
+        "summary": {
+          "rmse_mean": 0.4658987122994903,
+          "rmse_std": 0.15196730961466084,
+          "observations_mean": 29.3,
+          "observations_std": 0.8645047258706176
+        },
+        "predeclared_pass": false,
+        "replaces_scored_voi": false
+      },
+      {
+        "id": "C_predicted_error_cost_wait",
+        "factors_changed": [
+          "sample when predicted error exceeds 0.45 + 0.12, or when 0.35 * steps waited exceeds 0.45",
+          "sensor also moves on a skip"
+        ],
+        "factors_held": [
+          "on a skip the stored uncertainty still grows by 0.2",
+          "no retune after the run"
+        ],
+        "question": "Can one frozen rule that names predicted error, uncertainty, observation cost, and waiting meet the predeclared band?",
+        "summary": {
+          "rmse_mean": 0.4637292333859631,
+          "rmse_std": 0.11028963248631082,
+          "observations_mean": 24.7,
+          "observations_std": 1.3018205875255098
+        },
+        "predeclared_pass": false,
+        "replaces_scored_voi": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/brain-inspired/schemas/model-artifact-v0.1.schema.json",
+  "title": "Model Artifact Manifest v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "model_id",
+    "revision",
+    "artifact_format",
+    "artifact_sha256",
+    "byte_length",
+    "license_id",
+    "tokenizer_revision",
+    "created_at"
+  ],
+  "properties": {
+    "model_id": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "artifact_format": {
+      "enum": [
+        "safetensors",
+        "gguf",
+        "onnx",
+        "torch_state_dict",
+        "other"
+      ]
+    },
+    "artifact_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "byte_length": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "license_id": {
+      "type": "string"
+    },
+    "license_source_uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "tokenizer_revision": {
+      "type": "string"
+    },
+    "chat_template_revision": {
+      "type": "string"
+    },
+    "preprocessor_revision": {
+      "type": "string"
+    },
+    "base_model_id": {
+      "type": "string"
+    },
+    "adapter_type": {
+      "enum": [
+        "none",
+        "lora",
+        "qlora",
+        "dora",
+        "other"
+      ]
+    },
+    "training_data_manifest_ref": {
+      "type": "string"
+    },
+    "evaluation_report_ref": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

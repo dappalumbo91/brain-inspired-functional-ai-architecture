@@ -1,0 +1,247 @@
+{
+  "experiment_id": "E243",
+  "follows": "FQ-239",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_e233_scores": false,
+  "replaces_e239_scores": false,
+  "parameters_adjusted_after_results": false,
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "comparison": "The world noise is floor + slope * |sensor - truth|. The sensor follows a declared sinusoid and is not moved by any filter. Point and predictive and particle use an assumed slope and the filter's own belief. Residual uses only past innovations and the filter's predicted variance. Fixed uses the floor squared. Oracle uses the truth and the world slope and is diagnostic only. The mismatched condition keeps the world slope at 0.85 and sets the assumed slope to 0.25. This does not replace E233 or E239.",
+  "nominal_outside": 0.05,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 243,
+  "heldout_stream": 2430,
+  "primary": {
+    "matched": {
+      "world_slope": 0.85,
+      "assumed_slope": 0.85,
+      "sensor": "open_loop_sinusoid",
+      "estimators": {
+        "point": {
+          "rmse": 0.6320689160048218,
+          "variance_ratio": 2.5827603980719593,
+          "outside": 0.12625000000000003,
+          "receives_truth": false
+        },
+        "predictive": {
+          "rmse": 0.6043932864028021,
+          "variance_ratio": 0.9217274693683534,
+          "outside": 0.05874999999999999,
+          "receives_truth": false
+        },
+        "particle": {
+          "rmse": 0.6153496287375306,
+          "variance_ratio": 0.9934465721787715,
+          "outside": 0.06000000000000001,
+          "receives_truth": false
+        },
+        "residual": {
+          "rmse": 0.9118885585961749,
+          "variance_ratio": 3.6879497721215992,
+          "outside": 0.20125,
+          "receives_truth": false
+        },
+        "fixed": {
+          "rmse": 1.5738153673951483,
+          "variance_ratio": 200.30442076009155,
+          "outside": 0.7725000000000001,
+          "receives_truth": false
+        },
+        "oracle": {
+          "rmse": 0.6536579349469087,
+          "variance_ratio": 1.2290757343935417,
+          "outside": 0.08124999999999999,
+          "receives_truth": true
+        }
+      }
+    },
+    "mismatched": {
+      "world_slope": 0.85,
+      "assumed_slope": 0.25,
+      "sensor": "open_loop_sinusoid",
+      "estimators": {
+        "point": {
+          "rmse": 0.844222484643448,
+          "variance_ratio": 7.996435195593335,
+          "outside": 0.40125,
+          "receives_truth": false
+        },
+        "predictive": {
+          "rmse": 0.8202938527771236,
+          "variance_ratio": 5.693731685061558,
+          "outside": 0.34750000000000003,
+          "receives_truth": false
+        },
+        "particle": {
+          "rmse": 0.8206248002347584,
+          "variance_ratio": 5.7380133378227045,
+          "outside": 0.35125000000000006,
+          "receives_truth": false
+        },
+        "residual": {
+          "rmse": 0.7279575241726524,
+          "variance_ratio": 3.14270321113966,
+          "outside": 0.14,
+          "receives_truth": false
+        },
+        "fixed": {
+          "rmse": 1.4382407717730787,
+          "variance_ratio": 179.37574174773687,
+          "outside": 0.7287499999999999,
+          "receives_truth": false
+        },
+        "oracle": {
+          "rmse": 0.52016885999262,
+          "variance_ratio": 0.8893288321895542,
+          "outside": 0.0325,
+          "receives_truth": true
+        }
+      }
+    }
+  },
+  "heldout": {
+    "matched": {
+      "world_slope": 0.85,
+      "assumed_slope": 0.85,
+      "sensor": "open_loop_sinusoid",
+      "estimators": {
+        "point": {
+          "rmse": 0.6215836167106452,
+          "variance_ratio": 2.164627692567012,
+          "outside": 0.12125000000000001,
+          "receives_truth": false
+        },
+        "predictive": {
+          "rmse": 0.5335344854876587,
+          "variance_ratio": 0.7576318098545267,
+          "outside": 0.027499999999999997,
+          "receives_truth": false
+        },
+        "particle": {
+          "rmse": 0.53336598259568,
+          "variance_ratio": 0.7651386563796663,
+          "outside": 0.026249999999999996,
+          "receives_truth": false
+        },
+        "residual": {
+          "rmse": 0.7813190639134479,
+          "variance_ratio": 2.7362360624841497,
+          "outside": 0.18375,
+          "receives_truth": false
+        },
+        "fixed": {
+          "rmse": 1.4974005327704332,
+          "variance_ratio": 209.87674990042927,
+          "outside": 0.735,
+          "receives_truth": false
+        },
+        "oracle": {
+          "rmse": 0.5200419466268779,
+          "variance_ratio": 0.9621538507072064,
+          "outside": 0.04,
+          "receives_truth": true
+        }
+      }
+    },
+    "mismatched": {
+      "world_slope": 0.85,
+      "assumed_slope": 0.25,
+      "sensor": "open_loop_sinusoid",
+      "estimators": {
+        "point": {
+          "rmse": 0.9237764529441005,
+          "variance_ratio": 9.840046904404208,
+          "outside": 0.41625000000000006,
+          "receives_truth": false
+        },
+        "predictive": {
+          "rmse": 0.8877220763854607,
+          "variance_ratio": 6.642580130679032,
+          "outside": 0.37125,
+          "receives_truth": false
+        },
+        "particle": {
+          "rmse": 0.8916472487878304,
+          "variance_ratio": 6.842202582624116,
+          "outside": 0.37125,
+          "receives_truth": false
+        },
+        "residual": {
+          "rmse": 0.7402812901418033,
+          "variance_ratio": 2.6902152227509637,
+          "outside": 0.1525,
+          "receives_truth": false
+        },
+        "fixed": {
+          "rmse": 1.5223630901257328,
+          "variance_ratio": 202.93148105046546,
+          "outside": 0.7512500000000001,
+          "receives_truth": false
+        },
+        "oracle": {
+          "rmse": 0.6428889823159204,
+          "variance_ratio": 1.1614463878402395,
+          "outside": 0.07375,
+          "receives_truth": true
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_predictive_variance_beats_point_and_fixed_when_the_slope_matches": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "With world slope 0.85 and the same assumed slope, the belief expectation is closer to a variance ratio of 1 than the point estimate and closer than the fixed floor. Both blocks. RMSE is not this rule."
+    },
+    "H2_particles_track_the_closed_form_expectation": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "On the matched slope, the particle average and the closed-form expectation differ by less than 0.15 in variance ratio. Both blocks. Neither receives the truth."
+    },
+    "H3_residual_variance_is_closer_than_slope_assuming_arms_under_mismatch": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "World slope 0.85, assumed slope 0.25. The innovation residual, which does not use a slope or the truth, is closer to a variance ratio of 1 than the point arm, the belief expectation, and the fixed floor. Both blocks. A miss means this residual rule did not generalize."
+    },
+    "H4_truth_is_available_only_to_the_diagnostic_oracle": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "Point, predictive, particle, residual, and fixed set receives_truth false. Oracle sets it true and is not an available estimator. Every arm records RMSE, variance ratio, and the fraction of errors outside 1.96 posterior standard deviations."
+    }
+  },
+  "preserved_benchmarks": {
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711"
+  }
+}

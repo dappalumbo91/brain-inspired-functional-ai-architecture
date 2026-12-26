@@ -1,0 +1,19 @@
+{
+  "host": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.15",
+  "samples": 4,
+  "idle_samples": 3,
+  "cpu_probe_seconds": 2.0,
+  "peak_process_rss_mb": 99.17578125,
+  "peak_vram_used_mib": 838.0,
+  "gpu_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 5070",
+  "package_power_w": null,
+  "notes": [
+    "Sampling interval is about one second.",
+    "CPU package power was not exposed by this sampler.",
+    "No model inference workload was run in the smoke test.",
+    "The CPU probe is a 512x512 matmul loop for a few seconds."
+  ],
+  "finished_at": "2026-12-24T07:36:58.346288+00:00"
+}

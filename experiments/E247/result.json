@@ -1,0 +1,387 @@
+{
+  "experiment_id": "E247",
+  "follows": "E240",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "installed_in_runtime": false,
+  "replaces_e240_scores": false,
+  "parameters_adjusted_after_results": false,
+  "evidence_labels": {
+    "implementation_verification": "not_applicable",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "comparison": "Four arms share each draw, the update count, and a weight matrix of shape 4 by 32. Order features are right-aligned one-hots in eight slots. Symbol counts ignore order. Transition counts are adjacent pairs. Shuffled order features permute each window. Window-length arms use the same eight slots, so a shorter window leaves the left slots at zero. This does not choose a temporal-memory architecture.",
+  "constants": {
+    "alphabet": 4,
+    "feature_dim": 32,
+    "train_steps": 200,
+    "retention_steps": 80,
+    "late_window": 40,
+    "learning_rate": 0.5,
+    "base_window": 6,
+    "base_fidelity": 0.85,
+    "base_walk": 24
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 247,
+  "heldout_stream": 2470,
+  "primary": {
+    "successor_base": {
+      "order": {
+        "late_accuracy": 0.8325000000000001,
+        "retention_accuracy": 0.781875
+      },
+      "symbol_count": {
+        "late_accuracy": 0.5237499999999999,
+        "retention_accuracy": 0.505625
+      },
+      "transition": {
+        "late_accuracy": 0.5987500000000001,
+        "retention_accuracy": 0.5643750000000001
+      },
+      "shuffled": {
+        "late_accuracy": 0.42625,
+        "retention_accuracy": 0.43187500000000006
+      }
+    },
+    "fidelity_1": {
+      "order": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "symbol_count": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "transition": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "shuffled": {
+        "late_accuracy": 0.905,
+        "retention_accuracy": 0.9218749999999998
+      }
+    },
+    "fidelity_0.55": {
+      "order": {
+        "late_accuracy": 0.49624999999999997,
+        "retention_accuracy": 0.53
+      },
+      "symbol_count": {
+        "late_accuracy": 0.2825,
+        "retention_accuracy": 0.323125
+      },
+      "transition": {
+        "late_accuracy": 0.33125000000000004,
+        "retention_accuracy": 0.358125
+      },
+      "shuffled": {
+        "late_accuracy": 0.30750000000000005,
+        "retention_accuracy": 0.29624999999999996
+      }
+    },
+    "biased": {
+      "order": {
+        "late_accuracy": 0.6012500000000001,
+        "retention_accuracy": 0.6000000000000001
+      },
+      "symbol_count": {
+        "late_accuracy": 0.5800000000000001,
+        "retention_accuracy": 0.5249999999999999
+      },
+      "transition": {
+        "late_accuracy": 0.60625,
+        "retention_accuracy": 0.5462499999999999
+      },
+      "shuffled": {
+        "late_accuracy": 0.6224999999999999,
+        "retention_accuracy": 0.585
+      }
+    },
+    "walk_12": {
+      "order": {
+        "late_accuracy": 0.8237499999999999,
+        "retention_accuracy": 0.8087500000000001
+      },
+      "symbol_count": {
+        "late_accuracy": 0.48375,
+        "retention_accuracy": 0.4812499999999999
+      },
+      "transition": {
+        "late_accuracy": 0.62375,
+        "retention_accuracy": 0.584375
+      },
+      "shuffled": {
+        "late_accuracy": 0.44125,
+        "retention_accuracy": 0.43062500000000004
+      }
+    },
+    "walk_48": {
+      "order": {
+        "late_accuracy": 0.8375,
+        "retention_accuracy": 0.8381250000000001
+      },
+      "symbol_count": {
+        "late_accuracy": 0.47000000000000003,
+        "retention_accuracy": 0.4931249999999999
+      },
+      "transition": {
+        "late_accuracy": 0.5687499999999999,
+        "retention_accuracy": 0.6312500000000001
+      },
+      "shuffled": {
+        "late_accuracy": 0.42874999999999996,
+        "retention_accuracy": 0.45437500000000003
+      }
+    },
+    "copy_last": {
+      "window_2": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "window_4": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "window_8": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      }
+    },
+    "lag5": {
+      "window_2": {
+        "late_accuracy": 0.23875000000000002,
+        "retention_accuracy": 0.23937499999999998
+      },
+      "window_4": {
+        "late_accuracy": 0.26375,
+        "retention_accuracy": 0.25312499999999993
+      },
+      "window_8": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      }
+    },
+    "transfer": {
+      "order": {
+        "same_rule": 0.843125,
+        "inverse_rule": 0.05625
+      },
+      "shuffled": {
+        "same_rule": 0.4781250000000001,
+        "inverse_rule": 0.205625
+      }
+    }
+  },
+  "heldout": {
+    "successor_base": {
+      "order": {
+        "late_accuracy": 0.83375,
+        "retention_accuracy": 0.840625
+      },
+      "symbol_count": {
+        "late_accuracy": 0.53,
+        "retention_accuracy": 0.5718750000000001
+      },
+      "transition": {
+        "late_accuracy": 0.625,
+        "retention_accuracy": 0.6431250000000002
+      },
+      "shuffled": {
+        "late_accuracy": 0.4812499999999999,
+        "retention_accuracy": 0.446875
+      }
+    },
+    "fidelity_1": {
+      "order": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "symbol_count": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "transition": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "shuffled": {
+        "late_accuracy": 0.8874999999999998,
+        "retention_accuracy": 0.9168749999999999
+      }
+    },
+    "fidelity_0.55": {
+      "order": {
+        "late_accuracy": 0.5475,
+        "retention_accuracy": 0.52125
+      },
+      "symbol_count": {
+        "late_accuracy": 0.30125,
+        "retention_accuracy": 0.29875
+      },
+      "transition": {
+        "late_accuracy": 0.3725,
+        "retention_accuracy": 0.346875
+      },
+      "shuffled": {
+        "late_accuracy": 0.305,
+        "retention_accuracy": 0.27875
+      }
+    },
+    "biased": {
+      "order": {
+        "late_accuracy": 0.63625,
+        "retention_accuracy": 0.634375
+      },
+      "symbol_count": {
+        "late_accuracy": 0.5975,
+        "retention_accuracy": 0.6031249999999999
+      },
+      "transition": {
+        "late_accuracy": 0.6012500000000001,
+        "retention_accuracy": 0.61875
+      },
+      "shuffled": {
+        "late_accuracy": 0.63375,
+        "retention_accuracy": 0.625
+      }
+    },
+    "walk_12": {
+      "order": {
+        "late_accuracy": 0.7949999999999999,
+        "retention_accuracy": 0.7918749999999999
+      },
+      "symbol_count": {
+        "late_accuracy": 0.52,
+        "retention_accuracy": 0.490625
+      },
+      "transition": {
+        "late_accuracy": 0.595,
+        "retention_accuracy": 0.6100000000000001
+      },
+      "shuffled": {
+        "late_accuracy": 0.43624999999999997,
+        "retention_accuracy": 0.45624999999999993
+      }
+    },
+    "walk_48": {
+      "order": {
+        "late_accuracy": 0.8099999999999999,
+        "retention_accuracy": 0.819375
+      },
+      "symbol_count": {
+        "late_accuracy": 0.50625,
+        "retention_accuracy": 0.47625
+      },
+      "transition": {
+        "late_accuracy": 0.58125,
+        "retention_accuracy": 0.5774999999999999
+      },
+      "shuffled": {
+        "late_accuracy": 0.45375,
+        "retention_accuracy": 0.43187499999999995
+      }
+    },
+    "copy_last": {
+      "window_2": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "window_4": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      },
+      "window_8": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      }
+    },
+    "lag5": {
+      "window_2": {
+        "late_accuracy": 0.25625000000000003,
+        "retention_accuracy": 0.25749999999999995
+      },
+      "window_4": {
+        "late_accuracy": 0.26499999999999996,
+        "retention_accuracy": 0.246875
+      },
+      "window_8": {
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0
+      }
+    },
+    "transfer": {
+      "order": {
+        "same_rule": 0.8237499999999999,
+        "inverse_rule": 0.08999999999999998
+      },
+      "shuffled": {
+        "same_rule": 0.464375,
+        "inverse_rule": 0.195625
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_local_order_beats_frequency_transition_and_shuffle": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Successor label, fidelity 0.85, window 6, walk 24. The order arm's late accuracy exceeds symbol counts and shuffled windows by 0.08 and transition counts by 0.05. Retention keeps a 0.05 gap against symbol counts and shuffled windows. Same parameter count and update count. Both blocks."
+    },
+    "H2_longer_window_helps_only_when_the_label_is_inside_it": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Capacity is 8 slots by 4 symbols for every window. On an i.i.d. copy of the last symbol, window 2 reaches at least 0.80 and window 8 is not more than 0.10 above it. On a symbol five steps back, window 2 stays at or below 0.40 and window 8 leads it by at least 0.20. Both blocks."
+    },
+    "H3_same_rule_sequences_transfer_and_the_inverse_rule_does_not": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "After successor training, a frozen readout on new successor walks reaches at least 0.70 and beats the shuffled arm by 0.08. The same weights on predecessor walks stay at or below 0.45. Both blocks."
+    },
+    "H4_boundary_noise_bias_and_walk_length": {
+      "supported": false,
+      "evidence_label": "boundary_report",
+      "rule": "The ordered-minus-shuffled late gap stays at least 0.05 at fidelity 1, fidelity 0.55, a 0.70 bias toward symbol 0, and walk lengths 12 and 48. This boundary does not decide the synthetic label. A miss is a condition, not a retune."
+    }
+  },
+  "preserved_benchmarks": {
+    "E226": "fafdf95643302d523cf7ab2600eb5692c66e48fb7507c47c5bf8721a04fb3686",
+    "E227": "39e74d536c586d84400f3020a8da06ff65cb5fdd7c20930765a4058f6ea38159",
+    "E228": "b9c8b95b9ce7655556e6a0c4b44d4598c03386db58e6cf7b6e26adb2f97c84e5",
+    "E229": "fb35468c6658f79b8049040040480aebac1128f3a27f46f6197ea5879870fc89",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711",
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E236": "ddb77348370af2b772a1bdbe3fc2b1ad3b71629ae9b63f7f7ba13979cdf6b6f6",
+    "E237": "c9a2f26b47fecfddf8f0d376e73be24f702a34f29e7db6d7b37d00130fdce63e",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E240": "df75c0e4bb6aaf9d500d5c9a9473b4bfd28ff3435f20585371725faa79eb1e7d",
+    "E241": "c54b339d804a7e235b387a34f964ac34561cd4b49fbfdbf56f0d5a0dacf0b555",
+    "E242": "60de814ef565cec73a523bde29da1c85ffe0f8cf2fb973bc8bc003d49d4206fd",
+    "E243": "4bb269b642ba59984d4be896d9e84995533d904bf8c89816d38066d556b1de8f"
+  }
+}

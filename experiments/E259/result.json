@@ -1,0 +1,1321 @@
+{
+  "experiment_id": "E259",
+  "follows": "D-030",
+  "continues": "E254",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "installed_in_runtime": false,
+  "adds_a_loop": false,
+  "filter_promoted": false,
+  "parameters_adjusted_after_results": false,
+  "replaces_e246_scores": false,
+  "replaces_e254_scores": false,
+  "replaces_e233_scores": false,
+  "replaces_e258_scores": false,
+  "within_0_25_is_a_pass_rule": false,
+  "truth_is_an_input_to_the_estimator": false,
+  "additional_particle_counts_were_added": false,
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "implementation_audit": {
+    "e246_particle_count": 32,
+    "e246_update": "Each step draws a new cloud from a normal distribution centered on the previous posterior mean, with width equal to the square root of the previous posterior variance plus the process variance. Particles do not persist. Weights do not persist. The likelihood is the state-dependent Gaussian: scale equals the noise floor plus the slope times the absolute sensor gap, floored at 1e-6. The log weight is minus one half of the squared residual over the squared scale, minus the log scale. The largest log weight is subtracted before the exponential. The constant 2\u03c0 term is omitted and cancels. The posterior mean is the weighted mean. The posterior variance is the weighted second moment, floored at 1e-8. The E246 update does not resample and does not compute an effective sample size. The hidden state is not an argument.",
+    "collapsed_is_a_resampling_particle_filter": false,
+    "collapsed_persists_particles": false,
+    "collapsed_persists_weights": false,
+    "carried_is_a_bootstrap_filter": true,
+    "carried_resamples_every_step": true,
+    "carried_resample_method": "systematic",
+    "carried_resample_is_ess_gated": false,
+    "carried_variance_scored_before_resample": true,
+    "proposal_collapsed": "normal(previous mean, sqrt(previous variance + process variance))",
+    "proposal_carried": "previous particle plus an independent normal process draw",
+    "truth_enters_proposal_or_weights": false,
+    "matched_cell_calls_existing_functions_at_slope_zero": true,
+    "slope_zero_scale": 0.12,
+    "mismatched_scale_uses_adapter": true,
+    "adapter_matches_existing_functions_at_the_noise_floor": true,
+    "state_dependent_law_has_no_closed_form_kalman_posterior": true,
+    "e246_and_e254_are_not_rescored": true,
+    "within_gap_is_a_pass_rule": false,
+    "particle_counts": [
+      32,
+      128,
+      512
+    ],
+    "diagnostic_gap": 0.25
+  },
+  "references": {
+    "kalman_linear_gaussian": "https://link.springer.com/article/10.1186/s13634-015-0216-z",
+    "doucet_johansen_tutorial": "https://www.cs.miami.edu/home/visser/csc398-files/doucet-johansen-particle-filter-tutorial.pdf",
+    "equations_copied_from_those_documents": false,
+    "analytical_update": "the existing scalar _kalman predict-update"
+  },
+  "comparison": "Two questions stay separate. Approximation asks whether the particle cloud matches the posterior of the model it was given. Model accuracy asks whether that model describes the process that generated the observations. On the matched cell the observation scale is the constant noise floor, the existing slope-zero update is that model, and the Kalman filter is the analytical posterior of the generating process. On the shared-wrong-noise cell both the particles and the Kalman filter use standard deviation 0.50 while the data were generated at the noise floor. Agreement with that Kalman filter is still approximation quality. It is not accuracy against the generating process. The collapsed arm is not a resampling particle filter. The carried arm is a bootstrap filter with systematic resampling on every step. Counts stay at 32, 128, and 512. The 0.25 band stays a diagnostic. Truth is a score and not an input. A smaller error at 512 particles does not install a filter.",
+  "constants": {
+    "process_std": 0.35,
+    "initial_variance": 1.0,
+    "initial_mean": 0.0,
+    "noise_floor": 0.12,
+    "mismatched_observation_std": 0.5,
+    "track_steps": 40,
+    "calibration_z": 1.96,
+    "nominal_coverage": 0.9500042097035593,
+    "variance_floor": 1e-08,
+    "particle_counts": [
+      32,
+      128,
+      512
+    ],
+    "timing_repeats": 100,
+    "memory_probe_stream": 2591,
+    "diagnostic_gap": 0.25,
+    "e246_trajectory_starts_at_zero": true,
+    "e259_initial_state_is_drawn_from_the_filter_prior": true
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 259,
+  "heldout_stream": 2590,
+  "primary": {
+    "matched_linear_gaussian": {
+      "generating_observation_std": 0.12,
+      "assumed_observation_std": 0.12,
+      "generating_observation_variance": 0.0144,
+      "assumed_observation_variance": 0.0144,
+      "use_existing_slope_zero_update": true,
+      "kalman_is_the_generating_process_posterior": true,
+      "kalman": {
+        "receives_truth": false,
+        "rmse_vs_truth": 0.11459748732144401,
+        "std_rmse_across_seeds": 0.01559280500309449,
+        "variance_ratio_vs_truth": 1.0241281023167068,
+        "within_0.25_of_one": true,
+        "coverage": 0.94375,
+        "std_coverage_across_seeds": 0.03705880817238857,
+        "nominal_coverage": 0.9500042097035593,
+        "within_gap_is_a_pass_rule": false,
+        "coverage_is_a_pass_rule": false,
+        "scoring_process_time_seconds": 0.0,
+        "resource_updates": 40
+      },
+      "estimators": {
+        "collapsed": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.053223931122237535,
+              "std_rmse_mean_across_seeds": 0.025223002752982133,
+              "mean_signed_mean_error": -0.003918208007334103,
+              "rmse_variance": 0.005285707185268259,
+              "std_rmse_variance_across_seeds": 0.0016460047808745325,
+              "mean_variance_ratio": 0.9335472010348169,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.1267756072020107,
+              "std_rmse_across_seeds": 0.0210050746054451,
+              "variance_ratio": 7375.700060552944,
+              "within_0.25_of_one": false,
+              "coverage": 0.885,
+              "std_coverage_across_seeds": 0.06509102937627548,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.3080535120958097,
+              "mean_max_weight": 0.20280326604796928
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.046875,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.078125,
+              "probe_process_time_seconds_per_repeat": 0.00078125,
+              "tracemalloc_peak_bytes": 5160,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.022910900468850474,
+              "std_rmse_mean_across_seeds": 0.01523389043195141,
+              "mean_signed_mean_error": -0.00016336186192717587,
+              "rmse_variance": 0.002509272574878509,
+              "std_rmse_variance_across_seeds": 0.0006299748440050857,
+              "mean_variance_ratio": 0.9782657261212695,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.11700780038621716,
+              "std_rmse_across_seeds": 0.015711426250861766,
+              "variance_ratio": 1.881113934238861,
+              "within_0.25_of_one": false,
+              "coverage": 0.9287500000000002,
+              "std_coverage_across_seeds": 0.05018059490742568,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.30259224890734837,
+              "mean_max_weight": 0.06157894479042496
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.0,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.109375,
+              "probe_process_time_seconds_per_repeat": 0.00109375,
+              "tracemalloc_peak_bytes": 8512,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.011239681612435222,
+              "std_rmse_mean_across_seeds": 0.00777868625626178,
+              "mean_signed_mean_error": 0.0002210505985611578,
+              "rmse_variance": 0.0013611886611464333,
+              "std_rmse_variance_across_seeds": 0.00045057114024720895,
+              "mean_variance_ratio": 0.9920593661409361,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.1149166020506128,
+              "std_rmse_across_seeds": 0.015185254020380184,
+              "variance_ratio": 1.075282717830382,
+              "within_0.25_of_one": true,
+              "coverage": 0.9374999999999998,
+              "std_coverage_across_seeds": 0.0417542938226906,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.3035490758375326,
+              "mean_max_weight": 0.01715986229559583
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.015625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.125,
+              "probe_process_time_seconds_per_repeat": 0.00125,
+              "tracemalloc_peak_bytes": 23872,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        },
+        "carried": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.05290121628144676,
+              "std_rmse_mean_across_seeds": 0.024583805306662387,
+              "mean_signed_mean_error": -0.0023005050262424383,
+              "rmse_variance": 0.005782057660325318,
+              "std_rmse_variance_across_seeds": 0.0017881611832291431,
+              "mean_variance_ratio": 0.9558403727624507,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.12780546860503464,
+              "std_rmse_across_seeds": 0.021094745228335866,
+              "variance_ratio": 80.33429327412529,
+              "within_0.25_of_one": false,
+              "coverage": 0.8925000000000001,
+              "std_coverage_across_seeds": 0.045233313294285094,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.3048887316172888,
+              "mean_max_weight": 0.2063881397245766
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.015625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.140625,
+              "probe_process_time_seconds_per_repeat": 0.00140625,
+              "tracemalloc_peak_bytes": 11006,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.018470904187370643,
+              "std_rmse_mean_across_seeds": 0.003737706100452997,
+              "mean_signed_mean_error": 0.0005882206030938667,
+              "rmse_variance": 0.0026283729775386,
+              "std_rmse_variance_across_seeds": 0.0006699802923041254,
+              "mean_variance_ratio": 0.9808469036880725,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.11643733422821886,
+              "std_rmse_across_seeds": 0.016163978312290748,
+              "variance_ratio": 6.92839016820732,
+              "within_0.25_of_one": false,
+              "coverage": 0.9299999999999999,
+              "std_coverage_across_seeds": 0.05293988646519151,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.3024625394536634,
+              "mean_max_weight": 0.061576306881778564
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.0,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.15625,
+              "probe_process_time_seconds_per_repeat": 0.0015625,
+              "tracemalloc_peak_bytes": 16982,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.009360330272138482,
+              "std_rmse_mean_across_seeds": 0.002666592540208007,
+              "mean_signed_mean_error": -0.0005468137314811345,
+              "rmse_variance": 0.0012896519927824942,
+              "std_rmse_variance_across_seeds": 0.00034118107697757516,
+              "mean_variance_ratio": 0.9991848420312518,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.11555058270620197,
+              "std_rmse_across_seeds": 0.016061005066594743,
+              "variance_ratio": 1.0762124263789847,
+              "within_0.25_of_one": true,
+              "coverage": 0.93875,
+              "std_coverage_across_seeds": 0.04477649171748848,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.3035065639603373,
+              "mean_max_weight": 0.01665679198395194
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.0625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.203125,
+              "probe_process_time_seconds_per_repeat": 0.00203125,
+              "tracemalloc_peak_bytes": 41590,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        }
+      }
+    },
+    "shared_wrong_noise": {
+      "generating_observation_std": 0.12,
+      "assumed_observation_std": 0.5,
+      "generating_observation_variance": 0.0144,
+      "assumed_observation_variance": 0.25,
+      "use_existing_slope_zero_update": false,
+      "kalman_is_the_generating_process_posterior": false,
+      "kalman": {
+        "receives_truth": false,
+        "rmse_vs_truth": 0.21787820240152683,
+        "std_rmse_across_seeds": 0.03719826755010724,
+        "variance_ratio_vs_truth": 0.3881163171082217,
+        "within_0.25_of_one": false,
+        "coverage": 1.0,
+        "std_coverage_across_seeds": 0.0,
+        "nominal_coverage": 0.9500042097035593,
+        "within_gap_is_a_pass_rule": false,
+        "coverage_is_a_pass_rule": false,
+        "scoring_process_time_seconds": 0.0,
+        "resource_updates": 40
+      },
+      "estimators": {
+        "collapsed": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.07860243086691175,
+              "std_rmse_mean_across_seeds": 0.014038880551070339,
+              "mean_signed_mean_error": -0.0015031132574937246,
+              "rmse_variance": 0.02889663029696362,
+              "std_rmse_variance_across_seeds": 0.005270951905889966,
+              "mean_variance_ratio": 0.9728825163582024,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.23555280348201285,
+              "std_rmse_across_seeds": 0.04216229187424783,
+              "variance_ratio": 0.53532802820802,
+              "within_0.25_of_one": false,
+              "coverage": 0.9825000000000003,
+              "std_coverage_across_seeds": 0.030457044816386385,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7680284391167468,
+              "mean_max_weight": 0.057326981477475634
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.0,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.078125,
+              "probe_process_time_seconds_per_repeat": 0.00078125,
+              "tracemalloc_peak_bytes": 5160,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.03972091800822726,
+              "std_rmse_mean_across_seeds": 0.004725689412019251,
+              "mean_signed_mean_error": -0.002267919219543138,
+              "rmse_variance": 0.014912525235400945,
+              "std_rmse_variance_across_seeds": 0.0022633837998429734,
+              "mean_variance_ratio": 0.9982565074173912,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.22047353907099337,
+              "std_rmse_across_seeds": 0.03439582363083867,
+              "variance_ratio": 0.40840617653869354,
+              "within_0.25_of_one": false,
+              "coverage": 0.9962500000000001,
+              "std_coverage_across_seeds": 0.009158688713313087,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7675785454674336,
+              "mean_max_weight": 0.01418651021146906
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.03125,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.078125,
+              "probe_process_time_seconds_per_repeat": 0.00078125,
+              "tracemalloc_peak_bytes": 8512,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.018551083566401644,
+              "std_rmse_mean_across_seeds": 0.002619986329810155,
+              "mean_signed_mean_error": 0.0006393294591301444,
+              "rmse_variance": 0.007325664493630267,
+              "std_rmse_variance_across_seeds": 0.001078704066075131,
+              "mean_variance_ratio": 0.9957696509030562,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.22027176997189146,
+              "std_rmse_across_seeds": 0.037518092407671795,
+              "variance_ratio": 0.40279038896915836,
+              "within_0.25_of_one": false,
+              "coverage": 0.99875,
+              "std_coverage_across_seeds": 0.0055901699437494795,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7676782148980756,
+              "mean_max_weight": 0.0035531634689240305
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.015625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.125,
+              "probe_process_time_seconds_per_repeat": 0.00125,
+              "tracemalloc_peak_bytes": 23872,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        },
+        "carried": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.07183266694603191,
+              "std_rmse_mean_across_seeds": 0.01892382457259291,
+              "mean_signed_mean_error": -0.0033061763806663666,
+              "rmse_variance": 0.02975928702388228,
+              "std_rmse_variance_across_seeds": 0.003973915817573732,
+              "mean_variance_ratio": 0.9920627613052998,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.23433026311578692,
+              "std_rmse_across_seeds": 0.042056175303379136,
+              "variance_ratio": 0.5212293557832429,
+              "within_0.25_of_one": false,
+              "coverage": 0.985,
+              "std_coverage_across_seeds": 0.024868072957742005,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7651957015734258,
+              "mean_max_weight": 0.057627460285760934
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.046875,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.109375,
+              "probe_process_time_seconds_per_repeat": 0.00109375,
+              "tracemalloc_peak_bytes": 11006,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.03293572965572759,
+              "std_rmse_mean_across_seeds": 0.0060386038934529115,
+              "mean_signed_mean_error": -0.0004588550961320769,
+              "rmse_variance": 0.014689466358235365,
+              "std_rmse_variance_across_seeds": 0.0024211807354266074,
+              "mean_variance_ratio": 0.9972898697391349,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.22235355737300716,
+              "std_rmse_across_seeds": 0.03608647611816572,
+              "variance_ratio": 0.4110297505819066,
+              "within_0.25_of_one": false,
+              "coverage": 0.9974999999999999,
+              "std_coverage_across_seeds": 0.007694837640638664,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7668336522114182,
+              "mean_max_weight": 0.014298928920676413
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.015625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.125,
+              "probe_process_time_seconds_per_repeat": 0.00125,
+              "tracemalloc_peak_bytes": 16923,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.016388529710947515,
+              "std_rmse_mean_across_seeds": 0.0021173643865817697,
+              "mean_signed_mean_error": 0.0016644475295246833,
+              "rmse_variance": 0.0068888349330132005,
+              "std_rmse_variance_across_seeds": 0.0010806299336740964,
+              "mean_variance_ratio": 0.9987821280374565,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.21933863349224092,
+              "std_rmse_across_seeds": 0.03725658690473535,
+              "variance_ratio": 0.39650236146606044,
+              "within_0.25_of_one": false,
+              "coverage": 0.9974999999999999,
+              "std_coverage_across_seeds": 0.007694837640638664,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7662095768735163,
+              "mean_max_weight": 0.0035541761263052987
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.046875,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.203125,
+              "probe_process_time_seconds_per_repeat": 0.00203125,
+              "tracemalloc_peak_bytes": 41590,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "heldout": {
+    "matched_linear_gaussian": {
+      "generating_observation_std": 0.12,
+      "assumed_observation_std": 0.12,
+      "generating_observation_variance": 0.0144,
+      "assumed_observation_variance": 0.0144,
+      "use_existing_slope_zero_update": true,
+      "kalman_is_the_generating_process_posterior": true,
+      "kalman": {
+        "receives_truth": false,
+        "rmse_vs_truth": 0.11001631343696924,
+        "std_rmse_across_seeds": 0.00998646100682835,
+        "variance_ratio_vs_truth": 0.9352558501709101,
+        "within_0.25_of_one": true,
+        "coverage": 0.9612499999999999,
+        "std_coverage_across_seeds": 0.02977437082281902,
+        "nominal_coverage": 0.9500042097035593,
+        "within_gap_is_a_pass_rule": false,
+        "coverage_is_a_pass_rule": false,
+        "scoring_process_time_seconds": 0.0,
+        "resource_updates": 40
+      },
+      "estimators": {
+        "collapsed": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.07164010296888702,
+              "std_rmse_mean_across_seeds": 0.04163994936393334,
+              "mean_signed_mean_error": -0.0014950870141062853,
+              "rmse_variance": 0.0054024801453672975,
+              "std_rmse_variance_across_seeds": 0.0012415866816120947,
+              "mean_variance_ratio": 0.9428676372208376,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.1318652215252561,
+              "std_rmse_across_seeds": 0.028741076068645725,
+              "variance_ratio": 154500.77419528126,
+              "within_0.25_of_one": false,
+              "coverage": 0.8887500000000002,
+              "std_coverage_across_seeds": 0.06411082099319156,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.30577184589482176,
+              "mean_max_weight": 0.2075433254496281
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.015625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.09375,
+              "probe_process_time_seconds_per_repeat": 0.0009375,
+              "tracemalloc_peak_bytes": 5160,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.03242981393586388,
+              "std_rmse_mean_across_seeds": 0.028386803804240288,
+              "mean_signed_mean_error": 0.002449989458447645,
+              "rmse_variance": 0.002737269003382711,
+              "std_rmse_variance_across_seeds": 0.000708506758237233,
+              "mean_variance_ratio": 0.9817500682589179,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.11693245096680946,
+              "std_rmse_across_seeds": 0.016725556634178892,
+              "variance_ratio": 15.54697159845234,
+              "within_0.25_of_one": false,
+              "coverage": 0.93125,
+              "std_coverage_across_seeds": 0.04282384357980222,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.30073062385038873,
+              "mean_max_weight": 0.06836543764936687
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.046875,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.09375,
+              "probe_process_time_seconds_per_repeat": 0.0009375,
+              "tracemalloc_peak_bytes": 8512,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.012556213229967066,
+              "std_rmse_mean_across_seeds": 0.01220293190149875,
+              "mean_signed_mean_error": 0.00046105178230931566,
+              "rmse_variance": 0.0013561481684378337,
+              "std_rmse_variance_across_seeds": 0.0005823037870513833,
+              "mean_variance_ratio": 0.9931127310420148,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.11154354790374857,
+              "std_rmse_across_seeds": 0.011941806954730303,
+              "variance_ratio": 1.15700727490296,
+              "within_0.25_of_one": true,
+              "coverage": 0.95625,
+              "std_coverage_across_seeds": 0.03331962437394895,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.3037524772012704,
+              "mean_max_weight": 0.01993636207667404
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.015625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.140625,
+              "probe_process_time_seconds_per_repeat": 0.00140625,
+              "tracemalloc_peak_bytes": 23872,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        },
+        "carried": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.055759181940479366,
+              "std_rmse_mean_across_seeds": 0.030903372055733326,
+              "mean_signed_mean_error": 0.0010415564362155423,
+              "rmse_variance": 0.005624828232153744,
+              "std_rmse_variance_across_seeds": 0.0015002929449690245,
+              "mean_variance_ratio": 0.9370210201157617,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.1248742399065244,
+              "std_rmse_across_seeds": 0.024233711541921193,
+              "variance_ratio": 14104.787771539422,
+              "within_0.25_of_one": false,
+              "coverage": 0.9012500000000001,
+              "std_coverage_across_seeds": 0.05286215938397563,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.3054350245811418,
+              "mean_max_weight": 0.20191120830746256
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.03125,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.125,
+              "probe_process_time_seconds_per_repeat": 0.00125,
+              "tracemalloc_peak_bytes": 10947,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.02203296247789047,
+              "std_rmse_mean_across_seeds": 0.014079825722617366,
+              "mean_signed_mean_error": 0.0009825638431106485,
+              "rmse_variance": 0.0031529201756654106,
+              "std_rmse_variance_across_seeds": 0.0012458710907696752,
+              "mean_variance_ratio": 0.9913691626918757,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.11263883159459298,
+              "std_rmse_across_seeds": 0.011091809908782077,
+              "variance_ratio": 2885.7351140259825,
+              "within_0.25_of_one": false,
+              "coverage": 0.9487500000000001,
+              "std_coverage_across_seeds": 0.035794552658190884,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.30282731770192545,
+              "mean_max_weight": 0.0627775465147941
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.03125,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.125,
+              "probe_process_time_seconds_per_repeat": 0.00125,
+              "tracemalloc_peak_bytes": 16923,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.018571080708836767,
+              "std_rmse_mean_across_seeds": 0.023603215159735954,
+              "mean_signed_mean_error": -0.0006076118239909985,
+              "rmse_variance": 0.0014525773066157359,
+              "std_rmse_variance_across_seeds": 0.0005279622917792335,
+              "mean_variance_ratio": 0.991356827787056,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.11372716920961652,
+              "std_rmse_across_seeds": 0.01558787957331594,
+              "variance_ratio": 2.993902734488444,
+              "within_0.25_of_one": false,
+              "coverage": 0.9562500000000002,
+              "std_coverage_across_seeds": 0.03331962437394893,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.30132122871641426,
+              "mean_max_weight": 0.02030560362376019
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.03125,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.21875,
+              "probe_process_time_seconds_per_repeat": 0.0021875,
+              "tracemalloc_peak_bytes": 41531,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        }
+      }
+    },
+    "shared_wrong_noise": {
+      "generating_observation_std": 0.12,
+      "assumed_observation_std": 0.5,
+      "generating_observation_variance": 0.0144,
+      "assumed_observation_variance": 0.25,
+      "use_existing_slope_zero_update": false,
+      "kalman_is_the_generating_process_posterior": false,
+      "kalman": {
+        "receives_truth": false,
+        "rmse_vs_truth": 0.20791804477069697,
+        "std_rmse_across_seeds": 0.024717938559360476,
+        "variance_ratio_vs_truth": 0.34691339918882014,
+        "within_0.25_of_one": false,
+        "coverage": 1.0,
+        "std_coverage_across_seeds": 0.0,
+        "nominal_coverage": 0.9500042097035593,
+        "within_gap_is_a_pass_rule": false,
+        "coverage_is_a_pass_rule": false,
+        "scoring_process_time_seconds": 0.0,
+        "resource_updates": 40
+      },
+      "estimators": {
+        "collapsed": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.08270917155835775,
+              "std_rmse_mean_across_seeds": 0.025514932331471365,
+              "mean_signed_mean_error": 0.0045244145769288814,
+              "rmse_variance": 0.029353798224364413,
+              "std_rmse_variance_across_seeds": 0.004753033951984344,
+              "mean_variance_ratio": 0.959027418285636,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.23657924627370336,
+              "std_rmse_across_seeds": 0.04009808049087025,
+              "variance_ratio": 0.6387040305898196,
+              "within_0.25_of_one": false,
+              "coverage": 0.9825000000000002,
+              "std_coverage_across_seeds": 0.018317377426626178,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7720662039393188,
+              "mean_max_weight": 0.057646858374856315
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.0,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.078125,
+              "probe_process_time_seconds_per_repeat": 0.00078125,
+              "tracemalloc_peak_bytes": 5160,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.03512757660744229,
+              "std_rmse_mean_across_seeds": 0.00737211469818032,
+              "mean_signed_mean_error": 0.0004910647185726788,
+              "rmse_variance": 0.013912455087930719,
+              "std_rmse_variance_across_seeds": 0.0027311025099616723,
+              "mean_variance_ratio": 0.9922254387176995,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.21082464566248812,
+              "std_rmse_across_seeds": 0.024974072748660016,
+              "variance_ratio": 0.36717522365124655,
+              "within_0.25_of_one": false,
+              "coverage": 1.0,
+              "std_coverage_across_seeds": 0.0,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7730824893377236,
+              "mean_max_weight": 0.01489076844111239
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.0625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.078125,
+              "probe_process_time_seconds_per_repeat": 0.00078125,
+              "tracemalloc_peak_bytes": 8512,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": false,
+            "any_step_resampled": false,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.0203476188137064,
+              "std_rmse_mean_across_seeds": 0.00768045614437608,
+              "mean_signed_mean_error": -0.001252494390381333,
+              "rmse_variance": 0.007602216440947456,
+              "std_rmse_variance_across_seeds": 0.0030672333236740866,
+              "mean_variance_ratio": 1.0001254212469555,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.21016337970599475,
+              "std_rmse_across_seeds": 0.02745130474749936,
+              "variance_ratio": 0.3593764570182091,
+              "within_0.25_of_one": false,
+              "coverage": 0.9974999999999999,
+              "std_coverage_across_seeds": 0.007694837640638664,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7719806490110782,
+              "mean_max_weight": 0.003818558523337119
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.0,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.125,
+              "probe_process_time_seconds_per_repeat": 0.00125,
+              "tracemalloc_peak_bytes": 23872,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        },
+        "carried": {
+          "32": {
+            "particle_count": 32,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.07657981318942955,
+              "std_rmse_mean_across_seeds": 0.03218738265236101,
+              "mean_signed_mean_error": 0.006128802107689158,
+              "rmse_variance": 0.02983113026887465,
+              "std_rmse_variance_across_seeds": 0.0043036743548751895,
+              "mean_variance_ratio": 0.9983992306859069,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.22515743657340953,
+              "std_rmse_across_seeds": 0.04535876482549935,
+              "variance_ratio": 0.6733327115145566,
+              "within_0.25_of_one": false,
+              "coverage": 0.9887500000000002,
+              "std_coverage_across_seeds": 0.018978866362906202,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.769649076222916,
+              "mean_max_weight": 0.058386300295266216
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.015625,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.109375,
+              "probe_process_time_seconds_per_repeat": 0.00109375,
+              "tracemalloc_peak_bytes": 10947,
+              "resource_updates": 1280,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "128": {
+            "particle_count": 128,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.03743363071031522,
+              "std_rmse_mean_across_seeds": 0.019076847078892307,
+              "mean_signed_mean_error": 0.00018973000997189854,
+              "rmse_variance": 0.015973952401115717,
+              "std_rmse_variance_across_seeds": 0.003774622022739072,
+              "mean_variance_ratio": 0.9924129616777296,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.2123793439793876,
+              "std_rmse_across_seeds": 0.03228428007094665,
+              "variance_ratio": 0.3958967980529081,
+              "within_0.25_of_one": false,
+              "coverage": 0.99875,
+              "std_coverage_across_seeds": 0.0055901699437494795,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7747892793989394,
+              "mean_max_weight": 0.014556694574650076
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.046875,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.140625,
+              "probe_process_time_seconds_per_repeat": 0.00140625,
+              "tracemalloc_peak_bytes": 16923,
+              "resource_updates": 5120,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          },
+          "512": {
+            "particle_count": 512,
+            "receives_truth": false,
+            "resamples_every_step": true,
+            "any_step_resampled": true,
+            "ess_gates_resampling": false,
+            "approximation_to_kalman": {
+              "rmse_mean": 0.017971973006573307,
+              "std_rmse_mean_across_seeds": 0.005381129319536445,
+              "mean_signed_mean_error": -0.002977064883991598,
+              "rmse_variance": 0.007259494288497566,
+              "std_rmse_variance_across_seeds": 0.0015558333328109153,
+              "mean_variance_ratio": 0.998398236357821,
+              "within_0.25_of_kalman_variance": true,
+              "within_gap_is_a_pass_rule": false
+            },
+            "calibration_to_generating_process": {
+              "rmse": 0.20779414796604137,
+              "std_rmse_across_seeds": 0.025360928837031692,
+              "variance_ratio": 0.35017322526747147,
+              "within_0.25_of_one": false,
+              "coverage": 1.0,
+              "std_coverage_across_seeds": 0.0,
+              "nominal_coverage": 0.9500042097035593,
+              "within_gap_is_a_pass_rule": false,
+              "coverage_is_a_pass_rule": false
+            },
+            "weights": {
+              "mean_ess_fraction": 0.7725721763918079,
+              "mean_max_weight": 0.0037032767036057263
+            },
+            "cost": {
+              "scoring_process_time_seconds": 0.03125,
+              "timing_repeats": 100,
+              "probe_process_time_seconds": 0.1875,
+              "probe_process_time_seconds_per_repeat": 0.001875,
+              "tracemalloc_peak_bytes": 41531,
+              "resource_updates": 20480,
+              "process_time_clock_resolution_seconds": 1e-07,
+              "scoring_time_is_one_pass_over_the_seeds": true,
+              "probe_is_not_an_error_score": true,
+              "memory_is_tracemalloc_peak_of_one_trajectory": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_the_audit_separates_the_kalman_posterior_from_the_generating_process": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "The collapsed arm is the existing redraw from the predictive Gaussian and does not resample. The carried arm is the existing bootstrap filter and resamples on every step, without an effective-sample-size gate. The matched cell calls those functions at slope zero, where the scale is the constant noise floor, and the analytical Kalman filter uses that same variance. The shared-wrong-noise cell generates data at the noise floor and runs both the particles and the Kalman filter at the declared standard deviation 0.50. On that cell the Kalman posterior is not the generating-process posterior. Counts are 32, 128, and 512. No other count is scored. Truth is used after the update, as a score. Mean error, variance error, interval coverage, seed-to-seed spread, effective sample size, process time, and a one-trajectory tracemalloc peak are stored separately. A mark inside 0.25 of 1 is stored and is not a pass rule. E246 and E254 are not rescored."
+    },
+    "H2_on_the_matched_cell_512_particles_are_closer_to_the_kalman_mean_than_32": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "On the matched linear-Gaussian cell only, for both the collapsed arm and the carried arm, the mean across seeds of the posterior-mean RMSE against the analytical Kalman mean is smaller at 512 particles than at 32, on both blocks. This compares the particle approximation with the posterior of the model it was given. It does not apply to the shared wrong noise law. It does not make the 0.25 band a pass rule. It does not install a filter."
+    }
+  },
+  "preserved_benchmarks": {
+    "E226": "fafdf95643302d523cf7ab2600eb5692c66e48fb7507c47c5bf8721a04fb3686",
+    "E227": "39e74d536c586d84400f3020a8da06ff65cb5fdd7c20930765a4058f6ea38159",
+    "E228": "b9c8b95b9ce7655556e6a0c4b44d4598c03386db58e6cf7b6e26adb2f97c84e5",
+    "E229": "fb35468c6658f79b8049040040480aebac1128f3a27f46f6197ea5879870fc89",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711",
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E236": "ddb77348370af2b772a1bdbe3fc2b1ad3b71629ae9b63f7f7ba13979cdf6b6f6",
+    "E237": "c9a2f26b47fecfddf8f0d376e73be24f702a34f29e7db6d7b37d00130fdce63e",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E240": "df75c0e4bb6aaf9d500d5c9a9473b4bfd28ff3435f20585371725faa79eb1e7d",
+    "E241": "c54b339d804a7e235b387a34f964ac34561cd4b49fbfdbf56f0d5a0dacf0b555",
+    "E242": "60de814ef565cec73a523bde29da1c85ffe0f8cf2fb973bc8bc003d49d4206fd",
+    "E243": "4bb269b642ba59984d4be896d9e84995533d904bf8c89816d38066d556b1de8f",
+    "E244": "d718b083e6629ba0a9f0b6cfb374eb9571032f3c1d8be8ca226a7034997aa0d1",
+    "E245": "f22676ef2fa5dc6a2dbffe58ef9982ec984b2f8e6239db8057e8e7551195a318",
+    "E246": "57db393addd180b88a2ec5861aed245f59ab1d787af13384c2c967f1a5017f49",
+    "E247": "82636cb6c5df20e00eb4db17fc3526fc7a9705ec68dc40904f446902362c5de5",
+    "E248": "198d71ab1c135162fc2fc9369cf590d6566633ae22f0f98785898aea7e638549",
+    "E249": "4c82a0898698611a944627402e2372ce9bf8632ce39aa91ee03b424b256a92f5",
+    "E250": "6d059afc9837a1afd79025cb8776f3e738e17d552b47f86087a1df315fcf7785",
+    "E251": "395af8027bdc34d165122aaa3979f703e7d5fe99520c14cac6c8eeac94ed5f26",
+    "E252": "d73057e1de4064ce75edab7d4bd432fd49b8c6fad79a7a064a33f743a903a183",
+    "E253": "672f2edebb5f7be3c204fce65dbc46441a0f9303e529bdb666aebd74ba20c5d4",
+    "E254": "233cfeec42e4853e3b2979e089a79bdcabb2a185c56464e812d1ea425a15b020",
+    "E255": "59e212267789de2c412932b3072f6fe7b13ec4762a1d40261457a0731ada4d56",
+    "E256": "0465fd641e2b78d4641b20466b2586e0759f04b962591d1f72791c70cfe91ef1",
+    "E257": "5a97ee04922db83aec93d3773fb2383ea466a8651774d0063bf6ae4986a513ca",
+    "E258": "0c45311d4db378f339b7df63744555f58b2a4955b5e17f3af1564dd44dc15b90"
+  }
+}

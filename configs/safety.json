@@ -1,0 +1,7 @@
+{
+  "max_download_bytes": 1000000000,
+  "download_timeout_s": 600,
+  "default_file_max_bytes": 120000000,
+  "min_free_disk_bytes": 5000000000,
+  "notes": "Initial batch cap is 1 GB. Individual resolved files also carry expected_bytes. The downloader stops a file that grows past its max_bytes."
+}

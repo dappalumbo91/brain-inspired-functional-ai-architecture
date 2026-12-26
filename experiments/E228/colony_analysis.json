@@ -1,0 +1,3568 @@
+{
+  "analysis_id": "E228-F1-colony",
+  "path": "data/raw/D21/Results_Final_030426.xlsx",
+  "sha256": "409248e0f48fc8382bfb21819d2cf0b2c06000f341ad92c15bb237b28e765b63",
+  "byte_length": 109830,
+  "experimental_unit": "Colony",
+  "nesting": "When a sheet has a bee identifier, that identifier is nested in Colony. Rows are not colonies.",
+  "confirmatory_statistics": "not_computed",
+  "synthetic_policies_used_as_input": false,
+  "dataset": {
+    "what_the_sheets_contain": "Audience, waggle-dance, removal-control, and volatile measurements, with a sample-sizes table.",
+    "nest_site_selection": "absent",
+    "nest_site_columns": [],
+    "dryad_nest_site_file": "not_acquired"
+  },
+  "sample_sizes_table": [
+    {
+      "experiment": "1",
+      "description": "Altering total audience",
+      "colony": "A",
+      "stated_bees": 24.0
+    },
+    {
+      "experiment": "1",
+      "description": "Altering total audience",
+      "colony": "B",
+      "stated_bees": 24.0
+    },
+    {
+      "experiment": "1",
+      "description": "Altering total audience",
+      "colony": "C",
+      "stated_bees": 24.0
+    },
+    {
+      "experiment": "2",
+      "description": "Young bee experiment",
+      "colony": "D",
+      "stated_bees": 20.0
+    },
+    {
+      "experiment": "2",
+      "description": "Young bee experiment",
+      "colony": "E",
+      "stated_bees": 20.0
+    },
+    {
+      "experiment": "2",
+      "description": "Young bee experiment",
+      "colony": "F",
+      "stated_bees": 20.0
+    },
+    {
+      "experiment": "Ctrl 1",
+      "description": "Comparing dances before and after aspirator removal of followers",
+      "colony": "C1",
+      "stated_bees": 10.0
+    },
+    {
+      "experiment": "Ctrl 1",
+      "description": "Comparing dances before and after aspirator removal of followers",
+      "colony": "C2",
+      "stated_bees": 10.0
+    },
+    {
+      "experiment": "Ctrl 1",
+      "description": "Comparing dances before and after aspirator removal of followers",
+      "colony": "C3",
+      "stated_bees": 10.0
+    },
+    {
+      "experiment": "Ctrl 2",
+      "description": "Comparing effects of aspiration vs. tweezer removal",
+      "colony": "C1",
+      "stated_bees": 12.0
+    },
+    {
+      "experiment": "Ctrl 2",
+      "description": "Comparing effects of aspiration vs. tweezer removal",
+      "colony": "C2",
+      "stated_bees": 12.0
+    },
+    {
+      "experiment": "Ctrl 2",
+      "description": "Comparing effects of aspiration vs. tweezer removal",
+      "colony": "C3",
+      "stated_bees": 12.0
+    },
+    {
+      "experiment": "Ctrl 3",
+      "description": "Measuring alarm volatiles resulting from aspiration vs. tweezer removal",
+      "colony": "C1",
+      "stated_bees": 6.0
+    },
+    {
+      "experiment": "Ctrl 3",
+      "description": "Measuring alarm volatiles resulting from aspiration vs. tweezer removal",
+      "colony": "C2",
+      "stated_bees": 6.0
+    },
+    {
+      "experiment": "Ctrl 3",
+      "description": "Measuring alarm volatiles resulting from aspiration vs. tweezer removal",
+      "colony": "C3",
+      "stated_bees": 6.0
+    },
+    {
+      "experiment": "Ctrl 4",
+      "description": "Different audiences in the same colony (side A vs. side B)",
+      "colony": "C4",
+      "stated_bees": 24.0
+    },
+    {
+      "experiment": "Ctrl 4",
+      "description": "Different audiences in the same colony (side A vs. side B)",
+      "colony": "C5",
+      "stated_bees": 24.0
+    },
+    {
+      "experiment": "Ctrl 4",
+      "description": "Different audiences in the same colony (side A vs. side B)",
+      "colony": "C6",
+      "stated_bees": 24.0
+    }
+  ],
+  "sheet_count_including_sample_sizes_and_empty": 16,
+  "sheets": [
+    {
+      "name": "Exp 1-1",
+      "rows": 60,
+      "columns": [
+        "Order",
+        "Colony",
+        "Trial no.",
+        "Number of bees on the dance floor",
+        "Number of returning bees  per 10 min",
+        "Number of foragers that returned to the nest and danced each 10 min",
+        "Dancing propensity  (% of returning foragers that danced)",
+        "Distance (m)",
+        "Audience size & phase",
+        "Number of dance followers",
+        "Phase order",
+        "Order2",
+        "Treatment order"
+      ],
+      "column_roles": {
+        "Number of bees on the dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Number of returning bees  per 10 min": [
+          "recruitment"
+        ],
+        "Number of foragers that returned to the nest and danced each 10 min": [
+          "recruitment"
+        ],
+        "Dancing propensity  (% of returning foragers that danced)": [
+          "recruitment"
+        ],
+        "Audience size & phase": [
+          "audience_or_colony_composition"
+        ],
+        "Number of dance followers": [
+          "recruitment"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": null,
+      "bee_identity": "absent",
+      "colonies": [
+        {
+          "colony": "A",
+          "rows": 20,
+          "numeric_means": {
+            "Order": 10.5,
+            "Trial no.": 3.0,
+            "Number of bees on the dance floor": 174.45,
+            "Number of returning bees  per 10 min": 36.35,
+            "Number of foragers that returned to the nest and danced each 10 min": 12.3,
+            "Dancing propensity  (% of returning foragers that danced)": 31.1,
+            "Distance (m)": 500.0,
+            "Number of dance followers": 83.8,
+            "Phase order": 2.5,
+            "Order2": 10.5
+          }
+        },
+        {
+          "colony": "B",
+          "rows": 20,
+          "numeric_means": {
+            "Order": 30.5,
+            "Trial no.": 3.0,
+            "Number of bees on the dance floor": 176.95,
+            "Number of returning bees  per 10 min": 31.45,
+            "Number of foragers that returned to the nest and danced each 10 min": 12.95,
+            "Dancing propensity  (% of returning foragers that danced)": 39.45,
+            "Distance (m)": 500.0,
+            "Number of dance followers": 74.5,
+            "Phase order": 2.5,
+            "Order2": 10.5
+          }
+        },
+        {
+          "colony": "C",
+          "rows": 20,
+          "numeric_means": {
+            "Order": 50.5,
+            "Trial no.": 3.0,
+            "Number of bees on the dance floor": 167.85,
+            "Number of returning bees  per 10 min": 29.35,
+            "Number of foragers that returned to the nest and danced each 10 min": 9.2,
+            "Dancing propensity  (% of returning foragers that danced)": 29.1,
+            "Distance (m)": 500.0,
+            "Number of dance followers": 56.45399999999999,
+            "Phase order": 2.5,
+            "Order2": 10.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp 1-2 & Control analysis 2",
+      "rows": 72,
+      "columns": [
+        "Order",
+        "Colony",
+        "Bee ID",
+        "Distance (m)",
+        "Number of bees on the dance floor",
+        "Rotated mean waggle angles (degrees)",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return phase durations (ms)",
+        "Return phase durations stdev (ms)",
+        "Return phase durations CV",
+        "Number of dance followers",
+        "Number of trophallactic contacts",
+        "Duration of trophallactic contacts (s)",
+        "Mean trophallactic contact duration (s)",
+        "Unloading delay time (s)",
+        "Audience size & phase",
+        "Phase order",
+        "Order 2",
+        "Treatment order"
+      ],
+      "column_roles": {
+        "Number of bees on the dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Rotated mean waggle angles (degrees)": [
+          "signaling"
+        ],
+        "Waggle run angle standard deviation": [
+          "signaling"
+        ],
+        "Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "Waggle run durations stdev": [
+          "signaling"
+        ],
+        "Waggle run durations CV": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run (stdev)": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run CV": [
+          "signaling"
+        ],
+        "Return phase durations (ms)": [
+          "signaling"
+        ],
+        "Return phase durations stdev (ms)": [
+          "signaling"
+        ],
+        "Return phase durations CV": [
+          "signaling"
+        ],
+        "Number of dance followers": [
+          "recruitment"
+        ],
+        "Number of trophallactic contacts": [
+          "signaling"
+        ],
+        "Duration of trophallactic contacts (s)": [
+          "signaling"
+        ],
+        "Mean trophallactic contact duration (s)": [
+          "signaling"
+        ],
+        "Audience size & phase": [
+          "audience_or_colony_composition"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "Bee ID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "A",
+          "rows": 24,
+          "unique_bees": 24,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 12.5,
+            "Distance (m)": 500.0,
+            "Number of bees on the dance floor": 168.58333333333334,
+            "Rotated mean waggle angles (degrees)": 105.50798611111107,
+            "Waggle run angle standard deviation": 12.601250000000002,
+            "Waggle run durations (ms)": 945.5,
+            "Waggle run durations stdev": 140.63333333333333,
+            "Waggle run durations CV": 0.14916666666666667,
+            "Number of waggles per waggle run": 9.984166666666667,
+            "Number of waggles per waggle run (stdev)": 1.3604166666666666,
+            "Number of waggles per waggle run CV": 0.13833333333333334,
+            "Return phase durations (ms)": 1899.0275,
+            "Return phase durations stdev (ms)": 366.50666666666666,
+            "Return phase durations CV": 0.18916666666666668,
+            "Number of dance followers": 3.3825000000000003,
+            "Number of trophallactic contacts": 7.291666666666667,
+            "Duration of trophallactic contacts (s)": 29.07858333333333,
+            "Mean trophallactic contact duration (s)": 4.784160964729715,
+            "Unloading delay time (s)": 8.072916666666666,
+            "Phase order": 2.5,
+            "Order 2": 12.5
+          }
+        },
+        {
+          "colony": "B",
+          "rows": 24,
+          "unique_bees": 24,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 36.5,
+            "Distance (m)": 500.0,
+            "Number of bees on the dance floor": 167.75,
+            "Rotated mean waggle angles (degrees)": 102.68500000000004,
+            "Waggle run angle standard deviation": 10.220416666666667,
+            "Waggle run durations (ms)": 917.5279166666666,
+            "Waggle run durations stdev": 142.11708333333334,
+            "Waggle run durations CV": 0.15958333333333333,
+            "Number of waggles per waggle run": 9.69375,
+            "Number of waggles per waggle run (stdev)": 1.5829166666666665,
+            "Number of waggles per waggle run CV": 0.16624999999999998,
+            "Return phase durations (ms)": 1887.25,
+            "Return phase durations stdev (ms)": 366.50666666666666,
+            "Return phase durations CV": 0.18541666666666667,
+            "Number of dance followers": 3.3579166666666667,
+            "Number of trophallactic contacts": 10.75,
+            "Duration of trophallactic contacts (s)": 29.283625,
+            "Mean trophallactic contact duration (s)": 3.742398436057851,
+            "Unloading delay time (s)": 12.644166666666669,
+            "Phase order": 2.5,
+            "Order 2": 12.5
+          }
+        },
+        {
+          "colony": "C",
+          "rows": 24,
+          "unique_bees": 24,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 60.5,
+            "Distance (m)": 500.0,
+            "Number of bees on the dance floor": 171.0,
+            "Rotated mean waggle angles (degrees)": 99.4780555555556,
+            "Waggle run angle standard deviation": 12.570833333333335,
+            "Waggle run durations (ms)": 916.64,
+            "Waggle run durations stdev": 155.75875,
+            "Waggle run durations CV": 0.1691666666666667,
+            "Number of waggles per waggle run": 9.610833333333334,
+            "Number of waggles per waggle run (stdev)": 1.4649999999999999,
+            "Number of waggles per waggle run CV": 0.15208333333333335,
+            "Return phase durations (ms)": 1874.6945833333332,
+            "Return phase durations stdev (ms)": 367.76,
+            "Return phase durations CV": 0.18083333333333332,
+            "Number of dance followers": 3.315,
+            "Number of trophallactic contacts": 9.875,
+            "Duration of trophallactic contacts (s)": 30.130583333333334,
+            "Mean trophallactic contact duration (s)": 4.119577662037037,
+            "Unloading delay time (s)": 15.851833333333333,
+            "Phase order": 2.5,
+            "Order 2": 12.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp 1-3",
+      "rows": 72,
+      "columns": [
+        "Order",
+        "Colony",
+        "BeeID",
+        "Time spent on the dance floor (s)",
+        "Number of waggle runs     ",
+        "Unloading delay time (s)",
+        "Number of trophallactic contacts",
+        "Duration of trophallactic contacts (s)",
+        "Number of total follower bees",
+        "Followers per waggle run",
+        "Number of bees on the dance floor",
+        "Audience size & phase",
+        "Phase order",
+        "Order2",
+        "Treatment order"
+      ],
+      "column_roles": {
+        "Time spent on the dance floor (s)": [
+          "audience_or_colony_composition"
+        ],
+        "Number of waggle runs     ": [
+          "signaling"
+        ],
+        "Number of trophallactic contacts": [
+          "signaling"
+        ],
+        "Duration of trophallactic contacts (s)": [
+          "signaling"
+        ],
+        "Number of total follower bees": [
+          "recruitment"
+        ],
+        "Followers per waggle run": [
+          "recruitment",
+          "signaling"
+        ],
+        "Number of bees on the dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Audience size & phase": [
+          "audience_or_colony_composition"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "BeeID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "A",
+          "rows": 24,
+          "unique_bees": 24,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 12.5,
+            "Time spent on the dance floor (s)": 120.70833333333333,
+            "Number of waggle runs     ": 18.5,
+            "Unloading delay time (s)": 8.072916666666666,
+            "Number of trophallactic contacts": 7.291666666666667,
+            "Duration of trophallactic contacts (s)": 29.07858333333333,
+            "Number of total follower bees": 48.291666666666664,
+            "Followers per waggle run": 2.244398584073082,
+            "Number of bees on the dance floor": 175.625,
+            "Phase order": 2.5,
+            "Order2": 12.5
+          }
+        },
+        {
+          "colony": "B",
+          "rows": 24,
+          "unique_bees": 24,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 36.5,
+            "Time spent on the dance floor (s)": 136.20833333333334,
+            "Number of waggle runs     ": 22.791666666666668,
+            "Unloading delay time (s)": 12.644166666666669,
+            "Number of trophallactic contacts": 10.75,
+            "Duration of trophallactic contacts (s)": 29.283625,
+            "Number of total follower bees": 59.958333333333336,
+            "Followers per waggle run": 2.3241400416698776,
+            "Number of bees on the dance floor": 165.66666666666666,
+            "Phase order": 2.5,
+            "Order2": 12.5
+          }
+        },
+        {
+          "colony": "C",
+          "rows": 24,
+          "unique_bees": 24,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 60.5,
+            "Time spent on the dance floor (s)": 131.29166666666666,
+            "Number of waggle runs     ": 20.708333333333332,
+            "Unloading delay time (s)": 15.851833333333333,
+            "Number of trophallactic contacts": 9.875,
+            "Duration of trophallactic contacts (s)": 30.130583333333334,
+            "Number of total follower bees": 53.25,
+            "Followers per waggle run": 2.1301935044653497,
+            "Number of bees on the dance floor": 168.625,
+            "Phase order": 2.5,
+            "Order2": 12.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp 1-4 same follower VS phase",
+      "rows": 21,
+      "columns": [
+        "Order",
+        "Colony",
+        "Bee ID",
+        "Distance (m)",
+        "Number of bees on the dance floor",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return run durations (ms)",
+        "Return run durations stdev (ms)",
+        "Return run durations CV",
+        "Number of dance followers",
+        "Audience size & phase"
+      ],
+      "column_roles": {
+        "Number of bees on the dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Waggle run angle standard deviation": [
+          "signaling"
+        ],
+        "Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "Waggle run durations stdev": [
+          "signaling"
+        ],
+        "Waggle run durations CV": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run (stdev)": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run CV": [
+          "signaling"
+        ],
+        "Return run durations (ms)": [
+          "signaling"
+        ],
+        "Return run durations stdev (ms)": [
+          "signaling"
+        ],
+        "Return run durations CV": [
+          "signaling"
+        ],
+        "Number of dance followers": [
+          "recruitment"
+        ],
+        "Audience size & phase": [
+          "audience_or_colony_composition"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "Bee ID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "A",
+          "rows": 10,
+          "unique_bees": 10,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 10.5,
+            "Distance (m)": 500.0,
+            "Number of bees on the dance floor": 196.5,
+            "Waggle run angle standard deviation": 11.149000000000001,
+            "Waggle run durations (ms)": 933.999,
+            "Waggle run durations stdev": 114.204,
+            "Waggle run durations CV": 0.12200000000000003,
+            "Number of waggles per waggle run": 9.934000000000001,
+            "Number of waggles per waggle run (stdev)": 1.131,
+            "Number of waggles per waggle run CV": 0.11300000000000002,
+            "Return run durations (ms)": 1880.9989999999998,
+            "Return run durations stdev (ms)": 357.6650000000001,
+            "Return run durations CV": 0.187,
+            "Number of dance followers": 3.718
+          }
+        },
+        {
+          "colony": "B",
+          "rows": 6,
+          "unique_bees": 6,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 39.833333333333336,
+            "Distance (m)": 500.0,
+            "Number of bees on the dance floor": 186.5,
+            "Waggle run angle standard deviation": 8.923333333333332,
+            "Waggle run durations (ms)": 1014.445,
+            "Waggle run durations stdev": 128.96833333333333,
+            "Waggle run durations CV": 0.13166666666666668,
+            "Number of waggles per waggle run": 10.638333333333334,
+            "Number of waggles per waggle run (stdev)": 1.836666666666667,
+            "Number of waggles per waggle run CV": 0.18166666666666667,
+            "Return run durations (ms)": 1985.3333333333333,
+            "Return run durations stdev (ms)": 415.1933333333333,
+            "Return run durations CV": 0.18500000000000003,
+            "Number of dance followers": 3.556666666666667
+          }
+        },
+        {
+          "colony": "C",
+          "rows": 5,
+          "unique_bees": 5,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 61.6,
+            "Distance (m)": 500.0,
+            "Number of bees on the dance floor": 197.2,
+            "Waggle run angle standard deviation": 12.190000000000001,
+            "Waggle run durations (ms)": 977.3340000000001,
+            "Waggle run durations stdev": 155.37,
+            "Waggle run durations CV": 0.164,
+            "Number of waggles per waggle run": 10.1,
+            "Number of waggles per waggle run (stdev)": 1.3739999999999999,
+            "Number of waggles per waggle run CV": 0.136,
+            "Return run durations (ms)": 1821.334,
+            "Return run durations stdev (ms)": 337.04400000000004,
+            "Return run durations CV": 0.18200000000000002,
+            "Number of dance followers": 3.168
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp 1-6  dance trajectory",
+      "rows": 59,
+      "columns": [
+        "Order",
+        "BeeID",
+        "Colony",
+        "Phase",
+        "Waggle duration mean (s)",
+        "Waggle duration (stdv)",
+        "Waggle duration CV",
+        "Waggle distance mean (cm)",
+        "Waggle distance (stdv)",
+        "Waggle distance CV",
+        "Return duration mean(s)",
+        "Return duration (stdv)",
+        "Return duration CV",
+        "Return distance mean (cm)",
+        "Return distance (stdv)",
+        "Return distance CV",
+        "Duration of the first six waggle runs\uff08s\uff09",
+        "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09",
+        "Mean run waggle speed (cm/s)",
+        "Mean return duration speed (cm/s)"
+      ],
+      "column_roles": {
+        "Waggle duration mean (s)": [
+          "signaling"
+        ],
+        "Waggle duration (stdv)": [
+          "signaling"
+        ],
+        "Waggle duration CV": [
+          "signaling"
+        ],
+        "Waggle distance mean (cm)": [
+          "signaling"
+        ],
+        "Waggle distance (stdv)": [
+          "signaling"
+        ],
+        "Waggle distance CV": [
+          "signaling"
+        ],
+        "Return duration mean(s)": [
+          "signaling"
+        ],
+        "Return duration (stdv)": [
+          "signaling"
+        ],
+        "Return duration CV": [
+          "signaling"
+        ],
+        "Duration of the first six waggle runs\uff08s\uff09": [
+          "signaling"
+        ],
+        "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": [
+          "signaling"
+        ],
+        "Mean run waggle speed (cm/s)": [
+          "signaling"
+        ],
+        "Mean return duration speed (cm/s)": [
+          "signaling"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "BeeID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "A",
+          "rows": 19,
+          "unique_bees": 19,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 20.526315789473685,
+            "Waggle duration mean (s)": 0.955961403508772,
+            "Waggle duration (stdv)": 0.26551719976199134,
+            "Waggle duration CV": 0.28470929857067584,
+            "Waggle distance mean (cm)": 1.9640596754385953,
+            "Waggle distance (stdv)": 0.8269461950718717,
+            "Waggle distance CV": 0.4393529972675509,
+            "Return duration mean(s)": 2.8119754385964915,
+            "Return duration (stdv)": 1.9105393916300217,
+            "Return duration CV": 0.5349487462849339,
+            "Return distance mean (cm)": 4.18184754736842,
+            "Return distance (stdv)": 2.8369387903274106,
+            "Return distance CV": 0.5504659627170032,
+            "Duration of the first six waggle runs\uff08s\uff09": 22.60762105263158,
+            "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": 36.87544333684211,
+            "Mean run waggle speed (cm/s)": 2.0484168884153218,
+            "Mean return duration speed (cm/s)": 1.5181033252328497
+          }
+        },
+        {
+          "colony": "B",
+          "rows": 20,
+          "unique_bees": 20,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 29.5,
+            "Waggle duration mean (s)": 0.9193749999999998,
+            "Waggle duration (stdv)": 0.2789901066844133,
+            "Waggle duration CV": 0.31254920154346283,
+            "Waggle distance mean (cm)": 1.7461125000000002,
+            "Waggle distance (stdv)": 0.851554765488433,
+            "Waggle distance CV": 0.4785808789555307,
+            "Return duration mean(s)": 2.685286666666665,
+            "Return duration (stdv)": 1.8638465880044717,
+            "Return duration CV": 0.5468409027296223,
+            "Return distance mean (cm)": 4.090608333333333,
+            "Return distance (stdv)": 2.554356984872373,
+            "Return distance CV": 0.5336050879821184,
+            "Duration of the first six waggle runs\uff08s\uff09": 21.62796999999999,
+            "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": 35.020325,
+            "Mean run waggle speed (cm/s)": 1.9185481851356343,
+            "Mean return duration speed (cm/s)": 1.5074381893191013
+          }
+        },
+        {
+          "colony": "C",
+          "rows": 20,
+          "unique_bees": 19,
+          "bees_observed_more_than_once": [
+            {
+              "bee_id": "Trajectory bee24",
+              "rows": 2
+            }
+          ],
+          "numeric_means": {
+            "Order": 39.5,
+            "Waggle duration mean (s)": 0.9320166666666667,
+            "Waggle duration (stdv)": 0.35265114281354715,
+            "Waggle duration CV": 0.3839706240006212,
+            "Waggle distance mean (cm)": 1.9060666666666664,
+            "Waggle distance (stdv)": 0.8188538711930491,
+            "Waggle distance CV": 0.4345927610717366,
+            "Return duration mean(s)": 3.4734900000000004,
+            "Return duration (stdv)": 2.7524548936234576,
+            "Return duration CV": 0.6129937332418459,
+            "Return distance mean (cm)": 3.927940000000001,
+            "Return distance (stdv)": 2.8145172436715766,
+            "Return distance CV": 0.6033432020383578,
+            "Duration of the first six waggle runs\uff08s\uff09": 26.43304,
+            "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": 35.004039999999996,
+            "Mean run waggle speed (cm/s)": 2.0814622193737566,
+            "Mean return duration speed (cm/s)": 1.238382071768478
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp 2-1",
+      "rows": 45,
+      "columns": [
+        "Order",
+        "Colony",
+        "Number of returning bees per 10 min",
+        "Number of foragers that returned to the nest and danced per 10 min",
+        "Dancing propensity  (% of returning foragers that danced)",
+        "Number of adult bees",
+        "Number of young bees",
+        "Percentage of young bees on the dance floor",
+        "Audience composition & phase",
+        "Number of dance followers",
+        "Phase order",
+        "Total audience",
+        "Order 2",
+        "Treatment order",
+        "\u2206Dancing propensity (Medium adults - Low adults)"
+      ],
+      "column_roles": {
+        "Number of returning bees per 10 min": [
+          "recruitment"
+        ],
+        "Number of foragers that returned to the nest and danced per 10 min": [
+          "recruitment"
+        ],
+        "Dancing propensity  (% of returning foragers that danced)": [
+          "recruitment"
+        ],
+        "Number of adult bees": [
+          "audience_or_colony_composition"
+        ],
+        "Number of young bees": [
+          "audience_or_colony_composition"
+        ],
+        "Percentage of young bees on the dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Audience composition & phase": [
+          "audience_or_colony_composition"
+        ],
+        "Number of dance followers": [
+          "recruitment"
+        ],
+        "Total audience": [
+          "audience_or_colony_composition"
+        ],
+        "\u2206Dancing propensity (Medium adults - Low adults)": [
+          "recruitment"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": null,
+      "bee_identity": "absent",
+      "colonies": [
+        {
+          "colony": "D",
+          "rows": 15,
+          "numeric_means": {
+            "Order": 8.0,
+            "Number of returning bees per 10 min": 18.466666666666665,
+            "Number of foragers that returned to the nest and danced per 10 min": 5.6,
+            "Dancing propensity  (% of returning foragers that danced)": 25.467333333333332,
+            "Number of adult bees": 58.4,
+            "Number of young bees": 39.8,
+            "Percentage of young bees on the dance floor": 39.425333333333334,
+            "Number of dance followers": 33.53333333333333,
+            "Phase order": 2.0,
+            "Total audience": 98.2,
+            "Order 2": 8.0,
+            "\u2206Dancing propensity (Medium adults - Low adults)": 13.028
+          }
+        },
+        {
+          "colony": "E",
+          "rows": 15,
+          "numeric_means": {
+            "Order": 23.0,
+            "Number of returning bees per 10 min": 21.666666666666668,
+            "Number of foragers that returned to the nest and danced per 10 min": 6.266666666666667,
+            "Dancing propensity  (% of returning foragers that danced)": 24.939333333333334,
+            "Number of adult bees": 60.06666666666667,
+            "Number of young bees": 36.4,
+            "Percentage of young bees on the dance floor": 37.71,
+            "Number of dance followers": 35.8,
+            "Phase order": 2.0,
+            "Total audience": 96.46666666666667,
+            "Order 2": 8.0,
+            "\u2206Dancing propensity (Medium adults - Low adults)": 20.162
+          }
+        },
+        {
+          "colony": "F",
+          "rows": 15,
+          "numeric_means": {
+            "Order": 38.0,
+            "Number of returning bees per 10 min": 19.8,
+            "Number of foragers that returned to the nest and danced per 10 min": 4.666666666666667,
+            "Dancing propensity  (% of returning foragers that danced)": 22.335333333333335,
+            "Number of adult bees": 73.2,
+            "Number of young bees": 43.13333333333333,
+            "Percentage of young bees on the dance floor": 37.193999999999996,
+            "Number of dance followers": 28.866666666666667,
+            "Phase order": 2.0,
+            "Total audience": 116.33333333333333,
+            "Order 2": 8.0,
+            "\u2206Dancing propensity (Medium adults - Low adults)": 13.687999999999999
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp 2-2 & Control analysis 2",
+      "rows": 60,
+      "columns": [
+        "Order",
+        "Colony",
+        "Bee ID",
+        "Rotated mean waggle angle (degrees)",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return run durations (ms)",
+        "Return run durations stdev (ms)",
+        "Return run durations CV",
+        "Number of dance followers",
+        "Distance (m)",
+        "Total bees on dance floor",
+        "Proportion of young bees on the dance floor",
+        "Phase",
+        "Unloading delay time (s)",
+        "Number of trophallaxis contacts with adult bees",
+        "Number of trophallaxis contacts with young bees",
+        "Duration of trophallaxis contact with adult bees(s)",
+        "Duration of trophallaxis contact with young bees(s)"
+      ],
+      "column_roles": {
+        "Rotated mean waggle angle (degrees)": [
+          "signaling"
+        ],
+        "Waggle run angle standard deviation": [
+          "signaling"
+        ],
+        "Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "Waggle run durations stdev": [
+          "signaling"
+        ],
+        "Waggle run durations CV": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run (stdev)": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run CV": [
+          "signaling"
+        ],
+        "Return run durations (ms)": [
+          "signaling"
+        ],
+        "Return run durations stdev (ms)": [
+          "signaling"
+        ],
+        "Return run durations CV": [
+          "signaling"
+        ],
+        "Number of dance followers": [
+          "recruitment"
+        ],
+        "Total bees on dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Proportion of young bees on the dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Number of trophallaxis contacts with adult bees": [
+          "audience_or_colony_composition",
+          "signaling"
+        ],
+        "Number of trophallaxis contacts with young bees": [
+          "audience_or_colony_composition",
+          "signaling"
+        ],
+        "Duration of trophallaxis contact with adult bees(s)": [
+          "audience_or_colony_composition",
+          "signaling"
+        ],
+        "Duration of trophallaxis contact with young bees(s)": [
+          "audience_or_colony_composition",
+          "signaling"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "Bee ID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "D",
+          "rows": 20,
+          "unique_bees": 20,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 10.5,
+            "Rotated mean waggle angle (degrees)": 39.944749999999985,
+            "Waggle run angle standard deviation": 10.030999999999999,
+            "Waggle run durations (ms)": 898.7995000000001,
+            "Waggle run durations stdev": 143.80349999999999,
+            "Waggle run durations CV": 0.15756,
+            "Number of waggles per waggle run": 10.107500000000002,
+            "Number of waggles per waggle run (stdev)": 1.465,
+            "Number of waggles per waggle run CV": 0.14328000000000002,
+            "Return run durations (ms)": 1909.039,
+            "Return run durations stdev (ms)": 288.3335,
+            "Return run durations CV": 0.14788500000000002,
+            "Number of dance followers": 3.175,
+            "Distance (m)": 500.0,
+            "Total bees on dance floor": 115.7,
+            "Proportion of young bees on the dance floor": 0.198,
+            "Unloading delay time (s)": 20.7,
+            "Number of trophallaxis contacts with adult bees": 13.65,
+            "Number of trophallaxis contacts with young bees": 0.3,
+            "Duration of trophallaxis contact with adult bees(s)": 33.5,
+            "Duration of trophallaxis contact with young bees(s)": 0.25
+          }
+        },
+        {
+          "colony": "E",
+          "rows": 20,
+          "unique_bees": 20,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 30.5,
+            "Rotated mean waggle angle (degrees)": 33.541833333333344,
+            "Waggle run angle standard deviation": 9.139000000000001,
+            "Waggle run durations (ms)": 893.7665,
+            "Waggle run durations stdev": 155.2675,
+            "Waggle run durations CV": 0.17328999999999997,
+            "Number of waggles per waggle run": 10.3085,
+            "Number of waggles per waggle run (stdev)": 1.4475,
+            "Number of waggles per waggle run CV": 0.14097499999999996,
+            "Return run durations (ms)": 1980.625,
+            "Return run durations stdev (ms)": 247.43150000000006,
+            "Return run durations CV": 0.12360499999999999,
+            "Number of dance followers": 3.9410000000000003,
+            "Distance (m)": 500.0,
+            "Total bees on dance floor": 99.15,
+            "Proportion of young bees on the dance floor": 0.203,
+            "Unloading delay time (s)": 28.3,
+            "Number of trophallaxis contacts with adult bees": 11.75,
+            "Number of trophallaxis contacts with young bees": 0.2,
+            "Duration of trophallaxis contact with adult bees(s)": 34.7,
+            "Duration of trophallaxis contact with young bees(s)": 0.05
+          }
+        },
+        {
+          "colony": "F",
+          "rows": 20,
+          "unique_bees": 20,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 50.5,
+            "Rotated mean waggle angle (degrees)": 33.613333333333344,
+            "Waggle run angle standard deviation": 10.2555,
+            "Waggle run durations (ms)": 934.875,
+            "Waggle run durations stdev": 152.93800000000002,
+            "Waggle run durations CV": 0.16557,
+            "Number of waggles per waggle run": 10.717500000000001,
+            "Number of waggles per waggle run (stdev)": 1.4765000000000001,
+            "Number of waggles per waggle run CV": 0.1378,
+            "Return run durations (ms)": 1869.1664999999998,
+            "Return run durations stdev (ms)": 268.47749999999996,
+            "Return run durations CV": 0.14310499999999998,
+            "Number of dance followers": 3.383,
+            "Distance (m)": 500.0,
+            "Total bees on dance floor": 97.75,
+            "Proportion of young bees on the dance floor": 0.189,
+            "Unloading delay time (s)": 16.75,
+            "Number of trophallaxis contacts with adult bees": 10.95,
+            "Number of trophallaxis contacts with young bees": 0.85,
+            "Duration of trophallaxis contact with adult bees(s)": 33.47,
+            "Duration of trophallaxis contact with young bees(s)": 0.74
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp 2-3",
+      "rows": 96,
+      "columns": [
+        "Order",
+        "Colony",
+        "Audience composition & phase",
+        "Bee ID",
+        "Time spent on the dance floor (s)",
+        "Number of waggle runs      ",
+        "Unloading delay time (s)",
+        "Number of trophallaxis contacts with adult bees",
+        "Number of trophallaxis contacts with young bees",
+        "Duration of trophallaxis contact with adult bees(s)",
+        "Duration of trophallaxis contact with young bees(s)",
+        "Total duration of trophallactic contacts with all bees",
+        "Total trophallactic contacts with all bees"
+      ],
+      "column_roles": {
+        "Audience composition & phase": [
+          "audience_or_colony_composition"
+        ],
+        "Time spent on the dance floor (s)": [
+          "audience_or_colony_composition"
+        ],
+        "Number of waggle runs      ": [
+          "signaling"
+        ],
+        "Number of trophallaxis contacts with adult bees": [
+          "audience_or_colony_composition",
+          "signaling"
+        ],
+        "Number of trophallaxis contacts with young bees": [
+          "audience_or_colony_composition",
+          "signaling"
+        ],
+        "Duration of trophallaxis contact with adult bees(s)": [
+          "audience_or_colony_composition",
+          "signaling"
+        ],
+        "Duration of trophallaxis contact with young bees(s)": [
+          "audience_or_colony_composition",
+          "signaling"
+        ],
+        "Total duration of trophallactic contacts with all bees": [
+          "signaling"
+        ],
+        "Total trophallactic contacts with all bees": [
+          "signaling"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "Bee ID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "D",
+          "rows": 30,
+          "unique_bees": 30,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 15.5,
+            "Time spent on the dance floor (s)": 139.53333333333333,
+            "Number of waggle runs      ": 16.6,
+            "Unloading delay time (s)": 18.6,
+            "Number of trophallaxis contacts with adult bees": 13.333333333333334,
+            "Number of trophallaxis contacts with young bees": 0.4,
+            "Duration of trophallaxis contact with adult bees(s)": 32.833333333333336,
+            "Duration of trophallaxis contact with young bees(s)": 0.25666666666666665,
+            "Total duration of trophallactic contacts with all bees": 33.09,
+            "Total trophallactic contacts with all bees": 13.733333333333333
+          }
+        },
+        {
+          "colony": "E",
+          "rows": 30,
+          "unique_bees": 30,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 45.5,
+            "Time spent on the dance floor (s)": 131.33333333333334,
+            "Number of waggle runs      ": 13.5,
+            "Unloading delay time (s)": 22.266666666666666,
+            "Number of trophallaxis contacts with adult bees": 11.066666666666666,
+            "Number of trophallaxis contacts with young bees": 0.26666666666666666,
+            "Duration of trophallaxis contact with adult bees(s)": 35.03333333333333,
+            "Duration of trophallaxis contact with young bees(s)": 0.10666666666666667,
+            "Total duration of trophallactic contacts with all bees": 35.13999999999999,
+            "Total trophallactic contacts with all bees": 11.333333333333334
+          }
+        },
+        {
+          "colony": "F",
+          "rows": 36,
+          "unique_bees": 36,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 78.5,
+            "Time spent on the dance floor (s)": 127.19444444444444,
+            "Number of waggle runs      ": 15.444444444444445,
+            "Unloading delay time (s)": 16.583333333333332,
+            "Number of trophallaxis contacts with adult bees": 10.416666666666666,
+            "Number of trophallaxis contacts with young bees": 0.6111111111111112,
+            "Duration of trophallaxis contact with adult bees(s)": 31.78888888888889,
+            "Duration of trophallaxis contact with young bees(s)": 0.5777777777777778,
+            "Total duration of trophallactic contacts with all bees": 32.36666666666667,
+            "Total trophallactic contacts with all bees": 11.027777777777779
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exp2 Same # followers vs phase",
+      "rows": 49,
+      "columns": [
+        "Order",
+        "Colony",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return run durations (ms)",
+        "Return run durations stdev (ms)",
+        "Return run durations CV",
+        "Number of dance followers",
+        "Distance (m)",
+        "Total bees on dance floor",
+        "Proportion of young bees on the dance floor",
+        "Phase",
+        "Unnamed: 17"
+      ],
+      "column_roles": {
+        "Waggle run angle standard deviation": [
+          "signaling"
+        ],
+        "Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "Waggle run durations stdev": [
+          "signaling"
+        ],
+        "Waggle run durations CV": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run (stdev)": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run CV": [
+          "signaling"
+        ],
+        "Return run durations (ms)": [
+          "signaling"
+        ],
+        "Return run durations stdev (ms)": [
+          "signaling"
+        ],
+        "Return run durations CV": [
+          "signaling"
+        ],
+        "Number of dance followers": [
+          "recruitment"
+        ],
+        "Total bees on dance floor": [
+          "audience_or_colony_composition"
+        ],
+        "Proportion of young bees on the dance floor": [
+          "audience_or_colony_composition"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": null,
+      "bee_identity": "absent",
+      "colonies": [
+        {
+          "colony": "D",
+          "rows": 19,
+          "numeric_means": {
+            "Order": 10.0,
+            "Waggle run angle standard deviation": 9.693157894736842,
+            "Waggle run durations (ms)": 894.5084210526315,
+            "Waggle run durations stdev": 139.3736842105263,
+            "Waggle run durations CV": 0.15361578947368423,
+            "Number of waggles per waggle run": 10.016842105263159,
+            "Number of waggles per waggle run (stdev)": 1.391578947368421,
+            "Number of waggles per waggle run CV": 0.13809473684210527,
+            "Return run durations (ms)": 1910.156842105263,
+            "Return run durations stdev (ms)": 289.2957894736842,
+            "Return run durations CV": 0.14813684210526318,
+            "Number of dance followers": 3.227894736842105,
+            "Distance (m)": 500.0,
+            "Total bees on dance floor": 115.15789473684211,
+            "Proportion of young bees on the dance floor": 0.20842105263157895,
+            "Unnamed: 17": 0.0
+          }
+        },
+        {
+          "colony": "E",
+          "rows": 13,
+          "numeric_means": {
+            "Order": 30.615384615384617,
+            "Waggle run angle standard deviation": 9.078461538461541,
+            "Waggle run durations (ms)": 878.3461538461538,
+            "Waggle run durations stdev": 157.09846153846155,
+            "Waggle run durations CV": 0.1781846153846154,
+            "Number of waggles per waggle run": 10.218461538461538,
+            "Number of waggles per waggle run (stdev)": 1.3953846153846152,
+            "Number of waggles per waggle run CV": 0.13727692307692307,
+            "Return run durations (ms)": 2034.1815384615386,
+            "Return run durations stdev (ms)": 273.8646153846154,
+            "Return run durations CV": 0.13342307692307692,
+            "Number of dance followers": 3.256153846153846,
+            "Distance (m)": 500.0,
+            "Total bees on dance floor": 99.38461538461539,
+            "Proportion of young bees on the dance floor": 0.2246153846153846,
+            "Unnamed: 17": 0.0
+          }
+        },
+        {
+          "colony": "F",
+          "rows": 17,
+          "numeric_means": {
+            "Order": 49.88235294117647,
+            "Waggle run angle standard deviation": 10.043529411764705,
+            "Waggle run durations (ms)": 954.7841176470588,
+            "Waggle run durations stdev": 159.11411764705886,
+            "Waggle run durations CV": 0.1693529411764706,
+            "Number of waggles per waggle run": 10.942352941176472,
+            "Number of waggles per waggle run (stdev)": 1.4988235294117647,
+            "Number of waggles per waggle run CV": 0.1374058823529412,
+            "Return run durations (ms)": 1878.7429411764704,
+            "Return run durations stdev (ms)": 257.5729411764706,
+            "Return run durations CV": 0.13677058823529412,
+            "Number of dance followers": 3.342941176470588,
+            "Distance (m)": 500.0,
+            "Total bees on dance floor": 97.52941176470588,
+            "Proportion of young bees on the dance floor": 0.20235294117647062,
+            "Unnamed: 17": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ctrl 1  before after aspirator",
+      "rows": 30,
+      "columns": [
+        "Order",
+        "Colony",
+        "BeeID",
+        "Aspirator treatment",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run CV"
+      ],
+      "column_roles": {
+        "Waggle run angle standard deviation": [
+          "signaling"
+        ],
+        "Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "Waggle run durations CV": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run CV": [
+          "signaling"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "BeeID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "C1",
+          "rows": 10,
+          "unique_bees": 5,
+          "bees_observed_more_than_once": [
+            {
+              "bee_id": "1",
+              "rows": 2
+            },
+            {
+              "bee_id": "2",
+              "rows": 2
+            },
+            {
+              "bee_id": "3",
+              "rows": 2
+            },
+            {
+              "bee_id": "4",
+              "rows": 2
+            },
+            {
+              "bee_id": "5",
+              "rows": 2
+            }
+          ],
+          "numeric_means": {
+            "Order": 5.5,
+            "BeeID": 3.0,
+            "Waggle run angle standard deviation": 9.485399999999998,
+            "Waggle run durations (ms)": 739.33,
+            "Waggle run durations CV": 0.144,
+            "Number of waggles per waggle run": 7.514,
+            "Number of waggles per waggle run CV": 0.126
+          }
+        },
+        {
+          "colony": "C2",
+          "rows": 10,
+          "unique_bees": 5,
+          "bees_observed_more_than_once": [
+            {
+              "bee_id": "6",
+              "rows": 2
+            },
+            {
+              "bee_id": "7",
+              "rows": 2
+            },
+            {
+              "bee_id": "8",
+              "rows": 2
+            },
+            {
+              "bee_id": "9",
+              "rows": 2
+            },
+            {
+              "bee_id": "10",
+              "rows": 2
+            }
+          ],
+          "numeric_means": {
+            "Order": 15.5,
+            "BeeID": 8.0,
+            "Waggle run angle standard deviation": 7.853,
+            "Waggle run durations (ms)": 726.47,
+            "Waggle run durations CV": 0.1312,
+            "Number of waggles per waggle run": 7.457000000000001,
+            "Number of waggles per waggle run CV": 0.11600000000000003
+          }
+        },
+        {
+          "colony": "C3",
+          "rows": 10,
+          "unique_bees": 5,
+          "bees_observed_more_than_once": [
+            {
+              "bee_id": "11",
+              "rows": 2
+            },
+            {
+              "bee_id": "12",
+              "rows": 2
+            },
+            {
+              "bee_id": "13",
+              "rows": 2
+            },
+            {
+              "bee_id": "14",
+              "rows": 2
+            },
+            {
+              "bee_id": "15",
+              "rows": 2
+            }
+          ],
+          "numeric_means": {
+            "Order": 25.5,
+            "BeeID": 13.0,
+            "Waggle run angle standard deviation": 10.904440869744363,
+            "Waggle run durations (ms)": 704.972,
+            "Waggle run durations CV": 0.13899999999999998,
+            "Number of waggles per waggle run": 6.3057,
+            "Number of waggles per waggle run CV": 0.123
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ctrl 2 aspirator vs pinched",
+      "rows": 36,
+      "columns": [
+        "Order",
+        "Colony",
+        "Treatment",
+        "Number of  bees removed from comb in 1 min",
+        "Number of  bees fanning to removal device in 1 min",
+        "Number of  bees aggression to removal device in 1 min",
+        "Number of  bees lunging towards removal device in 1 min"
+      ],
+      "column_roles": {},
+      "colony_column": "Colony",
+      "bee_column": null,
+      "bee_identity": "absent",
+      "colonies": [
+        {
+          "colony": "C1",
+          "rows": 12,
+          "numeric_means": {
+            "Order": 12.5,
+            "Number of  bees removed from comb in 1 min": 74.58333333333333,
+            "Number of  bees fanning to removal device in 1 min": 0.5,
+            "Number of  bees aggression to removal device in 1 min": 1.0,
+            "Number of  bees lunging towards removal device in 1 min": 1.75
+          }
+        },
+        {
+          "colony": "C2",
+          "rows": 12,
+          "numeric_means": {
+            "Order": 18.5,
+            "Number of  bees removed from comb in 1 min": 74.83333333333333,
+            "Number of  bees fanning to removal device in 1 min": 0.16666666666666666,
+            "Number of  bees aggression to removal device in 1 min": 1.0833333333333333,
+            "Number of  bees lunging towards removal device in 1 min": 2.75
+          }
+        },
+        {
+          "colony": "C3",
+          "rows": 12,
+          "numeric_means": {
+            "Order": 24.5,
+            "Number of  bees removed from comb in 1 min": 84.08333333333333,
+            "Number of  bees fanning to removal device in 1 min": 0.08333333333333333,
+            "Number of  bees aggression to removal device in 1 min": 2.0833333333333335,
+            "Number of  bees lunging towards removal device in 1 min": 4.916666666666667
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ctrl 3 SPME",
+      "rows": 54,
+      "columns": [
+        "Order",
+        "Component",
+        "Time/min",
+        "Colony",
+        "Trial",
+        "Treatment",
+        "Peak area"
+      ],
+      "column_roles": {
+        "Peak area": [
+          "signaling"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": null,
+      "bee_identity": "absent",
+      "colonies": [
+        {
+          "colony": "C1",
+          "rows": 18,
+          "numeric_means": {
+            "Order": 24.5,
+            "Time/min": 3.909,
+            "Trial": 5.0,
+            "Peak area": 5.28888888888889
+          }
+        },
+        {
+          "colony": "C2",
+          "rows": 18,
+          "numeric_means": {
+            "Order": 27.5,
+            "Time/min": 3.909,
+            "Trial": 5.0,
+            "Peak area": 4.844444444444445
+          }
+        },
+        {
+          "colony": "C3",
+          "rows": 18,
+          "numeric_means": {
+            "Order": 30.5,
+            "Time/min": 3.909,
+            "Trial": 5.0,
+            "Peak area": 3.3666666666666667
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ctrl 4 side AB",
+      "rows": 72,
+      "columns": [
+        "Order",
+        "BeeID",
+        "Colony",
+        "Comb",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run standard deviation",
+        "Number of waggles per waggle run CV",
+        "Return phase durations (ms)",
+        "Return phase durations stdev (ms)",
+        "Return phase durations CV",
+        "Number of dance followers",
+        "Number of dance followers standard deviation",
+        "Number of dance followers CV",
+        "Number of bees on comb"
+      ],
+      "column_roles": {
+        "Waggle run angle standard deviation": [
+          "signaling"
+        ],
+        "Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "Waggle run durations stdev": [
+          "signaling"
+        ],
+        "Waggle run durations CV": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run standard deviation": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run CV": [
+          "signaling"
+        ],
+        "Return phase durations (ms)": [
+          "signaling"
+        ],
+        "Return phase durations stdev (ms)": [
+          "signaling"
+        ],
+        "Return phase durations CV": [
+          "signaling"
+        ],
+        "Number of dance followers": [
+          "recruitment"
+        ],
+        "Number of dance followers standard deviation": [
+          "recruitment"
+        ],
+        "Number of dance followers CV": [
+          "recruitment"
+        ],
+        "Number of bees on comb": [
+          "audience_or_colony_composition"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "BeeID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "H",
+          "rows": 24,
+          "unique_bees": 12,
+          "bees_observed_more_than_once": [
+            {
+              "bee_id": "1",
+              "rows": 2
+            },
+            {
+              "bee_id": "2",
+              "rows": 2
+            },
+            {
+              "bee_id": "3",
+              "rows": 2
+            },
+            {
+              "bee_id": "4",
+              "rows": 2
+            },
+            {
+              "bee_id": "5",
+              "rows": 2
+            },
+            {
+              "bee_id": "6",
+              "rows": 2
+            },
+            {
+              "bee_id": "7",
+              "rows": 2
+            },
+            {
+              "bee_id": "8",
+              "rows": 2
+            },
+            {
+              "bee_id": "9",
+              "rows": 2
+            },
+            {
+              "bee_id": "10",
+              "rows": 2
+            },
+            {
+              "bee_id": "11",
+              "rows": 2
+            },
+            {
+              "bee_id": "12",
+              "rows": 2
+            }
+          ],
+          "numeric_means": {
+            "Order": 12.5,
+            "BeeID": 6.5,
+            "Waggle run angle standard deviation": 11.073333333333332,
+            "Waggle run durations (ms)": 840.8325,
+            "Waggle run durations stdev": 126.13333333333333,
+            "Waggle run durations CV": 0.15216132172591063,
+            "Number of waggles per waggle run": 9.70125,
+            "Number of waggles per waggle run standard deviation": 1.3020833333333333,
+            "Number of waggles per waggle run CV": 0.1370065327304273,
+            "Return phase durations (ms)": 1754.945,
+            "Return phase durations stdev (ms)": 299.02416666666664,
+            "Return phase durations CV": 0.16579569088085064,
+            "Number of dance followers": 2.9675,
+            "Number of dance followers standard deviation": 0.705,
+            "Number of dance followers CV": 0.26941051144866995,
+            "Number of bees on comb": 604.3333333333334
+          }
+        },
+        {
+          "colony": "I",
+          "rows": 24,
+          "unique_bees": 12,
+          "bees_observed_more_than_once": [
+            {
+              "bee_id": "13",
+              "rows": 2
+            },
+            {
+              "bee_id": "14",
+              "rows": 2
+            },
+            {
+              "bee_id": "15",
+              "rows": 2
+            },
+            {
+              "bee_id": "16",
+              "rows": 2
+            },
+            {
+              "bee_id": "17",
+              "rows": 2
+            },
+            {
+              "bee_id": "18",
+              "rows": 2
+            },
+            {
+              "bee_id": "19",
+              "rows": 2
+            },
+            {
+              "bee_id": "20",
+              "rows": 2
+            },
+            {
+              "bee_id": "21",
+              "rows": 2
+            },
+            {
+              "bee_id": "22",
+              "rows": 2
+            },
+            {
+              "bee_id": "23",
+              "rows": 2
+            },
+            {
+              "bee_id": "24",
+              "rows": 2
+            }
+          ],
+          "numeric_means": {
+            "Order": 36.5,
+            "BeeID": 18.5,
+            "Waggle run angle standard deviation": 10.639166666666666,
+            "Waggle run durations (ms)": 870.2770833333334,
+            "Waggle run durations stdev": 125.80833333333332,
+            "Waggle run durations CV": 0.14831891291670551,
+            "Number of waggles per waggle run": 9.972083333333332,
+            "Number of waggles per waggle run standard deviation": 1.35625,
+            "Number of waggles per waggle run CV": 0.1391236503083388,
+            "Return phase durations (ms)": 1695.5566666666666,
+            "Return phase durations stdev (ms)": 271.76,
+            "Return phase durations CV": 0.15827195304572628,
+            "Number of dance followers": 2.62875,
+            "Number of dance followers standard deviation": 0.7729166666666666,
+            "Number of dance followers CV": 0.31868702479675265,
+            "Number of bees on comb": 617.375
+          }
+        },
+        {
+          "colony": "J",
+          "rows": 24,
+          "unique_bees": 12,
+          "bees_observed_more_than_once": [
+            {
+              "bee_id": "25",
+              "rows": 2
+            },
+            {
+              "bee_id": "26",
+              "rows": 2
+            },
+            {
+              "bee_id": "27",
+              "rows": 2
+            },
+            {
+              "bee_id": "28",
+              "rows": 2
+            },
+            {
+              "bee_id": "29",
+              "rows": 2
+            },
+            {
+              "bee_id": "30",
+              "rows": 2
+            },
+            {
+              "bee_id": "31",
+              "rows": 2
+            },
+            {
+              "bee_id": "32",
+              "rows": 2
+            },
+            {
+              "bee_id": "33",
+              "rows": 2
+            },
+            {
+              "bee_id": "34",
+              "rows": 2
+            },
+            {
+              "bee_id": "35",
+              "rows": 2
+            },
+            {
+              "bee_id": "36",
+              "rows": 2
+            }
+          ],
+          "numeric_means": {
+            "Order": 60.5,
+            "BeeID": 30.5,
+            "Waggle run angle standard deviation": 10.778333333333334,
+            "Waggle run durations (ms)": 846.4441666666667,
+            "Waggle run durations stdev": 117.66875,
+            "Waggle run durations CV": 0.1389209923232335,
+            "Number of waggles per waggle run": 9.68375,
+            "Number of waggles per waggle run standard deviation": 1.1820833333333332,
+            "Number of waggles per waggle run CV": 0.12117294754776718,
+            "Return phase durations (ms)": 1693.195,
+            "Return phase durations stdev (ms)": 258.01166666666666,
+            "Return phase durations CV": 0.15077283156839658,
+            "Number of dance followers": 2.7254166666666664,
+            "Number of dance followers standard deviation": 0.7795833333333334,
+            "Number of dance followers CV": 0.3099209095933005,
+            "Number of bees on comb": 634.3333333333334
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ctrl Image J analysis",
+      "rows": 17,
+      "columns": [
+        "Order",
+        "Colony",
+        "BeeID",
+        "Group",
+        "Software",
+        "Waggle run divergence angle (deg)",
+        "Waggle run durations (ms)",
+        "Number of waggles per waggle run",
+        "Return phase durations (ms)",
+        "Software.1",
+        "ImageJ Waggle run standard deviation",
+        "ImageJ Waggle run durations (ms)",
+        "ImageJ Number of waggles per waggle run",
+        "ImageJ Return phase durations (ms)"
+      ],
+      "column_roles": {
+        "Waggle run divergence angle (deg)": [
+          "signaling"
+        ],
+        "Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "Return phase durations (ms)": [
+          "signaling"
+        ],
+        "ImageJ Waggle run standard deviation": [
+          "signaling"
+        ],
+        "ImageJ Waggle run durations (ms)": [
+          "signaling"
+        ],
+        "ImageJ Number of waggles per waggle run": [
+          "signaling"
+        ],
+        "ImageJ Return phase durations (ms)": [
+          "signaling"
+        ]
+      },
+      "colony_column": "Colony",
+      "bee_column": "BeeID",
+      "bee_identity": "nested_in_colony",
+      "colonies": [
+        {
+          "colony": "C4",
+          "rows": 5,
+          "unique_bees": 5,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 3.0,
+            "BeeID": 3.0,
+            "Group": 1.0,
+            "Waggle run divergence angle (deg)": 13.914000000000001,
+            "Waggle run durations (ms)": 962.4,
+            "Number of waggles per waggle run": 10.254000000000001,
+            "Return phase durations (ms)": 2030.666,
+            "ImageJ Waggle run standard deviation": 15.072,
+            "ImageJ Waggle run durations (ms)": 981.3340000000001,
+            "ImageJ Number of waggles per waggle run": 10.254000000000001,
+            "ImageJ Return phase durations (ms)": 2013.334
+          }
+        },
+        {
+          "colony": "C5",
+          "rows": 5,
+          "unique_bees": 5,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 8.0,
+            "BeeID": 8.0,
+            "Group": 2.0,
+            "Waggle run divergence angle (deg)": 10.815999999999999,
+            "Waggle run durations (ms)": 895.9979999999999,
+            "Number of waggles per waggle run": 9.968,
+            "Return phase durations (ms)": 1741.068,
+            "ImageJ Waggle run standard deviation": 11.192000000000002,
+            "ImageJ Waggle run durations (ms)": 881.332,
+            "ImageJ Number of waggles per waggle run": 10.034,
+            "ImageJ Return phase durations (ms)": 1745.2
+          }
+        },
+        {
+          "colony": "C6",
+          "rows": 7,
+          "unique_bees": 7,
+          "bees_observed_more_than_once": [],
+          "numeric_means": {
+            "Order": 14.0,
+            "BeeID": 14.0,
+            "Group": 3.0,
+            "Waggle run divergence angle (deg)": 11.655714285714286,
+            "Waggle run durations (ms)": 935.0,
+            "Number of waggles per waggle run": 9.811428571428573,
+            "Return phase durations (ms)": 1725.19,
+            "ImageJ Waggle run standard deviation": 11.18142857142857,
+            "ImageJ Waggle run durations (ms)": 932.38,
+            "ImageJ Number of waggles per waggle run": 9.73857142857143,
+            "ImageJ Return phase durations (ms)": 1737.142857142857
+          }
+        }
+      ]
+    },
+    {
+      "name": "test",
+      "rows": 0,
+      "colony_column": null,
+      "bee_column": null,
+      "note": "empty sheet",
+      "colonies": []
+    }
+  ],
+  "conflicts_left_unresolved": [
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp 1-1",
+      "colony": "A",
+      "rows": 20,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp 1-1",
+      "colony": "B",
+      "rows": 20,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp 1-1",
+      "colony": "C",
+      "rows": 20,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 1-4 same follower VS phase",
+      "colony": "A",
+      "unique_bees": 10,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 1-4 same follower VS phase",
+      "colony": "B",
+      "unique_bees": 6,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 1-4 same follower VS phase",
+      "colony": "C",
+      "unique_bees": 5,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 1-6  dance trajectory",
+      "colony": "A",
+      "unique_bees": 19,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 1-6  dance trajectory",
+      "colony": "B",
+      "unique_bees": 20,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 1-6  dance trajectory",
+      "colony": "C",
+      "unique_bees": 19,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp 2-1",
+      "colony": "D",
+      "rows": 15,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp 2-1",
+      "colony": "E",
+      "rows": 15,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp 2-1",
+      "colony": "F",
+      "rows": 15,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 2-3",
+      "colony": "D",
+      "unique_bees": 30,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 2-3",
+      "colony": "E",
+      "unique_bees": 30,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Exp 2-3",
+      "colony": "F",
+      "unique_bees": 36,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp2 Same # followers vs phase",
+      "colony": "D",
+      "rows": 19,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp2 Same # followers vs phase",
+      "colony": "E",
+      "rows": 13,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Exp2 Same # followers vs phase",
+      "colony": "F",
+      "rows": 17,
+      "stated_bees": 20.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Ctrl 1  before after aspirator",
+      "colony": "C1",
+      "unique_bees": 5,
+      "stated_bees": 10.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Ctrl 1  before after aspirator",
+      "colony": "C2",
+      "unique_bees": 5,
+      "stated_bees": 10.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Ctrl 1  before after aspirator",
+      "colony": "C3",
+      "unique_bees": 5,
+      "stated_bees": 10.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Ctrl 3 SPME",
+      "colony": "C1",
+      "rows": 18,
+      "stated_bees": 6.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Ctrl 3 SPME",
+      "colony": "C2",
+      "rows": 18,
+      "stated_bees": 6.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "no_bee_id_so_row_count_is_not_a_bee_count",
+      "sheet": "Ctrl 3 SPME",
+      "colony": "C3",
+      "rows": 18,
+      "stated_bees": 6.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "colony_label_not_in_sample_sizes_table",
+      "sheet": "Ctrl 4 side AB",
+      "colony": "H",
+      "sample_experiment": "Ctrl 4",
+      "resolution": "unresolved"
+    },
+    {
+      "type": "colony_label_not_in_sample_sizes_table",
+      "sheet": "Ctrl 4 side AB",
+      "colony": "I",
+      "sample_experiment": "Ctrl 4",
+      "resolution": "unresolved"
+    },
+    {
+      "type": "colony_label_not_in_sample_sizes_table",
+      "sheet": "Ctrl 4 side AB",
+      "colony": "J",
+      "sample_experiment": "Ctrl 4",
+      "resolution": "unresolved"
+    },
+    {
+      "type": "stated_colony_absent_from_sheet",
+      "sheet": "Ctrl 4 side AB",
+      "colony": "C4",
+      "sample_experiment": "Ctrl 4",
+      "resolution": "unresolved"
+    },
+    {
+      "type": "stated_colony_absent_from_sheet",
+      "sheet": "Ctrl 4 side AB",
+      "colony": "C5",
+      "sample_experiment": "Ctrl 4",
+      "resolution": "unresolved"
+    },
+    {
+      "type": "stated_colony_absent_from_sheet",
+      "sheet": "Ctrl 4 side AB",
+      "colony": "C6",
+      "sample_experiment": "Ctrl 4",
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Ctrl Image J analysis",
+      "colony": "C4",
+      "unique_bees": 5,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Ctrl Image J analysis",
+      "colony": "C5",
+      "unique_bees": 5,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    },
+    {
+      "type": "unique_bee_count_differs_from_sample_sizes",
+      "sheet": "Ctrl Image J analysis",
+      "colony": "C6",
+      "unique_bees": 7,
+      "stated_bees": 24.0,
+      "resolution": "unresolved"
+    }
+  ],
+  "questions": {
+    "audience_or_colony_composition": {
+      "role": "audience_or_colony_composition",
+      "sheets": [
+        {
+          "sheet": "Exp 1-1",
+          "columns": [
+            "Number of bees on the dance floor",
+            "Audience size & phase"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 20,
+              "means": {
+                "Number of bees on the dance floor": 174.45
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 20,
+              "means": {
+                "Number of bees on the dance floor": 176.95
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 20,
+              "means": {
+                "Number of bees on the dance floor": 167.85
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-2 & Control analysis 2",
+          "columns": [
+            "Number of bees on the dance floor",
+            "Audience size & phase"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 24,
+              "means": {
+                "Number of bees on the dance floor": 168.58333333333334
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 24,
+              "means": {
+                "Number of bees on the dance floor": 167.75
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 24,
+              "means": {
+                "Number of bees on the dance floor": 171.0
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-3",
+          "columns": [
+            "Time spent on the dance floor (s)",
+            "Number of bees on the dance floor",
+            "Audience size & phase"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 24,
+              "means": {
+                "Time spent on the dance floor (s)": 120.70833333333333,
+                "Number of bees on the dance floor": 175.625
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 24,
+              "means": {
+                "Time spent on the dance floor (s)": 136.20833333333334,
+                "Number of bees on the dance floor": 165.66666666666666
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 24,
+              "means": {
+                "Time spent on the dance floor (s)": 131.29166666666666,
+                "Number of bees on the dance floor": 168.625
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-4 same follower VS phase",
+          "columns": [
+            "Number of bees on the dance floor",
+            "Audience size & phase"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 10,
+              "means": {
+                "Number of bees on the dance floor": 196.5
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 6,
+              "means": {
+                "Number of bees on the dance floor": 186.5
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 5,
+              "means": {
+                "Number of bees on the dance floor": 197.2
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 2-1",
+          "columns": [
+            "Number of adult bees",
+            "Number of young bees",
+            "Percentage of young bees on the dance floor",
+            "Audience composition & phase",
+            "Total audience"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 15,
+              "means": {
+                "Number of adult bees": 58.4,
+                "Number of young bees": 39.8,
+                "Percentage of young bees on the dance floor": 39.425333333333334,
+                "Total audience": 98.2
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 15,
+              "means": {
+                "Number of adult bees": 60.06666666666667,
+                "Number of young bees": 36.4,
+                "Percentage of young bees on the dance floor": 37.71,
+                "Total audience": 96.46666666666667
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 15,
+              "means": {
+                "Number of adult bees": 73.2,
+                "Number of young bees": 43.13333333333333,
+                "Percentage of young bees on the dance floor": 37.193999999999996,
+                "Total audience": 116.33333333333333
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 2-2 & Control analysis 2",
+          "columns": [
+            "Total bees on dance floor",
+            "Proportion of young bees on the dance floor",
+            "Number of trophallaxis contacts with adult bees",
+            "Number of trophallaxis contacts with young bees",
+            "Duration of trophallaxis contact with adult bees(s)",
+            "Duration of trophallaxis contact with young bees(s)"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 20,
+              "means": {
+                "Total bees on dance floor": 115.7,
+                "Proportion of young bees on the dance floor": 0.198,
+                "Number of trophallaxis contacts with adult bees": 13.65,
+                "Number of trophallaxis contacts with young bees": 0.3,
+                "Duration of trophallaxis contact with adult bees(s)": 33.5,
+                "Duration of trophallaxis contact with young bees(s)": 0.25
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 20,
+              "means": {
+                "Total bees on dance floor": 99.15,
+                "Proportion of young bees on the dance floor": 0.203,
+                "Number of trophallaxis contacts with adult bees": 11.75,
+                "Number of trophallaxis contacts with young bees": 0.2,
+                "Duration of trophallaxis contact with adult bees(s)": 34.7,
+                "Duration of trophallaxis contact with young bees(s)": 0.05
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 20,
+              "means": {
+                "Total bees on dance floor": 97.75,
+                "Proportion of young bees on the dance floor": 0.189,
+                "Number of trophallaxis contacts with adult bees": 10.95,
+                "Number of trophallaxis contacts with young bees": 0.85,
+                "Duration of trophallaxis contact with adult bees(s)": 33.47,
+                "Duration of trophallaxis contact with young bees(s)": 0.74
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 2-3",
+          "columns": [
+            "Audience composition & phase",
+            "Time spent on the dance floor (s)",
+            "Number of trophallaxis contacts with adult bees",
+            "Number of trophallaxis contacts with young bees",
+            "Duration of trophallaxis contact with adult bees(s)",
+            "Duration of trophallaxis contact with young bees(s)"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 30,
+              "means": {
+                "Time spent on the dance floor (s)": 139.53333333333333,
+                "Number of trophallaxis contacts with adult bees": 13.333333333333334,
+                "Number of trophallaxis contacts with young bees": 0.4,
+                "Duration of trophallaxis contact with adult bees(s)": 32.833333333333336,
+                "Duration of trophallaxis contact with young bees(s)": 0.25666666666666665
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 30,
+              "means": {
+                "Time spent on the dance floor (s)": 131.33333333333334,
+                "Number of trophallaxis contacts with adult bees": 11.066666666666666,
+                "Number of trophallaxis contacts with young bees": 0.26666666666666666,
+                "Duration of trophallaxis contact with adult bees(s)": 35.03333333333333,
+                "Duration of trophallaxis contact with young bees(s)": 0.10666666666666667
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 36,
+              "means": {
+                "Time spent on the dance floor (s)": 127.19444444444444,
+                "Number of trophallaxis contacts with adult bees": 10.416666666666666,
+                "Number of trophallaxis contacts with young bees": 0.6111111111111112,
+                "Duration of trophallaxis contact with adult bees(s)": 31.78888888888889,
+                "Duration of trophallaxis contact with young bees(s)": 0.5777777777777778
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp2 Same # followers vs phase",
+          "columns": [
+            "Total bees on dance floor",
+            "Proportion of young bees on the dance floor"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 19,
+              "means": {
+                "Total bees on dance floor": 115.15789473684211,
+                "Proportion of young bees on the dance floor": 0.20842105263157895
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 13,
+              "means": {
+                "Total bees on dance floor": 99.38461538461539,
+                "Proportion of young bees on the dance floor": 0.2246153846153846
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 17,
+              "means": {
+                "Total bees on dance floor": 97.52941176470588,
+                "Proportion of young bees on the dance floor": 0.20235294117647062
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Ctrl 4 side AB",
+          "columns": [
+            "Number of bees on comb"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "H",
+              "rows": 24,
+              "means": {
+                "Number of bees on comb": 604.3333333333334
+              }
+            },
+            {
+              "colony": "I",
+              "rows": 24,
+              "means": {
+                "Number of bees on comb": 617.375
+              }
+            },
+            {
+              "colony": "J",
+              "rows": 24,
+              "means": {
+                "Number of bees on comb": 634.3333333333334
+              }
+            }
+          ]
+        }
+      ],
+      "confirmatory_difference": false,
+      "reason": "Colony means are a description of the labels on each sheet. Bees and trials sit inside those labels. No confirmatory test was computed."
+    },
+    "recruitment": {
+      "role": "recruitment",
+      "sheets": [
+        {
+          "sheet": "Exp 1-1",
+          "columns": [
+            "Number of returning bees  per 10 min",
+            "Number of foragers that returned to the nest and danced each 10 min",
+            "Dancing propensity  (% of returning foragers that danced)",
+            "Number of dance followers"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 20,
+              "means": {
+                "Number of returning bees  per 10 min": 36.35,
+                "Number of foragers that returned to the nest and danced each 10 min": 12.3,
+                "Dancing propensity  (% of returning foragers that danced)": 31.1,
+                "Number of dance followers": 83.8
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 20,
+              "means": {
+                "Number of returning bees  per 10 min": 31.45,
+                "Number of foragers that returned to the nest and danced each 10 min": 12.95,
+                "Dancing propensity  (% of returning foragers that danced)": 39.45,
+                "Number of dance followers": 74.5
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 20,
+              "means": {
+                "Number of returning bees  per 10 min": 29.35,
+                "Number of foragers that returned to the nest and danced each 10 min": 9.2,
+                "Dancing propensity  (% of returning foragers that danced)": 29.1,
+                "Number of dance followers": 56.45399999999999
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-2 & Control analysis 2",
+          "columns": [
+            "Number of dance followers"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 24,
+              "means": {
+                "Number of dance followers": 3.3825000000000003
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 24,
+              "means": {
+                "Number of dance followers": 3.3579166666666667
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 24,
+              "means": {
+                "Number of dance followers": 3.315
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-3",
+          "columns": [
+            "Number of total follower bees",
+            "Followers per waggle run"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 24,
+              "means": {
+                "Number of total follower bees": 48.291666666666664,
+                "Followers per waggle run": 2.244398584073082
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 24,
+              "means": {
+                "Number of total follower bees": 59.958333333333336,
+                "Followers per waggle run": 2.3241400416698776
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 24,
+              "means": {
+                "Number of total follower bees": 53.25,
+                "Followers per waggle run": 2.1301935044653497
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-4 same follower VS phase",
+          "columns": [
+            "Number of dance followers"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 10,
+              "means": {
+                "Number of dance followers": 3.718
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 6,
+              "means": {
+                "Number of dance followers": 3.556666666666667
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 5,
+              "means": {
+                "Number of dance followers": 3.168
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 2-1",
+          "columns": [
+            "Number of returning bees per 10 min",
+            "Number of foragers that returned to the nest and danced per 10 min",
+            "Dancing propensity  (% of returning foragers that danced)",
+            "Number of dance followers",
+            "\u2206Dancing propensity (Medium adults - Low adults)"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 15,
+              "means": {
+                "Number of returning bees per 10 min": 18.466666666666665,
+                "Number of foragers that returned to the nest and danced per 10 min": 5.6,
+                "Dancing propensity  (% of returning foragers that danced)": 25.467333333333332,
+                "Number of dance followers": 33.53333333333333,
+                "\u2206Dancing propensity (Medium adults - Low adults)": 13.028
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 15,
+              "means": {
+                "Number of returning bees per 10 min": 21.666666666666668,
+                "Number of foragers that returned to the nest and danced per 10 min": 6.266666666666667,
+                "Dancing propensity  (% of returning foragers that danced)": 24.939333333333334,
+                "Number of dance followers": 35.8,
+                "\u2206Dancing propensity (Medium adults - Low adults)": 20.162
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 15,
+              "means": {
+                "Number of returning bees per 10 min": 19.8,
+                "Number of foragers that returned to the nest and danced per 10 min": 4.666666666666667,
+                "Dancing propensity  (% of returning foragers that danced)": 22.335333333333335,
+                "Number of dance followers": 28.866666666666667,
+                "\u2206Dancing propensity (Medium adults - Low adults)": 13.687999999999999
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 2-2 & Control analysis 2",
+          "columns": [
+            "Number of dance followers"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 20,
+              "means": {
+                "Number of dance followers": 3.175
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 20,
+              "means": {
+                "Number of dance followers": 3.9410000000000003
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 20,
+              "means": {
+                "Number of dance followers": 3.383
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp2 Same # followers vs phase",
+          "columns": [
+            "Number of dance followers"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 19,
+              "means": {
+                "Number of dance followers": 3.227894736842105
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 13,
+              "means": {
+                "Number of dance followers": 3.256153846153846
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 17,
+              "means": {
+                "Number of dance followers": 3.342941176470588
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Ctrl 4 side AB",
+          "columns": [
+            "Number of dance followers",
+            "Number of dance followers standard deviation",
+            "Number of dance followers CV"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "H",
+              "rows": 24,
+              "means": {
+                "Number of dance followers": 2.9675,
+                "Number of dance followers standard deviation": 0.705,
+                "Number of dance followers CV": 0.26941051144866995
+              }
+            },
+            {
+              "colony": "I",
+              "rows": 24,
+              "means": {
+                "Number of dance followers": 2.62875,
+                "Number of dance followers standard deviation": 0.7729166666666666,
+                "Number of dance followers CV": 0.31868702479675265
+              }
+            },
+            {
+              "colony": "J",
+              "rows": 24,
+              "means": {
+                "Number of dance followers": 2.7254166666666664,
+                "Number of dance followers standard deviation": 0.7795833333333334,
+                "Number of dance followers CV": 0.3099209095933005
+              }
+            }
+          ]
+        }
+      ],
+      "confirmatory_difference": false,
+      "reason": "Colony means are a description of the labels on each sheet. Bees and trials sit inside those labels. No confirmatory test was computed."
+    },
+    "signaling": {
+      "role": "signaling",
+      "sheets": [
+        {
+          "sheet": "Exp 1-2 & Control analysis 2",
+          "columns": [
+            "Rotated mean waggle angles (degrees)",
+            "Waggle run angle standard deviation",
+            "Waggle run durations (ms)",
+            "Waggle run durations stdev",
+            "Waggle run durations CV",
+            "Number of waggles per waggle run",
+            "Number of waggles per waggle run (stdev)",
+            "Number of waggles per waggle run CV",
+            "Return phase durations (ms)",
+            "Return phase durations stdev (ms)",
+            "Return phase durations CV",
+            "Number of trophallactic contacts",
+            "Duration of trophallactic contacts (s)",
+            "Mean trophallactic contact duration (s)"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 24,
+              "means": {
+                "Rotated mean waggle angles (degrees)": 105.50798611111107,
+                "Waggle run angle standard deviation": 12.601250000000002,
+                "Waggle run durations (ms)": 945.5,
+                "Waggle run durations stdev": 140.63333333333333,
+                "Waggle run durations CV": 0.14916666666666667,
+                "Number of waggles per waggle run": 9.984166666666667,
+                "Number of waggles per waggle run (stdev)": 1.3604166666666666,
+                "Number of waggles per waggle run CV": 0.13833333333333334,
+                "Return phase durations (ms)": 1899.0275,
+                "Return phase durations stdev (ms)": 366.50666666666666,
+                "Return phase durations CV": 0.18916666666666668,
+                "Number of trophallactic contacts": 7.291666666666667,
+                "Duration of trophallactic contacts (s)": 29.07858333333333,
+                "Mean trophallactic contact duration (s)": 4.784160964729715
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 24,
+              "means": {
+                "Rotated mean waggle angles (degrees)": 102.68500000000004,
+                "Waggle run angle standard deviation": 10.220416666666667,
+                "Waggle run durations (ms)": 917.5279166666666,
+                "Waggle run durations stdev": 142.11708333333334,
+                "Waggle run durations CV": 0.15958333333333333,
+                "Number of waggles per waggle run": 9.69375,
+                "Number of waggles per waggle run (stdev)": 1.5829166666666665,
+                "Number of waggles per waggle run CV": 0.16624999999999998,
+                "Return phase durations (ms)": 1887.25,
+                "Return phase durations stdev (ms)": 366.50666666666666,
+                "Return phase durations CV": 0.18541666666666667,
+                "Number of trophallactic contacts": 10.75,
+                "Duration of trophallactic contacts (s)": 29.283625,
+                "Mean trophallactic contact duration (s)": 3.742398436057851
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 24,
+              "means": {
+                "Rotated mean waggle angles (degrees)": 99.4780555555556,
+                "Waggle run angle standard deviation": 12.570833333333335,
+                "Waggle run durations (ms)": 916.64,
+                "Waggle run durations stdev": 155.75875,
+                "Waggle run durations CV": 0.1691666666666667,
+                "Number of waggles per waggle run": 9.610833333333334,
+                "Number of waggles per waggle run (stdev)": 1.4649999999999999,
+                "Number of waggles per waggle run CV": 0.15208333333333335,
+                "Return phase durations (ms)": 1874.6945833333332,
+                "Return phase durations stdev (ms)": 367.76,
+                "Return phase durations CV": 0.18083333333333332,
+                "Number of trophallactic contacts": 9.875,
+                "Duration of trophallactic contacts (s)": 30.130583333333334,
+                "Mean trophallactic contact duration (s)": 4.119577662037037
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-3",
+          "columns": [
+            "Number of waggle runs     ",
+            "Number of trophallactic contacts",
+            "Duration of trophallactic contacts (s)",
+            "Followers per waggle run"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 24,
+              "means": {
+                "Number of waggle runs     ": 18.5,
+                "Number of trophallactic contacts": 7.291666666666667,
+                "Duration of trophallactic contacts (s)": 29.07858333333333,
+                "Followers per waggle run": 2.244398584073082
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 24,
+              "means": {
+                "Number of waggle runs     ": 22.791666666666668,
+                "Number of trophallactic contacts": 10.75,
+                "Duration of trophallactic contacts (s)": 29.283625,
+                "Followers per waggle run": 2.3241400416698776
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 24,
+              "means": {
+                "Number of waggle runs     ": 20.708333333333332,
+                "Number of trophallactic contacts": 9.875,
+                "Duration of trophallactic contacts (s)": 30.130583333333334,
+                "Followers per waggle run": 2.1301935044653497
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-4 same follower VS phase",
+          "columns": [
+            "Waggle run angle standard deviation",
+            "Waggle run durations (ms)",
+            "Waggle run durations stdev",
+            "Waggle run durations CV",
+            "Number of waggles per waggle run",
+            "Number of waggles per waggle run (stdev)",
+            "Number of waggles per waggle run CV",
+            "Return run durations (ms)",
+            "Return run durations stdev (ms)",
+            "Return run durations CV"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 10,
+              "means": {
+                "Waggle run angle standard deviation": 11.149000000000001,
+                "Waggle run durations (ms)": 933.999,
+                "Waggle run durations stdev": 114.204,
+                "Waggle run durations CV": 0.12200000000000003,
+                "Number of waggles per waggle run": 9.934000000000001,
+                "Number of waggles per waggle run (stdev)": 1.131,
+                "Number of waggles per waggle run CV": 0.11300000000000002,
+                "Return run durations (ms)": 1880.9989999999998,
+                "Return run durations stdev (ms)": 357.6650000000001,
+                "Return run durations CV": 0.187
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 6,
+              "means": {
+                "Waggle run angle standard deviation": 8.923333333333332,
+                "Waggle run durations (ms)": 1014.445,
+                "Waggle run durations stdev": 128.96833333333333,
+                "Waggle run durations CV": 0.13166666666666668,
+                "Number of waggles per waggle run": 10.638333333333334,
+                "Number of waggles per waggle run (stdev)": 1.836666666666667,
+                "Number of waggles per waggle run CV": 0.18166666666666667,
+                "Return run durations (ms)": 1985.3333333333333,
+                "Return run durations stdev (ms)": 415.1933333333333,
+                "Return run durations CV": 0.18500000000000003
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 5,
+              "means": {
+                "Waggle run angle standard deviation": 12.190000000000001,
+                "Waggle run durations (ms)": 977.3340000000001,
+                "Waggle run durations stdev": 155.37,
+                "Waggle run durations CV": 0.164,
+                "Number of waggles per waggle run": 10.1,
+                "Number of waggles per waggle run (stdev)": 1.3739999999999999,
+                "Number of waggles per waggle run CV": 0.136,
+                "Return run durations (ms)": 1821.334,
+                "Return run durations stdev (ms)": 337.04400000000004,
+                "Return run durations CV": 0.18200000000000002
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 1-6  dance trajectory",
+          "columns": [
+            "Waggle duration mean (s)",
+            "Waggle duration (stdv)",
+            "Waggle duration CV",
+            "Waggle distance mean (cm)",
+            "Waggle distance (stdv)",
+            "Waggle distance CV",
+            "Return duration mean(s)",
+            "Return duration (stdv)",
+            "Return duration CV",
+            "Duration of the first six waggle runs\uff08s\uff09",
+            "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09",
+            "Mean run waggle speed (cm/s)",
+            "Mean return duration speed (cm/s)"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "A",
+              "rows": 19,
+              "means": {
+                "Waggle duration mean (s)": 0.955961403508772,
+                "Waggle duration (stdv)": 0.26551719976199134,
+                "Waggle duration CV": 0.28470929857067584,
+                "Waggle distance mean (cm)": 1.9640596754385953,
+                "Waggle distance (stdv)": 0.8269461950718717,
+                "Waggle distance CV": 0.4393529972675509,
+                "Return duration mean(s)": 2.8119754385964915,
+                "Return duration (stdv)": 1.9105393916300217,
+                "Return duration CV": 0.5349487462849339,
+                "Duration of the first six waggle runs\uff08s\uff09": 22.60762105263158,
+                "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": 36.87544333684211,
+                "Mean run waggle speed (cm/s)": 2.0484168884153218,
+                "Mean return duration speed (cm/s)": 1.5181033252328497
+              }
+            },
+            {
+              "colony": "B",
+              "rows": 20,
+              "means": {
+                "Waggle duration mean (s)": 0.9193749999999998,
+                "Waggle duration (stdv)": 0.2789901066844133,
+                "Waggle duration CV": 0.31254920154346283,
+                "Waggle distance mean (cm)": 1.7461125000000002,
+                "Waggle distance (stdv)": 0.851554765488433,
+                "Waggle distance CV": 0.4785808789555307,
+                "Return duration mean(s)": 2.685286666666665,
+                "Return duration (stdv)": 1.8638465880044717,
+                "Return duration CV": 0.5468409027296223,
+                "Duration of the first six waggle runs\uff08s\uff09": 21.62796999999999,
+                "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": 35.020325,
+                "Mean run waggle speed (cm/s)": 1.9185481851356343,
+                "Mean return duration speed (cm/s)": 1.5074381893191013
+              }
+            },
+            {
+              "colony": "C",
+              "rows": 20,
+              "means": {
+                "Waggle duration mean (s)": 0.9320166666666667,
+                "Waggle duration (stdv)": 0.35265114281354715,
+                "Waggle duration CV": 0.3839706240006212,
+                "Waggle distance mean (cm)": 1.9060666666666664,
+                "Waggle distance (stdv)": 0.8188538711930491,
+                "Waggle distance CV": 0.4345927610717366,
+                "Return duration mean(s)": 3.4734900000000004,
+                "Return duration (stdv)": 2.7524548936234576,
+                "Return duration CV": 0.6129937332418459,
+                "Duration of the first six waggle runs\uff08s\uff09": 26.43304,
+                "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": 35.004039999999996,
+                "Mean run waggle speed (cm/s)": 2.0814622193737566,
+                "Mean return duration speed (cm/s)": 1.238382071768478
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 2-2 & Control analysis 2",
+          "columns": [
+            "Rotated mean waggle angle (degrees)",
+            "Waggle run angle standard deviation",
+            "Waggle run durations (ms)",
+            "Waggle run durations stdev",
+            "Waggle run durations CV",
+            "Number of waggles per waggle run",
+            "Number of waggles per waggle run (stdev)",
+            "Number of waggles per waggle run CV",
+            "Return run durations (ms)",
+            "Return run durations stdev (ms)",
+            "Return run durations CV",
+            "Number of trophallaxis contacts with adult bees",
+            "Number of trophallaxis contacts with young bees",
+            "Duration of trophallaxis contact with adult bees(s)",
+            "Duration of trophallaxis contact with young bees(s)"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 20,
+              "means": {
+                "Rotated mean waggle angle (degrees)": 39.944749999999985,
+                "Waggle run angle standard deviation": 10.030999999999999,
+                "Waggle run durations (ms)": 898.7995000000001,
+                "Waggle run durations stdev": 143.80349999999999,
+                "Waggle run durations CV": 0.15756,
+                "Number of waggles per waggle run": 10.107500000000002,
+                "Number of waggles per waggle run (stdev)": 1.465,
+                "Number of waggles per waggle run CV": 0.14328000000000002,
+                "Return run durations (ms)": 1909.039,
+                "Return run durations stdev (ms)": 288.3335,
+                "Return run durations CV": 0.14788500000000002,
+                "Number of trophallaxis contacts with adult bees": 13.65,
+                "Number of trophallaxis contacts with young bees": 0.3,
+                "Duration of trophallaxis contact with adult bees(s)": 33.5,
+                "Duration of trophallaxis contact with young bees(s)": 0.25
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 20,
+              "means": {
+                "Rotated mean waggle angle (degrees)": 33.541833333333344,
+                "Waggle run angle standard deviation": 9.139000000000001,
+                "Waggle run durations (ms)": 893.7665,
+                "Waggle run durations stdev": 155.2675,
+                "Waggle run durations CV": 0.17328999999999997,
+                "Number of waggles per waggle run": 10.3085,
+                "Number of waggles per waggle run (stdev)": 1.4475,
+                "Number of waggles per waggle run CV": 0.14097499999999996,
+                "Return run durations (ms)": 1980.625,
+                "Return run durations stdev (ms)": 247.43150000000006,
+                "Return run durations CV": 0.12360499999999999,
+                "Number of trophallaxis contacts with adult bees": 11.75,
+                "Number of trophallaxis contacts with young bees": 0.2,
+                "Duration of trophallaxis contact with adult bees(s)": 34.7,
+                "Duration of trophallaxis contact with young bees(s)": 0.05
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 20,
+              "means": {
+                "Rotated mean waggle angle (degrees)": 33.613333333333344,
+                "Waggle run angle standard deviation": 10.2555,
+                "Waggle run durations (ms)": 934.875,
+                "Waggle run durations stdev": 152.93800000000002,
+                "Waggle run durations CV": 0.16557,
+                "Number of waggles per waggle run": 10.717500000000001,
+                "Number of waggles per waggle run (stdev)": 1.4765000000000001,
+                "Number of waggles per waggle run CV": 0.1378,
+                "Return run durations (ms)": 1869.1664999999998,
+                "Return run durations stdev (ms)": 268.47749999999996,
+                "Return run durations CV": 0.14310499999999998,
+                "Number of trophallaxis contacts with adult bees": 10.95,
+                "Number of trophallaxis contacts with young bees": 0.85,
+                "Duration of trophallaxis contact with adult bees(s)": 33.47,
+                "Duration of trophallaxis contact with young bees(s)": 0.74
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp 2-3",
+          "columns": [
+            "Number of waggle runs      ",
+            "Number of trophallaxis contacts with adult bees",
+            "Number of trophallaxis contacts with young bees",
+            "Duration of trophallaxis contact with adult bees(s)",
+            "Duration of trophallaxis contact with young bees(s)",
+            "Total duration of trophallactic contacts with all bees",
+            "Total trophallactic contacts with all bees"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 30,
+              "means": {
+                "Number of waggle runs      ": 16.6,
+                "Number of trophallaxis contacts with adult bees": 13.333333333333334,
+                "Number of trophallaxis contacts with young bees": 0.4,
+                "Duration of trophallaxis contact with adult bees(s)": 32.833333333333336,
+                "Duration of trophallaxis contact with young bees(s)": 0.25666666666666665,
+                "Total duration of trophallactic contacts with all bees": 33.09,
+                "Total trophallactic contacts with all bees": 13.733333333333333
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 30,
+              "means": {
+                "Number of waggle runs      ": 13.5,
+                "Number of trophallaxis contacts with adult bees": 11.066666666666666,
+                "Number of trophallaxis contacts with young bees": 0.26666666666666666,
+                "Duration of trophallaxis contact with adult bees(s)": 35.03333333333333,
+                "Duration of trophallaxis contact with young bees(s)": 0.10666666666666667,
+                "Total duration of trophallactic contacts with all bees": 35.13999999999999,
+                "Total trophallactic contacts with all bees": 11.333333333333334
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 36,
+              "means": {
+                "Number of waggle runs      ": 15.444444444444445,
+                "Number of trophallaxis contacts with adult bees": 10.416666666666666,
+                "Number of trophallaxis contacts with young bees": 0.6111111111111112,
+                "Duration of trophallaxis contact with adult bees(s)": 31.78888888888889,
+                "Duration of trophallaxis contact with young bees(s)": 0.5777777777777778,
+                "Total duration of trophallactic contacts with all bees": 32.36666666666667,
+                "Total trophallactic contacts with all bees": 11.027777777777779
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Exp2 Same # followers vs phase",
+          "columns": [
+            "Waggle run angle standard deviation",
+            "Waggle run durations (ms)",
+            "Waggle run durations stdev",
+            "Waggle run durations CV",
+            "Number of waggles per waggle run",
+            "Number of waggles per waggle run (stdev)",
+            "Number of waggles per waggle run CV",
+            "Return run durations (ms)",
+            "Return run durations stdev (ms)",
+            "Return run durations CV"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "D",
+              "rows": 19,
+              "means": {
+                "Waggle run angle standard deviation": 9.693157894736842,
+                "Waggle run durations (ms)": 894.5084210526315,
+                "Waggle run durations stdev": 139.3736842105263,
+                "Waggle run durations CV": 0.15361578947368423,
+                "Number of waggles per waggle run": 10.016842105263159,
+                "Number of waggles per waggle run (stdev)": 1.391578947368421,
+                "Number of waggles per waggle run CV": 0.13809473684210527,
+                "Return run durations (ms)": 1910.156842105263,
+                "Return run durations stdev (ms)": 289.2957894736842,
+                "Return run durations CV": 0.14813684210526318
+              }
+            },
+            {
+              "colony": "E",
+              "rows": 13,
+              "means": {
+                "Waggle run angle standard deviation": 9.078461538461541,
+                "Waggle run durations (ms)": 878.3461538461538,
+                "Waggle run durations stdev": 157.09846153846155,
+                "Waggle run durations CV": 0.1781846153846154,
+                "Number of waggles per waggle run": 10.218461538461538,
+                "Number of waggles per waggle run (stdev)": 1.3953846153846152,
+                "Number of waggles per waggle run CV": 0.13727692307692307,
+                "Return run durations (ms)": 2034.1815384615386,
+                "Return run durations stdev (ms)": 273.8646153846154,
+                "Return run durations CV": 0.13342307692307692
+              }
+            },
+            {
+              "colony": "F",
+              "rows": 17,
+              "means": {
+                "Waggle run angle standard deviation": 10.043529411764705,
+                "Waggle run durations (ms)": 954.7841176470588,
+                "Waggle run durations stdev": 159.11411764705886,
+                "Waggle run durations CV": 0.1693529411764706,
+                "Number of waggles per waggle run": 10.942352941176472,
+                "Number of waggles per waggle run (stdev)": 1.4988235294117647,
+                "Number of waggles per waggle run CV": 0.1374058823529412,
+                "Return run durations (ms)": 1878.7429411764704,
+                "Return run durations stdev (ms)": 257.5729411764706,
+                "Return run durations CV": 0.13677058823529412
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Ctrl 1  before after aspirator",
+          "columns": [
+            "Waggle run angle standard deviation",
+            "Waggle run durations (ms)",
+            "Waggle run durations CV",
+            "Number of waggles per waggle run",
+            "Number of waggles per waggle run CV"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "C1",
+              "rows": 10,
+              "means": {
+                "Waggle run angle standard deviation": 9.485399999999998,
+                "Waggle run durations (ms)": 739.33,
+                "Waggle run durations CV": 0.144,
+                "Number of waggles per waggle run": 7.514,
+                "Number of waggles per waggle run CV": 0.126
+              }
+            },
+            {
+              "colony": "C2",
+              "rows": 10,
+              "means": {
+                "Waggle run angle standard deviation": 7.853,
+                "Waggle run durations (ms)": 726.47,
+                "Waggle run durations CV": 0.1312,
+                "Number of waggles per waggle run": 7.457000000000001,
+                "Number of waggles per waggle run CV": 0.11600000000000003
+              }
+            },
+            {
+              "colony": "C3",
+              "rows": 10,
+              "means": {
+                "Waggle run angle standard deviation": 10.904440869744363,
+                "Waggle run durations (ms)": 704.972,
+                "Waggle run durations CV": 0.13899999999999998,
+                "Number of waggles per waggle run": 6.3057,
+                "Number of waggles per waggle run CV": 0.123
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Ctrl 3 SPME",
+          "columns": [
+            "Peak area"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "C1",
+              "rows": 18,
+              "means": {
+                "Peak area": 5.28888888888889
+              }
+            },
+            {
+              "colony": "C2",
+              "rows": 18,
+              "means": {
+                "Peak area": 4.844444444444445
+              }
+            },
+            {
+              "colony": "C3",
+              "rows": 18,
+              "means": {
+                "Peak area": 3.3666666666666667
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Ctrl 4 side AB",
+          "columns": [
+            "Waggle run angle standard deviation",
+            "Waggle run durations (ms)",
+            "Waggle run durations stdev",
+            "Waggle run durations CV",
+            "Number of waggles per waggle run",
+            "Number of waggles per waggle run standard deviation",
+            "Number of waggles per waggle run CV",
+            "Return phase durations (ms)",
+            "Return phase durations stdev (ms)",
+            "Return phase durations CV"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "H",
+              "rows": 24,
+              "means": {
+                "Waggle run angle standard deviation": 11.073333333333332,
+                "Waggle run durations (ms)": 840.8325,
+                "Waggle run durations stdev": 126.13333333333333,
+                "Waggle run durations CV": 0.15216132172591063,
+                "Number of waggles per waggle run": 9.70125,
+                "Number of waggles per waggle run standard deviation": 1.3020833333333333,
+                "Number of waggles per waggle run CV": 0.1370065327304273,
+                "Return phase durations (ms)": 1754.945,
+                "Return phase durations stdev (ms)": 299.02416666666664,
+                "Return phase durations CV": 0.16579569088085064
+              }
+            },
+            {
+              "colony": "I",
+              "rows": 24,
+              "means": {
+                "Waggle run angle standard deviation": 10.639166666666666,
+                "Waggle run durations (ms)": 870.2770833333334,
+                "Waggle run durations stdev": 125.80833333333332,
+                "Waggle run durations CV": 0.14831891291670551,
+                "Number of waggles per waggle run": 9.972083333333332,
+                "Number of waggles per waggle run standard deviation": 1.35625,
+                "Number of waggles per waggle run CV": 0.1391236503083388,
+                "Return phase durations (ms)": 1695.5566666666666,
+                "Return phase durations stdev (ms)": 271.76,
+                "Return phase durations CV": 0.15827195304572628
+              }
+            },
+            {
+              "colony": "J",
+              "rows": 24,
+              "means": {
+                "Waggle run angle standard deviation": 10.778333333333334,
+                "Waggle run durations (ms)": 846.4441666666667,
+                "Waggle run durations stdev": 117.66875,
+                "Waggle run durations CV": 0.1389209923232335,
+                "Number of waggles per waggle run": 9.68375,
+                "Number of waggles per waggle run standard deviation": 1.1820833333333332,
+                "Number of waggles per waggle run CV": 0.12117294754776718,
+                "Return phase durations (ms)": 1693.195,
+                "Return phase durations stdev (ms)": 258.01166666666666,
+                "Return phase durations CV": 0.15077283156839658
+              }
+            }
+          ]
+        },
+        {
+          "sheet": "Ctrl Image J analysis",
+          "columns": [
+            "Waggle run divergence angle (deg)",
+            "Waggle run durations (ms)",
+            "Number of waggles per waggle run",
+            "Return phase durations (ms)",
+            "ImageJ Waggle run standard deviation",
+            "ImageJ Waggle run durations (ms)",
+            "ImageJ Number of waggles per waggle run",
+            "ImageJ Return phase durations (ms)"
+          ],
+          "colony_count": 3,
+          "colony_means": [
+            {
+              "colony": "C4",
+              "rows": 5,
+              "means": {
+                "Waggle run divergence angle (deg)": 13.914000000000001,
+                "Waggle run durations (ms)": 962.4,
+                "Number of waggles per waggle run": 10.254000000000001,
+                "Return phase durations (ms)": 2030.666,
+                "ImageJ Waggle run standard deviation": 15.072,
+                "ImageJ Waggle run durations (ms)": 981.3340000000001,
+                "ImageJ Number of waggles per waggle run": 10.254000000000001,
+                "ImageJ Return phase durations (ms)": 2013.334
+              }
+            },
+            {
+              "colony": "C5",
+              "rows": 5,
+              "means": {
+                "Waggle run divergence angle (deg)": 10.815999999999999,
+                "Waggle run durations (ms)": 895.9979999999999,
+                "Number of waggles per waggle run": 9.968,
+                "Return phase durations (ms)": 1741.068,
+                "ImageJ Waggle run standard deviation": 11.192000000000002,
+                "ImageJ Waggle run durations (ms)": 881.332,
+                "ImageJ Number of waggles per waggle run": 10.034,
+                "ImageJ Return phase durations (ms)": 1745.2
+              }
+            },
+            {
+              "colony": "C6",
+              "rows": 7,
+              "means": {
+                "Waggle run divergence angle (deg)": 11.655714285714286,
+                "Waggle run durations (ms)": 935.0,
+                "Number of waggles per waggle run": 9.811428571428573,
+                "Return phase durations (ms)": 1725.19,
+                "ImageJ Waggle run standard deviation": 11.18142857142857,
+                "ImageJ Waggle run durations (ms)": 932.38,
+                "ImageJ Number of waggles per waggle run": 9.73857142857143,
+                "ImageJ Return phase durations (ms)": 1737.142857142857
+              }
+            }
+          ]
+        }
+      ],
+      "confirmatory_difference": false,
+      "reason": "Colony means are a description of the labels on each sheet. Bees and trials sit inside those labels. No confirmatory test was computed."
+    },
+    "nest_site_selection": {
+      "present": false,
+      "supports_a_nest_site_claim": false,
+      "reason": "No nest-site column is in this workbook. The Dryad nest-site zip was not acquired."
+    }
+  },
+  "reading": "Colony is the independent unit. Bee identifiers, where the sheet has them, are nested in a colony. The sample-sizes table and the data sheets disagree where the conflict list says so, and those disagreements stay unresolved. Columns for audience composition, recruitment, and signaling are present, so those topics can be described at the colony grain. Three colony labels and nested rows do not support a confirmatory claim that colonies differ. Nest-site selection is not in this file."
+}

@@ -1,0 +1,104 @@
+{
+  "inspection": "E238_scout_lifecycle",
+  "model_changed": false,
+  "parameters_adjusted_after_results": false,
+  "replaces_e238_scores": false,
+  "speed_result": "unresolved",
+  "myerscough_2003": {
+    "citation": "Myerscough MR. Proc R Soc B. 2003;270(1515):577-582.",
+    "doi": "10.1098/rspb.2002.2293",
+    "pmid": "12769456",
+    "comparison": "The matrix model treats dance aging and dance propagation as separate processes, and it gives dances an age structure across successive trips. Its equations were not copied. The Sydney PDF host was offline on the inspection date."
+  },
+  "rules": {
+    "explorer": "Every scout starts uncommitted, site = -1. That is the only search state.",
+    "discovery": "An uncommitted scout discovers an open site with probability 0.25 and is assigned in that same cycle.",
+    "travel": "Visit, inspection, and dance onset are one assignment. No cycle is spent in transit.",
+    "recruitment_onset": "Dance set during assignment recruits other uncommitted scouts before the cycle ends.",
+    "decay_versus_commitment": "Decay subtracts 15 circuits after recruitment. Dance at zero stops that scout's recruitment weight. The site index stays assigned, so the scout remains in the quorum count and cannot search.",
+    "disengage": "Only a stop accumulation of 3 clears the site. Decay never does.",
+    "after_quorum": "In full_quorum, the first unique or tied crossing sets implemented. Later cycles skip discovery, recruitment, stops, and decay.",
+    "implementation_timing": "The implementation flag is set on the decision cycle, which is the first headcount crossing."
+  },
+  "seed0_unequal_delayed_recruitment_decay": {
+    "decision_time": 0,
+    "decision": 0,
+    "discoveries": 48,
+    "releases": 0,
+    "max_visits": 1,
+    "silent_committed_end": 48,
+    "dance_totals": [
+      1691.3608968259775,
+      0.0
+    ],
+    "cycle0": {
+      "cycle": 0,
+      "processes_ran": true,
+      "discovered": 9,
+      "recruited": 24,
+      "releases": 0,
+      "site_counts": [
+        33,
+        0
+      ],
+      "dance_positive": 33,
+      "silent_committed": 0,
+      "uncommitted": 15,
+      "decision_time": 0,
+      "implemented": false
+    },
+    "cycle8": {
+      "cycle": 8,
+      "processes_ran": true,
+      "discovered": 0,
+      "recruited": 0,
+      "releases": 0,
+      "site_counts": [
+        48,
+        0
+      ],
+      "dance_positive": 0,
+      "silent_committed": 48,
+      "uncommitted": 0,
+      "decision_time": 0,
+      "implemented": false
+    }
+  },
+  "seed0_equal_high_full_quorum": {
+    "decision_time": 0,
+    "status": "tie",
+    "implemented": true,
+    "cycle0_processes_ran": true,
+    "cycle1_processes_ran": false,
+    "silent_committed_end": 0
+  },
+  "primary_unequal_delayed_recruitment_decay": {
+    "n": 20,
+    "n_single": 20,
+    "decision_times": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "late_site_dance_max": 0.0,
+    "late_site_committed_max": 0
+  },
+  "decay_per_visit": 15
+}

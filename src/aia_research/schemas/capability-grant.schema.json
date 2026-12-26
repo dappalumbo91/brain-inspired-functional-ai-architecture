@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/brain-inspired/schemas/capability-grant-v0.1.schema.json",
+  "title": "Capability Grant v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "grant_id",
+    "principal_id",
+    "operation",
+    "target",
+    "arguments_digest",
+    "issued_at",
+    "expires_at",
+    "max_uses",
+    "policy_version",
+    "broker_id"
+  ],
+  "properties": {
+    "grant_id": {
+      "type": "string"
+    },
+    "principal_id": {
+      "type": "string"
+    },
+    "operation": {
+      "type": "string"
+    },
+    "target": {
+      "type": "string"
+    },
+    "arguments_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "max_uses": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "policy_version": {
+      "type": "string"
+    },
+    "broker_id": {
+      "type": "string"
+    },
+    "human_approval_ref": {
+      "type": "string"
+    },
+    "revocation_id": {
+      "type": "string"
+    },
+    "constraints": {
+      "type": "object"
+    }
+  }
+}

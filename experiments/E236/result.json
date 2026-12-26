@@ -1,0 +1,76 @@
+{
+  "experiment_id": "E236",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_e229_scores": false,
+  "parameters_adjusted_after_results": false,
+  "graph_identified": false,
+  "route_computed": false,
+  "graph_question_answer": "no_edge_list",
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "not_claimed",
+    "biological_correspondence": "not_established",
+    "architectural_evidence": "not_established"
+  },
+  "source": {
+    "zip_sha256": "8476b128a36a88335bf9fbc4c3474d125c79a8c17706d58db5dbd4860ff4eb83",
+    "expected_sha256": "8476b128a36a88335bf9fbc4c3474d125c79a8c17706d58db5dbd4860ff4eb83",
+    "table_member": "Image_processing_and_Lane_states_extraction-mainF/Output/XVK_N_8_13_110622.xlsx",
+    "rows": 1978,
+    "time_column": "Time (in sec)",
+    "time_min_s": 1.0,
+    "time_max_s": 11863.0,
+    "lane_columns": 64,
+    "value_min": 0.0,
+    "value_max": 1.0,
+    "solution_lanes": [
+      "A7",
+      "B8",
+      "C1",
+      "D3",
+      "E4",
+      "F6",
+      "G5",
+      "H2"
+    ],
+    "solution_lanes_are_columns": true,
+    "readme_order_is_a_tour": false,
+    "readme_statement": "Treat the named lanes as solution lanes and the remaining lanes as non-solution lanes. The file does not list edges.",
+    "tsp_string_in_mask_docstring": "#!/usr/bin/env python3 \"\"\" Extract lane-specific ROIs from Physarum TSP chip images. Author: Suyash Bajpai Affiliation: Quantum Biology Laboratory",
+    "radial_roi_constants_present": true,
+    "graph_library_present": false,
+    "script_time_constants_present": true
+  },
+  "descriptive_not_a_criterion": {
+    "note": "Mean XVk over the README partition versus the other columns. The README does not define a higher value as a recovered tour. These means do not select a route.",
+    "solution_lane_mean": 0.4766792151162791,
+    "other_lane_mean": 0.11856534107323415
+  },
+  "hypotheses": {
+    "H1_scripts_name_a_partition_and_do_not_build_a_graph": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "The zip hash matches the acquisition record. The README names eight solution lanes and those names are columns. The extraction script sets time start 1, step 6, and 64 lanes. The mask script sets a circle radius. Neither script contains a graph-library or edge-list token."
+    },
+    "H2_the_table_time_grid_matches_the_script": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "The time column starts at 1, every step is 6, the last time equals 1 + 6 * (rows - 1), and there are 64 lane columns."
+    },
+    "H3_no_route_is_computed": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "graph_identified stays false, route_computed stays false, and the E229 result bytes stay as they were. Angular ROI geometry and the word TSP in the mask docstring are not an adjacency list."
+    }
+  },
+  "e229_result_unchanged": true,
+  "preserved_benchmarks": {
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711"
+  }
+}

@@ -1,0 +1,718 @@
+{
+  "experiment_id": "E240",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_e234_scores": false,
+  "parameters_adjusted_after_results": false,
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "comparison": "Softmax regression from zero weights. Alphabet 4, window 6, learning rate 0.5. Ordered, shuffled, and duration arms share each task's samples, dimension, and update count. The shuffled arm permutes position inside the window and then uses the same one-hot encoding. Duration stores symbol counts in the first four features. On a perfect length-6 chain those counts can still identify the start symbol, so chain tasks do not use duration as a pass gate. Context and distractor tasks do. The learner has no state outside the window and the weight matrix. E234 is the initial benchmark and is not rescored.",
+  "duration_gate_tasks": [
+    "context",
+    "distractor",
+    "transfer"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 240,
+  "heldout_stream": 2400,
+  "primary": {
+    "successor": {
+      "ordered": {
+        "early_accuracy": 0.45,
+        "late_accuracy": 0.85125,
+        "retention_accuracy": 0.8015000000000001,
+        "initial_predictor_on_late_labels": 0.25125000000000003
+      },
+      "shuffled": {
+        "early_accuracy": 0.1675,
+        "late_accuracy": 0.513125,
+        "retention_accuracy": 0.546,
+        "initial_predictor_on_late_labels": 0.25125000000000003
+      },
+      "duration": {
+        "early_accuracy": 0.05250000000000001,
+        "late_accuracy": 0.6637500000000001,
+        "retention_accuracy": 0.5647499999999999,
+        "initial_predictor_on_late_labels": 0.25125000000000003
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "separated": {
+      "ordered": {
+        "early_accuracy": 0.675,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.2512500000000001
+      },
+      "shuffled": {
+        "early_accuracy": 0.1425,
+        "late_accuracy": 0.5975,
+        "retention_accuracy": 0.6452500000000001,
+        "initial_predictor_on_late_labels": 0.2512500000000001
+      },
+      "duration": {
+        "early_accuracy": 0.03500000000000001,
+        "late_accuracy": 0.69,
+        "retention_accuracy": 0.6975,
+        "initial_predictor_on_late_labels": 0.2512500000000001
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "context": {
+      "ordered": {
+        "early_accuracy": 0.5875,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.24999999999999994
+      },
+      "shuffled": {
+        "early_accuracy": 0.27999999999999997,
+        "late_accuracy": 0.389375,
+        "retention_accuracy": 0.39675000000000005,
+        "initial_predictor_on_late_labels": 0.24999999999999994
+      },
+      "duration": {
+        "early_accuracy": 0.32,
+        "late_accuracy": 0.37500000000000006,
+        "retention_accuracy": 0.3885,
+        "initial_predictor_on_late_labels": 0.24999999999999994
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "distractor": {
+      "ordered": {
+        "early_accuracy": 0.7024999999999999,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.24499999999999997
+      },
+      "shuffled": {
+        "early_accuracy": 0.22000000000000003,
+        "late_accuracy": 0.44437499999999996,
+        "retention_accuracy": 0.4504999999999999,
+        "initial_predictor_on_late_labels": 0.24499999999999997
+      },
+      "duration": {
+        "early_accuracy": 0.2725,
+        "late_accuracy": 0.44000000000000006,
+        "retention_accuracy": 0.43249999999999994,
+        "initial_predictor_on_late_labels": 0.24499999999999997
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "rule_change": {
+      "ordered": {
+        "early_accuracy": 0.44000000000000006,
+        "late_accuracy": 0.8231249999999999,
+        "retention_accuracy": 0.8374999999999998,
+        "initial_predictor_on_late_labels": 0.23999999999999994
+      },
+      "shuffled": {
+        "early_accuracy": 0.165,
+        "late_accuracy": 0.5375000000000001,
+        "retention_accuracy": 0.57625,
+        "initial_predictor_on_late_labels": 0.23999999999999994
+      },
+      "duration": {
+        "early_accuracy": 0.05,
+        "late_accuracy": 0.69625,
+        "retention_accuracy": 0.65,
+        "initial_predictor_on_late_labels": 0.23999999999999994
+      },
+      "matched": {
+        "updates": 800,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "transfer": {
+      "ordered": {
+        "early_accuracy": 0.36249999999999993,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.23625,
+        "zeroshot_accuracy": 0.223,
+        "phase1_late_accuracy": 0.815625
+      },
+      "shuffled": {
+        "early_accuracy": 0.1275,
+        "late_accuracy": 0.38875000000000004,
+        "retention_accuracy": 0.39775,
+        "initial_predictor_on_late_labels": 0.23625,
+        "zeroshot_accuracy": 0.118,
+        "phase1_late_accuracy": 0.514375
+      },
+      "duration": {
+        "early_accuracy": 0.19749999999999998,
+        "late_accuracy": 0.3793750000000001,
+        "retention_accuracy": 0.40675,
+        "initial_predictor_on_late_labels": 0.23625,
+        "zeroshot_accuracy": 0.10425000000000002,
+        "phase1_late_accuracy": 0.6643750000000002
+      },
+      "matched": {
+        "updates": 800,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "control": {
+      "ordered": {
+        "early_accuracy": 0.26250000000000007,
+        "late_accuracy": 0.259375,
+        "retention_accuracy": 0.24524999999999997,
+        "initial_predictor_on_late_labels": 0.258125
+      },
+      "shuffled": {
+        "early_accuracy": 0.2725,
+        "late_accuracy": 0.26,
+        "retention_accuracy": 0.233,
+        "initial_predictor_on_late_labels": 0.258125
+      },
+      "duration": {
+        "early_accuracy": 0.25,
+        "late_accuracy": 0.25187499999999996,
+        "retention_accuracy": 0.23374999999999999,
+        "initial_predictor_on_late_labels": 0.258125
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "preceding": {
+      "ordered": {
+        "early_accuracy": 0.47750000000000004,
+        "late_accuracy": 0.835625,
+        "retention_accuracy": 0.8332499999999999,
+        "initial_predictor_on_late_labels": 0.24687500000000004
+      },
+      "shuffled": {
+        "early_accuracy": 0.15499999999999997,
+        "late_accuracy": 0.49812500000000004,
+        "retention_accuracy": 0.5285,
+        "initial_predictor_on_late_labels": 0.24687500000000004
+      },
+      "duration": {
+        "early_accuracy": 0.057499999999999996,
+        "late_accuracy": 0.6156250000000001,
+        "retention_accuracy": 0.58775,
+        "initial_predictor_on_late_labels": 0.24687500000000004
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "unreachable": {
+      "ordered": {
+        "early_accuracy": 0.2425,
+        "late_accuracy": 0.24625,
+        "retention_accuracy": 0.2505,
+        "initial_predictor_on_late_labels": 0.255
+      },
+      "shuffled": {
+        "early_accuracy": 0.23000000000000004,
+        "late_accuracy": 0.24437499999999995,
+        "retention_accuracy": 0.24300000000000002,
+        "initial_predictor_on_late_labels": 0.255
+      },
+      "duration": {
+        "early_accuracy": 0.22750000000000004,
+        "late_accuracy": 0.24625,
+        "retention_accuracy": 0.25875000000000004,
+        "initial_predictor_on_late_labels": 0.255
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    }
+  },
+  "heldout": {
+    "successor": {
+      "ordered": {
+        "early_accuracy": 0.5225,
+        "late_accuracy": 0.81875,
+        "retention_accuracy": 0.79925,
+        "initial_predictor_on_late_labels": 0.2475
+      },
+      "shuffled": {
+        "early_accuracy": 0.14250000000000002,
+        "late_accuracy": 0.480625,
+        "retention_accuracy": 0.5177499999999999,
+        "initial_predictor_on_late_labels": 0.2475
+      },
+      "duration": {
+        "early_accuracy": 0.03750000000000001,
+        "late_accuracy": 0.6475000000000001,
+        "retention_accuracy": 0.60125,
+        "initial_predictor_on_late_labels": 0.2475
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "separated": {
+      "ordered": {
+        "early_accuracy": 0.6799999999999999,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.24375
+      },
+      "shuffled": {
+        "early_accuracy": 0.185,
+        "late_accuracy": 0.62625,
+        "retention_accuracy": 0.6472500000000001,
+        "initial_predictor_on_late_labels": 0.24375
+      },
+      "duration": {
+        "early_accuracy": 0.037500000000000006,
+        "late_accuracy": 0.715625,
+        "retention_accuracy": 0.7075,
+        "initial_predictor_on_late_labels": 0.24375
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "context": {
+      "ordered": {
+        "early_accuracy": 0.5900000000000001,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.254375
+      },
+      "shuffled": {
+        "early_accuracy": 0.28,
+        "late_accuracy": 0.383125,
+        "retention_accuracy": 0.40199999999999997,
+        "initial_predictor_on_late_labels": 0.254375
+      },
+      "duration": {
+        "early_accuracy": 0.2825,
+        "late_accuracy": 0.38625,
+        "retention_accuracy": 0.38625,
+        "initial_predictor_on_late_labels": 0.254375
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "distractor": {
+      "ordered": {
+        "early_accuracy": 0.7375,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.25562500000000005
+      },
+      "shuffled": {
+        "early_accuracy": 0.29500000000000004,
+        "late_accuracy": 0.4331250000000001,
+        "retention_accuracy": 0.4347499999999999,
+        "initial_predictor_on_late_labels": 0.25562500000000005
+      },
+      "duration": {
+        "early_accuracy": 0.285,
+        "late_accuracy": 0.42312500000000003,
+        "retention_accuracy": 0.40275,
+        "initial_predictor_on_late_labels": 0.25562500000000005
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "rule_change": {
+      "ordered": {
+        "early_accuracy": 0.5149999999999999,
+        "late_accuracy": 0.820625,
+        "retention_accuracy": 0.8125,
+        "initial_predictor_on_late_labels": 0.25125000000000003
+      },
+      "shuffled": {
+        "early_accuracy": 0.15999999999999998,
+        "late_accuracy": 0.5081249999999999,
+        "retention_accuracy": 0.5425,
+        "initial_predictor_on_late_labels": 0.25125000000000003
+      },
+      "duration": {
+        "early_accuracy": 0.0475,
+        "late_accuracy": 0.646875,
+        "retention_accuracy": 0.5890000000000001,
+        "initial_predictor_on_late_labels": 0.25125000000000003
+      },
+      "matched": {
+        "updates": 800,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "transfer": {
+      "ordered": {
+        "early_accuracy": 0.34750000000000003,
+        "late_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "initial_predictor_on_late_labels": 0.2643750000000001,
+        "zeroshot_accuracy": 0.23525000000000001,
+        "phase1_late_accuracy": 0.8406249999999998
+      },
+      "shuffled": {
+        "early_accuracy": 0.13499999999999998,
+        "late_accuracy": 0.395625,
+        "retention_accuracy": 0.37975,
+        "initial_predictor_on_late_labels": 0.2643750000000001,
+        "zeroshot_accuracy": 0.11225000000000003,
+        "phase1_late_accuracy": 0.526875
+      },
+      "duration": {
+        "early_accuracy": 0.12999999999999998,
+        "late_accuracy": 0.38812500000000005,
+        "retention_accuracy": 0.3742500000000001,
+        "initial_predictor_on_late_labels": 0.2643750000000001,
+        "zeroshot_accuracy": 0.10300000000000001,
+        "phase1_late_accuracy": 0.70125
+      },
+      "matched": {
+        "updates": 800,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "control": {
+      "ordered": {
+        "early_accuracy": 0.2625,
+        "late_accuracy": 0.269375,
+        "retention_accuracy": 0.25149999999999995,
+        "initial_predictor_on_late_labels": 0.24937499999999999
+      },
+      "shuffled": {
+        "early_accuracy": 0.28500000000000003,
+        "late_accuracy": 0.24812499999999998,
+        "retention_accuracy": 0.24675000000000002,
+        "initial_predictor_on_late_labels": 0.24937499999999999
+      },
+      "duration": {
+        "early_accuracy": 0.2875,
+        "late_accuracy": 0.23000000000000004,
+        "retention_accuracy": 0.24275000000000002,
+        "initial_predictor_on_late_labels": 0.24937499999999999
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "preceding": {
+      "ordered": {
+        "early_accuracy": 0.5425000000000001,
+        "late_accuracy": 0.8331250000000001,
+        "retention_accuracy": 0.8574999999999999,
+        "initial_predictor_on_late_labels": 0.253125
+      },
+      "shuffled": {
+        "early_accuracy": 0.185,
+        "late_accuracy": 0.5075,
+        "retention_accuracy": 0.537,
+        "initial_predictor_on_late_labels": 0.253125
+      },
+      "duration": {
+        "early_accuracy": 0.052500000000000005,
+        "late_accuracy": 0.6399999999999999,
+        "retention_accuracy": 0.62175,
+        "initial_predictor_on_late_labels": 0.253125
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "unreachable": {
+      "ordered": {
+        "early_accuracy": 0.25250000000000006,
+        "late_accuracy": 0.254375,
+        "retention_accuracy": 0.2435,
+        "initial_predictor_on_late_labels": 0.25375000000000003
+      },
+      "shuffled": {
+        "early_accuracy": 0.2725,
+        "late_accuracy": 0.26750000000000007,
+        "retention_accuracy": 0.24500000000000002,
+        "initial_predictor_on_late_labels": 0.25375000000000003
+      },
+      "duration": {
+        "early_accuracy": 0.225,
+        "late_accuracy": 0.255625,
+        "retention_accuracy": 0.25525,
+        "initial_predictor_on_late_labels": 0.25375000000000003
+      },
+      "matched": {
+        "updates": 400,
+        "feature_dim": 24,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 6,
+        "arms": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    }
+  },
+  "hypotheses": {
+    "H_successor": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Immediate successor on a +1 chain. Ordered beats shuffled by more than 0.10 on late and frozen accuracy, frozen accuracy exceeds 0.50, and late accuracy exceeds the class-0 predictor by more than 0.10. Both blocks. Duration is reported and is not the gate: a length-6 walk on a 4-symbol ring can change the count vector."
+    },
+    "H_separated": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "The label is the first symbol in the window. Five later symbols sit between it and the window's end. The readout is linear. Same ordered-versus-shuffled rule as the successor. Duration is reported, not the gate."
+    },
+    "H_context": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "The label is the first symbol and the other five symbols are independent draws. Ordered must also beat the count vector by more than 0.10 on late accuracy. Both blocks."
+    },
+    "H_distractor": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Even slots are noise. The label is one plus the symbol in the last slot. Ordered must beat shuffled and the count vector. Both blocks."
+    },
+    "H_rule_change": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Four hundred updates on a +1 chain, then four hundred on a new \u22121 chain, same weights. Scored late window is the last 80 of the second rule. Frozen retention uses the second rule. Ordered versus shuffled only."
+    },
+    "H_transfer": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Four hundred successor updates, a frozen readout of a new context label, then four hundred updates on that context label with the same weights. Scored late and retention are the context phase. Ordered must beat shuffled and counts. The frozen readout is a separate boundary."
+    },
+    "H_preceding": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "The label is the symbol immediately before the window on a +1 chain. It is not one of the features. Ordered versus shuffled only. Recovery is possible because the chain relates that symbol to the first window slot."
+    },
+    "H_consistent_temporal_advantage": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "All seven temporal families meet their ordered-versus-shuffled rules on both blocks. A miss on one family keeps this conjunction false."
+    },
+    "H_control_independent_labels": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "On i.i.d. labels, ordered and shuffled late accuracies differ by less than 0.08, and so do their frozen accuracies. Both blocks."
+    },
+    "H_unreachable_outside_the_window": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "When the label is drawn independently of the window, ordered late accuracy stays below 0.45 and within 0.08 of shuffled. Both blocks. This is a boundary, not a memory success."
+    },
+    "H_zeroshot_successor_does_not_solve_context": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "After successor training and before context updates, frozen ordered accuracy on the context label stays below 0.50. Both blocks. Passing means the learned successor mapping did not transfer on its own."
+    }
+  },
+  "preserved_benchmarks": {
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711"
+  }
+}

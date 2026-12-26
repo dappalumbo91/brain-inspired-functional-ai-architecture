@@ -1,0 +1,90 @@
+{
+  "experiment_id": "E226",
+  "hypothesis": "Time-indexed trial records keep task fields that a duration-only stream drops.",
+  "software_version": "0.1.0",
+  "ran_at": "2026-12-24T07:35:07.114945+00:00",
+  "split": "single session; no train/test claim",
+  "experimental_unit": "subject-session",
+  "source": {
+    "manifest_id": "D23",
+    "sha256": "311de59768282dfe9bb7df249abf0e1efb5383981c6fe93d5760a32da9fe6270",
+    "bytes": 25582000,
+    "license": "CC BY 4.0",
+    "version": "0.240123.1806",
+    "subject_status": {
+      "status": "present",
+      "subject_id": {
+        "value": "20",
+        "status": "present"
+      },
+      "species": {
+        "value": "Homo sapiens",
+        "status": "present"
+      },
+      "age": {
+        "value": "P24Y",
+        "status": "present"
+      },
+      "sex": {
+        "value": "F",
+        "status": "present"
+      },
+      "description": {
+        "value": "Subject metadata",
+        "status": "present"
+      }
+    },
+    "trial_columns": [
+      "loads",
+      "loadsEnc1_PicIDs",
+      "loadsEnc2_PicIDs",
+      "loadsEnc3_PicIDs",
+      "loadsProbe_PicIDs",
+      "start_time",
+      "stop_time",
+      "timestamps_FixationCross",
+      "timestamps_Encoding1",
+      "timestamps_Encoding1_end",
+      "timestamps_Encoding2",
+      "timestamps_Encoding2_end",
+      "timestamps_Encoding3",
+      "timestamps_Encoding3_end",
+      "timestamps_Maintenance",
+      "timestamps_Probe",
+      "timestamps_Response",
+      "response_accuracy",
+      "probe_in_out"
+    ],
+    "trial_count": 135
+  },
+  "comparison": {
+    "trial_count": 135,
+    "label_keys": [
+      "loadsProbe_PicIDs",
+      "probe_in_out",
+      "response_accuracy",
+      "timestamps_Probe",
+      "timestamps_Response"
+    ],
+    "boundary_retention": {
+      "time_indexed": 1.0,
+      "flattened": 0.0
+    },
+    "time_indexed": {
+      "trial_count_recovered": 135,
+      "temporal_order_preserved": true,
+      "label_fidelity": 1.0
+    },
+    "flattened": {
+      "trial_count_recovered": null,
+      "temporal_order_preserved": null,
+      "label_fidelity": 0.0,
+      "retained_fields": [
+        "duration"
+      ]
+    },
+    "fidelity_advantage": 1.0,
+    "interpretation_rule": "A fidelity advantage requires label_keys to exist in the source table. If they are absent, the comparison is inconclusive rather than a win."
+  },
+  "status": "executed"
+}

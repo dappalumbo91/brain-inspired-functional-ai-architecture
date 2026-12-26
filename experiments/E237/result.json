@@ -1,0 +1,77 @@
+{
+  "experiment_id": "E237",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "parameters_adjusted_after_results": false,
+  "event_rule": "The overview does not state a threshold, a width, or a derivative. No event count is produced. The 14 traces without a Time (s) header stay unresolved. Stored voltages are not rewritten.",
+  "event_count": null,
+  "zip_sha256_before": "935b7d07ef4b19b9e3386b95e96d08c90557e4a07d0b7a736af7d5ea3396f1db",
+  "zip_sha256_after": "935b7d07ef4b19b9e3386b95e96d08c90557e4a07d0b7a736af7d5ea3396f1db",
+  "zip_unchanged": true,
+  "expected_sha256": "935b7d07ef4b19b9e3386b95e96d08c90557e4a07d0b7a736af7d5ea3396f1db",
+  "calibration_example": {
+    "measured_mV": 270,
+    "offset_mV": 90,
+    "identity": "classical_mV = -measured_mV + 90",
+    "classical_mV": -180,
+    "overview_tokens_present": {
+      "inverted": true,
+      "kcl": true,
+      "90": true,
+      "270": true,
+      "180": true
+    },
+    "applied_to_stored_files": false
+  },
+  "files_with_stated_seconds": 160,
+  "files_without_time_header": 14,
+  "unresolved_files": [
+    "cell_10_exp_1_r1_4.txt",
+    "cell_10_exp_2_r1_4.txt",
+    "cell_10_exp_3_r1_4.txt",
+    "cell_8_exp_1_r1.txt",
+    "cell_8_exp_1_r4.txt",
+    "cell_8_exp_2_r1.txt",
+    "cell_8_exp_2_r4.txt",
+    "cell_8_exp_3_r1.txt",
+    "cell_8_exp_3_r4.txt",
+    "cell_8_exp_4_r1.txt",
+    "cell_8_exp_4_r4.txt",
+    "cell_9_exp_1_r1_4.txt",
+    "cell_9_exp_2_r1_4.txt",
+    "cell_9_exp_3_r1_4.txt"
+  ],
+  "sample_rate_hz_median_of_stated": 100.00000000000213,
+  "sample_rate_status": "from_time_header",
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "not_claimed",
+    "biological_correspondence": "not_established",
+    "architectural_evidence": "not_established"
+  },
+  "hypotheses": {
+    "H1_published_calibration_example": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "The extracted overview says the sign is inverted and a KCl offset of about 90 mV is present. The only arithmetic is the published example: a measured +270 mV corresponds to -270 + 90 = -180 mV. Stored files are not converted."
+    },
+    "H2_sample_rate_only_from_a_time_header": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "160 tables whose header supports Time (s) receive a rate. 14 tables without that header do not. No rate is assigned to the unresolved files."
+    },
+    "H3_no_event_count_and_the_zip_is_unchanged": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "event_count is null because the overview states no threshold, width, or derivative. The zip hash matches the acquisition record before and after the inspection."
+    }
+  },
+  "preserved_benchmarks": {
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711"
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "experiment_id": "E246",
+  "follows": "E243",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "installed_in_runtime": false,
+  "replaces_e233_scores": false,
+  "replaces_e239_scores": false,
+  "replaces_e243_scores": false,
+  "parameters_adjusted_after_results": false,
+  "evidence_labels": {
+    "implementation_verification": "not_established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "comparison": "The sensor is the E243 open-loop sinusoid. Point substitution at slope 0.25 plays the role of the E233 point defect and is not a rescore of E233. Predictive variance at a fixed slope plays the role of the E243 belief estimator and is not a rescore of E239 or E243. The fixed floor uses the noise floor squared. The estimated arms freeze one grid slope per world, chosen on calibration stream 2461, and then evaluate on streams 246 and 2460. Particles integrate the state-dependent likelihood. The oracle uses the truth and is diagnostic only.",
+  "constants": {
+    "track_steps": 40,
+    "slope_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75
+    ],
+    "assumed_wrong": 0.25,
+    "assumed_fixed": 0.85,
+    "world_slopes": {
+      "specified": 0.85,
+      "mismatched": 1.4
+    },
+    "process_std": 0.35,
+    "noise_floor": 0.12,
+    "particle_count": 32,
+    "particle_ratio_gap": 0.25,
+    "calibration_z": 1.96
+  },
+  "calibration": {
+    "specified": {
+      "chosen_slope": 0.75,
+      "grid": [
+        {
+          "slope": 0.0,
+          "mean_nis": 35.3429753480451,
+          "distance": 34.3429753480451
+        },
+        {
+          "slope": 0.25,
+          "mean_nis": 5.089577089378701,
+          "distance": 4.089577089378701
+        },
+        {
+          "slope": 0.5,
+          "mean_nis": 2.110122633619052,
+          "distance": 1.110122633619052
+        },
+        {
+          "slope": 0.75,
+          "mean_nis": 1.1370182538604703,
+          "distance": 0.13701825386047028
+        },
+        {
+          "slope": 1.0,
+          "mean_nis": 0.7138402393534664,
+          "distance": 0.2861597606465336
+        },
+        {
+          "slope": 1.25,
+          "mean_nis": 0.4902542689597212,
+          "distance": 0.5097457310402789
+        },
+        {
+          "slope": 1.5,
+          "mean_nis": 0.35817250035881215,
+          "distance": 0.6418274996411879
+        },
+        {
+          "slope": 1.75,
+          "mean_nis": 0.2739482623053158,
+          "distance": 0.7260517376946842
+        }
+      ],
+      "uses_truth": false,
+      "criterion": "absolute distance of mean normalized innovation squared from 1",
+      "calibration_updates": 6400
+    },
+    "mismatched": {
+      "chosen_slope": 1.5,
+      "grid": [
+        {
+          "slope": 0.0,
+          "mean_nis": 90.54989142528689,
+          "distance": 89.54989142528689
+        },
+        {
+          "slope": 0.25,
+          "mean_nis": 11.927672005884084,
+          "distance": 10.927672005884084
+        },
+        {
+          "slope": 0.5,
+          "mean_nis": 4.896116641393211,
+          "distance": 3.8961166413932107
+        },
+        {
+          "slope": 0.75,
+          "mean_nis": 2.6541674800118313,
+          "distance": 1.6541674800118313
+        },
+        {
+          "slope": 1.0,
+          "mean_nis": 1.6653471162361282,
+          "distance": 0.6653471162361282
+        },
+        {
+          "slope": 1.25,
+          "mean_nis": 1.2194477703335884,
+          "distance": 0.21944777033358842
+        },
+        {
+          "slope": 1.5,
+          "mean_nis": 0.8167266797906658,
+          "distance": 0.18327332020933418
+        },
+        {
+          "slope": 1.75,
+          "mean_nis": 0.6082572731811048,
+          "distance": 0.3917427268188952
+        }
+      ],
+      "uses_truth": false,
+      "criterion": "absolute distance of mean normalized innovation squared from 1",
+      "calibration_updates": 6400
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 246,
+  "heldout_stream": 2460,
+  "calibration_stream": 2461,
+  "primary": {
+    "specified": {
+      "world_slope": 0.85,
+      "estimated_slope": 0.75,
+      "estimators": {
+        "point_wrong": {
+          "rmse": 1.032863272170467,
+          "variance_ratio": 14.97581905789976,
+          "outside": 0.45125000000000004,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_wrong": {
+          "rmse": 0.9798246639953762,
+          "variance_ratio": 9.27543497188732,
+          "outside": 0.4175,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_fixed_085": {
+          "rmse": 0.6138077546569343,
+          "variance_ratio": 1.12982029864884,
+          "outside": 0.05000000000000001,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "fixed_floor": {
+          "rmse": 1.6415518878032995,
+          "variance_ratio": 215.70519724501213,
+          "outside": 0.7812500000000001,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_predictive": {
+          "rmse": 0.6224509888344449,
+          "variance_ratio": 1.3381453821901186,
+          "outside": 0.06874999999999999,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_particle": {
+          "rmse": 0.5774320057375644,
+          "variance_ratio": 1.5437893925119688,
+          "outside": 0.1,
+          "receives_truth": false,
+          "resource_updates": 1280
+        },
+        "oracle": {
+          "rmse": 0.6590912469003366,
+          "variance_ratio": 1.1785412274968867,
+          "outside": 0.06875,
+          "receives_truth": true,
+          "resource_updates": 40
+        }
+      }
+    },
+    "mismatched": {
+      "world_slope": 1.4,
+      "estimated_slope": 1.5,
+      "estimators": {
+        "point_wrong": {
+          "rmse": 1.4855167554472462,
+          "variance_ratio": 26.246163530584568,
+          "outside": 0.6225,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_wrong": {
+          "rmse": 1.43837827166618,
+          "variance_ratio": 17.60073466391158,
+          "outside": 0.585,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_fixed_085": {
+          "rmse": 0.7979501853112693,
+          "variance_ratio": 1.99394846816019,
+          "outside": 0.12250000000000001,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "fixed_floor": {
+          "rmse": 2.5701635734445674,
+          "variance_ratio": 584.5824898257293,
+          "outside": 0.84375,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_predictive": {
+          "rmse": 0.725314581692598,
+          "variance_ratio": 0.9316923678807887,
+          "outside": 0.04375,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_particle": {
+          "rmse": 0.8472768584132158,
+          "variance_ratio": 4.407946551826262,
+          "outside": 0.14500000000000002,
+          "receives_truth": false,
+          "resource_updates": 1280
+        },
+        "oracle": {
+          "rmse": 0.7737955618034633,
+          "variance_ratio": 1.1847297133491055,
+          "outside": 0.08125,
+          "receives_truth": true,
+          "resource_updates": 40
+        }
+      }
+    }
+  },
+  "heldout": {
+    "specified": {
+      "world_slope": 0.85,
+      "estimated_slope": 0.75,
+      "estimators": {
+        "point_wrong": {
+          "rmse": 0.8053549936451512,
+          "variance_ratio": 8.900010311971833,
+          "outside": 0.38125,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_wrong": {
+          "rmse": 0.7840683622989019,
+          "variance_ratio": 6.358331225424824,
+          "outside": 0.33374999999999994,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_fixed_085": {
+          "rmse": 0.5182096089600657,
+          "variance_ratio": 0.8427718290725645,
+          "outside": 0.03500000000000001,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "fixed_floor": {
+          "rmse": 1.3572134809737417,
+          "variance_ratio": 147.53441553960639,
+          "outside": 0.73875,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_predictive": {
+          "rmse": 0.5219582623749087,
+          "variance_ratio": 0.9967802882256972,
+          "outside": 0.04,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_particle": {
+          "rmse": 0.7588063667288107,
+          "variance_ratio": 7.932553673393128,
+          "outside": 0.11499999999999999,
+          "receives_truth": false,
+          "resource_updates": 1280
+        },
+        "oracle": {
+          "rmse": 0.5088175661013484,
+          "variance_ratio": 0.9021459737841113,
+          "outside": 0.042499999999999996,
+          "receives_truth": true,
+          "resource_updates": 40
+        }
+      }
+    },
+    "mismatched": {
+      "world_slope": 1.4,
+      "estimated_slope": 1.5,
+      "estimators": {
+        "point_wrong": {
+          "rmse": 1.4716744168347404,
+          "variance_ratio": 28.81519265644287,
+          "outside": 0.5700000000000001,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_wrong": {
+          "rmse": 1.4018605767688832,
+          "variance_ratio": 17.54340250603425,
+          "outside": 0.53125,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "predictive_fixed_085": {
+          "rmse": 0.8253924267743431,
+          "variance_ratio": 1.8363168001517902,
+          "outside": 0.11875,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "fixed_floor": {
+          "rmse": 2.401884362712208,
+          "variance_ratio": 506.5726655038472,
+          "outside": 0.8099999999999999,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_predictive": {
+          "rmse": 0.76943284347913,
+          "variance_ratio": 0.9036833237731935,
+          "outside": 0.0475,
+          "receives_truth": false,
+          "resource_updates": 40
+        },
+        "estimated_particle": {
+          "rmse": 0.9066960992799824,
+          "variance_ratio": 5.974625699689926,
+          "outside": 0.14749999999999996,
+          "receives_truth": false,
+          "resource_updates": 1280
+        },
+        "oracle": {
+          "rmse": 0.7854849880141672,
+          "variance_ratio": 1.1778952311092674,
+          "outside": 0.07749999999999999,
+          "receives_truth": true,
+          "resource_updates": 40
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_calibration_does_not_read_the_hidden_state": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "Slope selection minimizes the distance of the mean normalized innovation squared from 1. That innovation is observation minus the filter mean. Oracle is the only arm with receives_truth true. The slope grid does not contain 0.85 or 1.40. Calibration stream 2461 is not an evaluation stream."
+    },
+    "H2_estimated_slope_beats_the_wrong_point_and_the_floor_when_the_law_is_0.85": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "World slope 0.85. The predictive filter that uses the calibration slope is closer to a variance ratio of 1 than point substitution at slope 0.25 and closer than the fixed floor. Both evaluation blocks. RMSE is not this rule."
+    },
+    "H3_estimated_slope_beats_both_fixed_slopes_when_neither_matches": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "World slope 1.40. The same estimator is closer to 1 than point slope 0.25, predictive slope 0.25, predictive slope 0.85, and the fixed floor. Both evaluation blocks. A miss means this innovation rule did not adapt."
+    },
+    "H4_belief_integration_uses_the_estimated_slope_and_not_the_truth": {
+      "supported": false,
+      "evidence_label": "implementation_verification",
+      "rule": "Particles reweight the state-dependent Gaussian likelihood under the estimated slope. Their variance ratio stays within 0.25 of the Kalman arm that uses that same slope. Neither receives the truth. Both worlds and both blocks."
+    }
+  },
+  "preserved_benchmarks": {
+    "E226": "fafdf95643302d523cf7ab2600eb5692c66e48fb7507c47c5bf8721a04fb3686",
+    "E227": "39e74d536c586d84400f3020a8da06ff65cb5fdd7c20930765a4058f6ea38159",
+    "E228": "b9c8b95b9ce7655556e6a0c4b44d4598c03386db58e6cf7b6e26adb2f97c84e5",
+    "E229": "fb35468c6658f79b8049040040480aebac1128f3a27f46f6197ea5879870fc89",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711",
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E236": "ddb77348370af2b772a1bdbe3fc2b1ad3b71629ae9b63f7f7ba13979cdf6b6f6",
+    "E237": "c9a2f26b47fecfddf8f0d376e73be24f702a34f29e7db6d7b37d00130fdce63e",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E240": "df75c0e4bb6aaf9d500d5c9a9473b4bfd28ff3435f20585371725faa79eb1e7d",
+    "E241": "c54b339d804a7e235b387a34f964ac34561cd4b49fbfdbf56f0d5a0dacf0b555",
+    "E242": "60de814ef565cec73a523bde29da1c85ffe0f8cf2fb973bc8bc003d49d4206fd",
+    "E243": "4bb269b642ba59984d4be896d9e84995533d904bf8c89816d38066d556b1de8f"
+  }
+}

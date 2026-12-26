@@ -1,0 +1,1167 @@
+{
+  "experiment_id": "E255",
+  "follows": "E247",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "installed_in_runtime": false,
+  "parameters_adjusted_after_results": false,
+  "replaces_e247_scores": false,
+  "replaces_e240_scores": false,
+  "replaces_e248_scores": false,
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "comparison": "The learner and the shuffled control are the E247 successor model. The new arm predicts the most common training label on every retention row and uses the training frequencies as its probabilities. It takes no gradient steps. A forced zero changes the label distribution. The unforced task is the only comparison that requires order to beat this baseline. E248 is unchanged. The inverse-rule result in E247 is unchanged.",
+  "constants": {
+    "fidelity": 0.85,
+    "window": 6,
+    "walk": 24,
+    "alphabet": 4,
+    "majority_margin": 0.08,
+    "zero_probabilities": [
+      0.25,
+      0.4,
+      0.55,
+      0.7,
+      0.85
+    ],
+    "feature_dim": 32
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 255,
+  "heldout_stream": 2550,
+  "primary": {
+    "unforced": {
+      "order": {
+        "accuracy": 0.8537499999999998,
+        "balanced_accuracy": 0.8599098006268191,
+        "per_class_recall": [
+          0.8594277146405753,
+          0.888890246060979,
+          0.8985575396825396,
+          0.7927637021231816
+        ],
+        "mean_support": [
+          20.6,
+          20.4,
+          18.6,
+          20.4
+        ],
+        "brier": 0.24207203564755647,
+        "log_loss": 0.5781540585088344,
+        "calibration_ece": 0.08504178108116199,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.4362500000000001,
+        "balanced_accuracy": 0.4448253322881274,
+        "per_class_recall": [
+          0.4927895124117535,
+          0.4163654509442637,
+          0.4851548892284187,
+          0.38499147656807375
+        ],
+        "mean_support": [
+          20.6,
+          20.4,
+          18.6,
+          20.4
+        ],
+        "brier": 0.7835687566718142,
+        "log_loss": 1.6225011921092332,
+        "calibration_ece": 0.26807796268201944,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.27375,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          0.4,
+          0.15,
+          0.15,
+          0.3
+        ],
+        "mean_support": [
+          20.6,
+          20.4,
+          18.6,
+          20.4
+        ],
+        "brier": 0.7535125,
+        "log_loss": 1.3941341215660021,
+        "calibration_ece": 0.052999999999999936,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.25749999999999995,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        2,
+        0,
+        3,
+        1,
+        1,
+        0,
+        3,
+        0,
+        0,
+        1,
+        3,
+        0,
+        3,
+        2,
+        0,
+        2,
+        0,
+        3,
+        3,
+        0
+      ]
+    },
+    "zero_0.25": {
+      "order": {
+        "accuracy": 0.57375,
+        "balanced_accuracy": 0.5703389492860665,
+        "per_class_recall": [
+          0.5063088917699113,
+          0.6335190803442082,
+          0.6256857830851639,
+          0.5158420419449832
+        ],
+        "mean_support": [
+          29.2,
+          20.55,
+          16.25,
+          14.0
+        ],
+        "brier": 0.6410964903442858,
+        "log_loss": 1.3188752550367462,
+        "calibration_ece": 0.24408398904155953,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.35812499999999997,
+        "balanced_accuracy": 0.3271323232318043,
+        "per_class_recall": [
+          0.4663678667419148,
+          0.36477459689831815,
+          0.32029466491540787,
+          0.15709216437157614
+        ],
+        "mean_support": [
+          29.2,
+          20.55,
+          16.25,
+          14.0
+        ],
+        "brier": 0.9167362032203776,
+        "log_loss": 1.9643539383319897,
+        "calibration_ece": 0.35098005860699544,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.365,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          29.2,
+          20.55,
+          16.25,
+          14.0
+        ],
+        "brier": 0.73241375,
+        "log_loss": 1.353143969235979,
+        "calibration_ece": 0.05499999999999992,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.365,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.40": {
+      "order": {
+        "accuracy": 0.50125,
+        "balanced_accuracy": 0.47406341969644206,
+        "per_class_recall": [
+          0.5491610321692121,
+          0.519189094854309,
+          0.48016726027595585,
+          0.3477362914862915
+        ],
+        "mean_support": [
+          38.55,
+          21.15,
+          13.25,
+          7.05
+        ],
+        "brier": 0.7849828921351509,
+        "log_loss": 1.6041502361073512,
+        "calibration_ece": 0.3449986619411341,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.37374999999999997,
+        "balanced_accuracy": 0.3038492003280356,
+        "per_class_recall": [
+          0.4990773063001919,
+          0.35159008191297186,
+          0.18344874931831454,
+          0.18128066378066376
+        ],
+        "mean_support": [
+          38.55,
+          21.15,
+          13.25,
+          7.05
+        ],
+        "brier": 0.9359755184005628,
+        "log_loss": 2.057919274683962,
+        "calibration_ece": 0.37834814434228825,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.48187499999999994,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          38.55,
+          21.15,
+          13.25,
+          7.05
+        ],
+        "brier": 0.6672825,
+        "log_loss": 1.2252256705710114,
+        "calibration_ece": 0.052874999999999964,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.48187499999999994,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.55": {
+      "order": {
+        "accuracy": 0.508125,
+        "balanced_accuracy": 0.4210290798055789,
+        "per_class_recall": [
+          0.5842884728895056,
+          0.39190247921626636,
+          0.37578250997368645,
+          0.3321428571428572
+        ],
+        "mean_support": [
+          45.05,
+          21.05,
+          9.3,
+          4.6
+        ],
+        "brier": 0.7406938227363595,
+        "log_loss": 1.4345238210034201,
+        "calibration_ece": 0.3013847897144467,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.45500000000000007,
+        "balanced_accuracy": 0.2747465072566334,
+        "per_class_recall": [
+          0.6241507437912115,
+          0.27057287281114517,
+          0.15676241242417713,
+          0.0475
+        ],
+        "mean_support": [
+          45.05,
+          21.05,
+          9.3,
+          4.6
+        ],
+        "brier": 0.8132371515887457,
+        "log_loss": 1.7060294995600855,
+        "calibration_ece": 0.31333583544087523,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.5631250000000001,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          45.05,
+          21.05,
+          9.3,
+          4.6
+        ],
+        "brier": 0.596095,
+        "log_loss": 1.0887351956835334,
+        "calibration_ece": 0.040625000000000265,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.5631250000000001,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.70": {
+      "order": {
+        "accuracy": 0.62625,
+        "balanced_accuracy": 0.3337503003977524,
+        "per_class_recall": [
+          0.7870058742101335,
+          0.22897330997176196,
+          0.25277777777777777,
+          0.05263157894736842
+        ],
+        "mean_support": [
+          57.65,
+          15.7,
+          4.75,
+          1.9
+        ],
+        "brier": 0.6101978997733093,
+        "log_loss": 1.302551438193812,
+        "calibration_ece": 0.24230672252618685,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.615,
+        "balanced_accuracy": 0.24819772313924654,
+        "per_class_recall": [
+          0.8126210004117246,
+          0.14915350709661856,
+          0.012698412698412698,
+          0.0
+        ],
+        "mean_support": [
+          57.65,
+          15.7,
+          4.75,
+          1.9
+        ],
+        "brier": 0.6295991689829789,
+        "log_loss": 1.3919074886795215,
+        "calibration_ece": 0.24974759304549568,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.7206250000000002,
+        "balanced_accuracy": 0.25416666666666665,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          57.65,
+          15.7,
+          4.75,
+          1.9
+        ],
+        "brier": 0.44043375000000007,
+        "log_loss": 0.8218451148643288,
+        "calibration_ece": 0.04812500000000005,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.7206250000000002,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.85": {
+      "order": {
+        "accuracy": 0.76,
+        "balanced_accuracy": 0.32892150424704225,
+        "per_class_recall": [
+          0.8808694477370516,
+          0.11388888888888889,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          68.25,
+          9.6,
+          1.55,
+          0.6
+        ],
+        "brier": 0.3965039477768059,
+        "log_loss": 0.8222538245903005,
+        "calibration_ece": 0.16072382570784943,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.7656249999999999,
+        "balanced_accuracy": 0.33721835781793474,
+        "per_class_recall": [
+          0.8832606000847539,
+          0.12478632478632479,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          68.25,
+          9.6,
+          1.55,
+          0.6
+        ],
+        "brier": 0.38001711552790307,
+        "log_loss": 0.825774267863548,
+        "calibration_ece": 0.16238077216332253,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.853125,
+        "balanced_accuracy": 0.33333333333333326,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          68.25,
+          9.6,
+          1.55,
+          0.6
+        ],
+        "brier": 0.25796,
+        "log_loss": 0.5357726751119225,
+        "calibration_ece": 0.031124999999999885,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.853125,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "structure": {
+      "zero_probabilities": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.85
+      ],
+      "majority_uses_training_labels": true,
+      "order_beats_majority_on_forced_zero": {
+        "zero_0.25": true,
+        "zero_0.40": false,
+        "zero_0.55": false,
+        "zero_0.70": false,
+        "zero_0.85": false
+      },
+      "forced_zero_is_a_pass_rule": false
+    }
+  },
+  "heldout": {
+    "unforced": {
+      "order": {
+        "accuracy": 0.8106249999999999,
+        "balanced_accuracy": 0.8076287672992605,
+        "per_class_recall": [
+          0.8419955179596282,
+          0.8100382672882673,
+          0.826542751848143,
+          0.7519385321010035
+        ],
+        "mean_support": [
+          20.3,
+          20.35,
+          18.65,
+          20.7
+        ],
+        "brier": 0.3152382479360681,
+        "log_loss": 0.7266845702487894,
+        "calibration_ece": 0.11440981310564058,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.46187500000000004,
+        "balanced_accuracy": 0.4650778163285145,
+        "per_class_recall": [
+          0.503076988201147,
+          0.4862506579442062,
+          0.4485619770703563,
+          0.4224216420983483
+        ],
+        "mean_support": [
+          20.3,
+          20.35,
+          18.65,
+          20.7
+        ],
+        "brier": 0.7780654586253286,
+        "log_loss": 1.6548837809843402,
+        "calibration_ece": 0.2576807760281502,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.2425,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          0.25,
+          0.15,
+          0.4,
+          0.2
+        ],
+        "mean_support": [
+          20.3,
+          20.35,
+          18.65,
+          20.7
+        ],
+        "brier": 0.75499875,
+        "log_loss": 1.3962674951472356,
+        "calibration_ece": 0.06349999999999992,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.25375,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        2,
+        3,
+        2,
+        0,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        2,
+        1,
+        2
+      ]
+    },
+    "zero_0.25": {
+      "order": {
+        "accuracy": 0.610625,
+        "balanced_accuracy": 0.6181854962194009,
+        "per_class_recall": [
+          0.5254861623261153,
+          0.6763002005161449,
+          0.682742928296334,
+          0.5882126937390095
+        ],
+        "mean_support": [
+          30.45,
+          22.4,
+          15.5,
+          11.65
+        ],
+        "brier": 0.5972663643067222,
+        "log_loss": 1.2241062467393808,
+        "calibration_ece": 0.22669351897592288,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.3193750000000001,
+        "balanced_accuracy": 0.3088736901278132,
+        "per_class_recall": [
+          0.3873293558071988,
+          0.33296357157845924,
+          0.24414456437095758,
+          0.2710572687546372
+        ],
+        "mean_support": [
+          30.45,
+          22.4,
+          15.5,
+          11.65
+        ],
+        "brier": 0.9833140468582151,
+        "log_loss": 2.127531442127356,
+        "calibration_ece": 0.39866898118031413,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.380625,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          30.45,
+          22.4,
+          15.5,
+          11.65
+        ],
+        "brier": 0.7211587500000001,
+        "log_loss": 1.3294075384396196,
+        "calibration_ece": 0.04912499999999988,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.380625,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.40": {
+      "order": {
+        "accuracy": 0.5243749999999999,
+        "balanced_accuracy": 0.5203611823109968,
+        "per_class_recall": [
+          0.47735490585423224,
+          0.5820133682831142,
+          0.5407912125713984,
+          0.4812852425352424
+        ],
+        "mean_support": [
+          36.9,
+          21.0,
+          13.15,
+          8.95
+        ],
+        "brier": 0.7307058117049017,
+        "log_loss": 1.494519528568964,
+        "calibration_ece": 0.2999706126933046,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.34687499999999993,
+        "balanced_accuracy": 0.2630888783294165,
+        "per_class_recall": [
+          0.45947517433361773,
+          0.39041726198536747,
+          0.13714381292941663,
+          0.06531926406926407
+        ],
+        "mean_support": [
+          36.9,
+          21.0,
+          13.15,
+          8.95
+        ],
+        "brier": 0.948972386447064,
+        "log_loss": 2.0730398687697824,
+        "calibration_ece": 0.39800057430732405,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.46125000000000005,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          36.9,
+          21.0,
+          13.15,
+          8.95
+        ],
+        "brier": 0.68189,
+        "log_loss": 1.2556738399050789,
+        "calibration_ece": 0.06699999999999992,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.46125000000000005,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.55": {
+      "order": {
+        "accuracy": 0.526875,
+        "balanced_accuracy": 0.4069154758891253,
+        "per_class_recall": [
+          0.666048511326993,
+          0.40050228111839703,
+          0.24269841269841272,
+          0.3184126984126984
+        ],
+        "mean_support": [
+          46.8,
+          19.4,
+          8.55,
+          5.25
+        ],
+        "brier": 0.7517074580034862,
+        "log_loss": 1.5395556482405275,
+        "calibration_ece": 0.32608069745767637,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.44250000000000006,
+        "balanced_accuracy": 0.2711838669494028,
+        "per_class_recall": [
+          0.6121828104353058,
+          0.2968185303781784,
+          0.11894841269841269,
+          0.05678571428571429
+        ],
+        "mean_support": [
+          46.8,
+          19.4,
+          8.55,
+          5.25
+        ],
+        "brier": 0.8248572743048145,
+        "log_loss": 1.7938416845977212,
+        "calibration_ece": 0.32514999554585045,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.585,
+        "balanced_accuracy": 0.25,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          46.8,
+          19.4,
+          8.55,
+          5.25
+        ],
+        "brier": 0.5863750000000001,
+        "log_loss": 1.0836676099501046,
+        "calibration_ece": 0.053500000000000034,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.585,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.70": {
+      "order": {
+        "accuracy": 0.6275000000000001,
+        "balanced_accuracy": 0.3384755266077431,
+        "per_class_recall": [
+          0.7803562385915408,
+          0.24814400289514707,
+          0.1866666666666667,
+          0.08823529411764706
+        ],
+        "mean_support": [
+          57.55,
+          15.75,
+          4.75,
+          1.95
+        ],
+        "brier": 0.6025220601239889,
+        "log_loss": 1.2339491091059493,
+        "calibration_ece": 0.23772758980385036,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.6006250000000001,
+        "balanced_accuracy": 0.25562643742667435,
+        "per_class_recall": [
+          0.7790907121788359,
+          0.175069349510139,
+          0.02,
+          0.0
+        ],
+        "mean_support": [
+          57.55,
+          15.75,
+          4.75,
+          1.95
+        ],
+        "brier": 0.6084136417108735,
+        "log_loss": 1.293595772782885,
+        "calibration_ece": 0.23238374214956292,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.719375,
+        "balanced_accuracy": 0.2625,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          57.55,
+          15.75,
+          4.75,
+          1.95
+        ],
+        "brier": 0.441915,
+        "log_loss": 0.8307864787313447,
+        "calibration_ece": 0.040374999999999925,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.719375,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "zero_0.85": {
+      "order": {
+        "accuracy": 0.7768750000000001,
+        "balanced_accuracy": 0.29902829388908253,
+        "per_class_recall": [
+          0.9031710785297262,
+          0.09041666666666667,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          67.6,
+          9.9,
+          1.8,
+          0.7
+        ],
+        "brier": 0.3697600440624619,
+        "log_loss": 0.783453857112372,
+        "calibration_ece": 0.15876177007758158,
+        "updates": 200
+      },
+      "shuffled": {
+        "accuracy": 0.7899999999999999,
+        "balanced_accuracy": 0.30093650809257555,
+        "per_class_recall": [
+          0.9254395723247117,
+          0.07797979797979798,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          67.6,
+          9.9,
+          1.8,
+          0.7
+        ],
+        "brier": 0.37093329531404795,
+        "log_loss": 0.8131249074262744,
+        "calibration_ece": 0.15608873488632352,
+        "updates": 200
+      },
+      "majority": {
+        "accuracy": 0.8450000000000001,
+        "balanced_accuracy": 0.29999999999999993,
+        "per_class_recall": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_support": [
+          67.6,
+          9.9,
+          1.8,
+          0.7
+        ],
+        "brier": 0.27091624999999997,
+        "log_loss": 0.5570682492823326,
+        "calibration_ece": 0.03599999999999974,
+        "updates": 0
+      },
+      "realized_label_zero_rate": 0.8450000000000001,
+      "majority_mode_constant_within_seed": true,
+      "majority_modes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "structure": {
+      "zero_probabilities": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.85
+      ],
+      "majority_uses_training_labels": true,
+      "order_beats_majority_on_forced_zero": {
+        "zero_0.25": true,
+        "zero_0.40": false,
+        "zero_0.55": false,
+        "zero_0.70": false,
+        "zero_0.85": false
+      },
+      "forced_zero_is_a_pass_rule": false
+    }
+  },
+  "hypotheses": {
+    "H1_the_majority_baseline_uses_training_labels_and_the_metrics_are_stored": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "The constant predictor is the most frequent training label. Ties take the lowest symbol. It is not fit on the retention labels. Retention rows store accuracy, balanced accuracy, per-class recall, Brier, log loss, and confidence calibration for order, shuffled windows, and the majority baseline. Zero-force probabilities are 0.25, 0.40, 0.55, 0.70, and 0.85. The realized rate of label 0 is stored beside them."
+    },
+    "H2_unforced_successor_order_beats_the_majority_baseline": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "With no forced zero, fidelity 0.85, window 6, and walk 24, ordered retention accuracy exceeds the training-majority baseline by at least 0.08 on both blocks. The forced-zero rows are a boundary. Order is not required to beat the majority baseline there."
+    }
+  },
+  "preserved_benchmarks": {
+    "E226": "fafdf95643302d523cf7ab2600eb5692c66e48fb7507c47c5bf8721a04fb3686",
+    "E227": "39e74d536c586d84400f3020a8da06ff65cb5fdd7c20930765a4058f6ea38159",
+    "E228": "b9c8b95b9ce7655556e6a0c4b44d4598c03386db58e6cf7b6e26adb2f97c84e5",
+    "E229": "fb35468c6658f79b8049040040480aebac1128f3a27f46f6197ea5879870fc89",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711",
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E236": "ddb77348370af2b772a1bdbe3fc2b1ad3b71629ae9b63f7f7ba13979cdf6b6f6",
+    "E237": "c9a2f26b47fecfddf8f0d376e73be24f702a34f29e7db6d7b37d00130fdce63e",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E240": "df75c0e4bb6aaf9d500d5c9a9473b4bfd28ff3435f20585371725faa79eb1e7d",
+    "E241": "c54b339d804a7e235b387a34f964ac34561cd4b49fbfdbf56f0d5a0dacf0b555",
+    "E242": "60de814ef565cec73a523bde29da1c85ffe0f8cf2fb973bc8bc003d49d4206fd",
+    "E243": "4bb269b642ba59984d4be896d9e84995533d904bf8c89816d38066d556b1de8f",
+    "E244": "d718b083e6629ba0a9f0b6cfb374eb9571032f3c1d8be8ca226a7034997aa0d1",
+    "E245": "f22676ef2fa5dc6a2dbffe58ef9982ec984b2f8e6239db8057e8e7551195a318",
+    "E246": "57db393addd180b88a2ec5861aed245f59ab1d787af13384c2c967f1a5017f49",
+    "E247": "82636cb6c5df20e00eb4db17fc3526fc7a9705ec68dc40904f446902362c5de5",
+    "E248": "198d71ab1c135162fc2fc9369cf590d6566633ae22f0f98785898aea7e638549",
+    "E249": "4c82a0898698611a944627402e2372ce9bf8632ce39aa91ee03b424b256a92f5",
+    "E250": "6d059afc9837a1afd79025cb8776f3e738e17d552b47f86087a1df315fcf7785",
+    "E251": "395af8027bdc34d165122aaa3979f703e7d5fe99520c14cac6c8eeac94ed5f26"
+  }
+}

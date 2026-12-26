@@ -1,0 +1,119 @@
+{
+  "experiment_id": "E229",
+  "status": "executed",
+  "software_version": "0.1.0",
+  "ran_at": "2026-12-24T07:35:11.510511+00:00",
+  "synthetic": {
+    "domain": "synthetic_graph_perturbation",
+    "scenario_broken_path": {
+      "static_path": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "static_cost_before": 4,
+      "static_cost_after": null,
+      "recomputed_path": [
+        0,
+        4
+      ],
+      "recomputed_physical_cost": 10.0,
+      "history_biased_path": [
+        0,
+        4
+      ],
+      "history_biased_physical_cost": 10.0
+    },
+    "scenario_new_shortcut": {
+      "recomputed_path": [
+        0,
+        2,
+        4
+      ],
+      "recomputed_physical_cost": 2.0,
+      "history_restricted_path": [
+        0,
+        4
+      ],
+      "history_restricted_physical_cost": 10.0
+    },
+    "predeclared_rule": "Time-varying recomputation supports the routing hypothesis on the broken-path scenario when its physical cost is finite and the frozen static path is not. Historical traces are a separate ablation and can miss a new shortcut.",
+    "support": {
+      "recompute_recovers_when_static_path_breaks": true
+    }
+  },
+  "video": {
+    "status": "exploratory",
+    "frames_used": 16,
+    "frame_step": 30,
+    "grid": 24,
+    "quantile": 0.8,
+    "extraction_fidelity_against_manual_labels": null,
+    "extraction_fidelity_status": "unmeasured",
+    "recomputed_finite_cost_count": 16,
+    "static_finite_cost_count": 16,
+    "recomputed_mean_cost": 44.0,
+    "static_mean_cost": 44.0,
+    "history_finite_cost_count": 16,
+    "node_count_first": 116,
+    "node_count_last": 116,
+    "edge_count_first": 134,
+    "edge_count_last": 131,
+    "note": "One clip and an unvalidated threshold graph. Not a multi-layout result.",
+    "sha256": "0a50db92e7175171813b4af5c8546a44674fd4f624092d02ed37d82661d572a8",
+    "license": "CC BY 4.0"
+  },
+  "lane_state_archive": {
+    "member_count": 11,
+    "members_listed": [
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/",
+        "bytes": 0
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Virtual_mask_and_roi_extraction.py",
+        "bytes": 8095
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Output/",
+        "bytes": 0
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Output/XVK_N_8_13_110622.xlsx",
+        "bytes": 598935
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/README.md",
+        "bytes": 3285
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/XVk_extraction.py",
+        "bytes": 14174
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Data/",
+        "bytes": 0
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Data/8_13_110622_23/",
+        "bytes": 0
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Data/8_13_110622_23/110622_23-2_slow.mov",
+        "bytes": 31204720
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Data/8_13_110622_23/img00ini.bmp",
+        "bytes": 921654
+      },
+      {
+        "name": "Image_processing_and_Lane_states_extraction-mainF/Data/8_13_110622_23/110622_23-2slowc.mov",
+        "bytes": 74141327
+      }
+    ],
+    "listing_truncated": false
+  },
+  "limitation": "The video graph is one clip with an unvalidated threshold. The lane-state zip is listed, not treated as an independent multi-trial benchmark."
+}

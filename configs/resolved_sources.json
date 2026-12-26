@@ -1,0 +1,91 @@
+{
+  "resolved_at": "2026-12-24",
+  "notes": "File URLs were read from the public Mendeley, Zenodo, DANDI and Dryad APIs on 2026-12-24. Expected sizes are the sizes those APIs reported. Publisher checksums are recorded only when the API provided one.",
+  "sources": [
+    {
+      "manifest_id": "D04",
+      "filename": "1_raw_data.zip",
+      "url": "https://data.mendeley.com/public-files/datasets/nmpxg8z5mb/files/a94b69dd-b83f-498c-92fa-ce63496c8a94/file_downloaded",
+      "expected_bytes": 1768184,
+      "max_bytes": 3000000,
+      "license": "CC BY 4.0",
+      "doi": "10.17632/nmpxg8z5mb.1",
+      "version": "1",
+      "publisher_sha256": "935b7d07ef4b19b9e3386b95e96d08c90557e4a07d0b7a736af7d5ea3396f1db"
+    },
+    {
+      "manifest_id": "D04-overview",
+      "filename": "1_data_overview.pdf",
+      "url": "https://data.mendeley.com/public-files/datasets/nmpxg8z5mb/files/c5fc9586-3ec9-497d-920f-8362e434d894/file_downloaded",
+      "expected_bytes": 13537149,
+      "max_bytes": 20000000,
+      "license": "CC BY 4.0",
+      "doi": "10.17632/nmpxg8z5mb.1",
+      "version": "1",
+      "publisher_sha256": "b5736ffc9aef239e874d8fe7dc31d5a71b08d2d8fe79f3bd39c6301f378f59e3"
+    },
+    {
+      "manifest_id": "D21",
+      "filename": "Results_Final_030426.xlsx",
+      "url": "https://zenodo.org/api/records/10892587/files/Results%20Final%20030426.xlsx/content",
+      "expected_bytes": 109830,
+      "max_bytes": 1000000,
+      "license": "CC BY 4.0",
+      "doi": "10.5281/zenodo.10892587",
+      "version": "10892587",
+      "publisher_md5": "1adc5aefa26c1d7a49e6395f678a240d"
+    },
+    {
+      "manifest_id": "D22",
+      "filename": "sub-P11HMH_ses-20061101_ecephys+image.nwb",
+      "url": "https://api.dandiarchive.org/api/assets/0f57f0b0-f021-42bb-8eaa-56cd482e2a29/download/",
+      "expected_bytes": 72628704,
+      "max_bytes": 90000000,
+      "license": "CC BY 4.0",
+      "doi": "10.48324/dandi.000004/0.220126.1852",
+      "version": "0.220126.1852",
+      "dandi_path": "sub-P11HMH/sub-P11HMH_ses-20061101_ecephys+image.nwb"
+    },
+    {
+      "manifest_id": "D23",
+      "filename": "sub-20_ses-2_ecephys+image.nwb",
+      "url": "https://api.dandiarchive.org/api/assets/bb415d95-baf6-43c6-be6c-dcd765dd3af1/download/",
+      "expected_bytes": 25582000,
+      "max_bytes": 40000000,
+      "license": "CC BY 4.0",
+      "doi": "10.48324/dandi.000469/0.240123.1806",
+      "version": "0.240123.1806",
+      "dandi_path": "sub-20/sub-20_ses-2_ecephys+image.nwb"
+    },
+    {
+      "manifest_id": "D18",
+      "filename": "Id10_Physarum.mp4",
+      "url": "https://zenodo.org/api/records/21908143/files/Id10%20Physarum.mp4/content",
+      "expected_bytes": 4485308,
+      "max_bytes": 8000000,
+      "license": "CC BY 4.0",
+      "doi": "10.5281/zenodo.21908143",
+      "version": "21908143"
+    },
+    {
+      "manifest_id": "D20",
+      "filename": "dryad_b6091.zip",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.b6091/download",
+      "expected_bytes": 70898885,
+      "max_bytes": 90000000,
+      "license": "CC0-1.0",
+      "doi": "10.5061/dryad.b6091",
+      "version": "1"
+    },
+    {
+      "manifest_id": "D19",
+      "filename": "Image_processing_and_Lane_states_extraction-main.zip",
+      "url": "https://zenodo.org/api/records/23000615/files/Image_processing_and_Lane_states_extraction-main.zip/content",
+      "expected_bytes": 106233072,
+      "max_bytes": 130000000,
+      "license": "CC BY 4.0",
+      "doi": "10.5281/zenodo.23000615",
+      "version": "23000615"
+    }
+  ]
+}

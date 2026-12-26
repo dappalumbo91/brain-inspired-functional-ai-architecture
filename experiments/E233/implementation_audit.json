@@ -1,0 +1,225 @@
+{
+  "record_type": "implementation_audit",
+  "replaces_scores": false,
+  "preregistered_thresholds_edited": false,
+  "accepted_as_architecture": false,
+  "failure_classes_available": [
+    "biological_mismatch",
+    "mathematical_mismatch",
+    "implementation_defect",
+    "measurement_defect",
+    "experimental_defect",
+    "resource_constraint",
+    "conceptual_limitation"
+  ],
+  "experiment_id": "E233",
+  "original_result": {
+    "path": "experiments\\E233\\result.json",
+    "present": true,
+    "sha256": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711",
+    "bytes": 8537
+  },
+  "implementation_matches": true,
+  "mismatches": [],
+  "operation_prefix_seed0": [
+    "predict",
+    "decide",
+    "observe",
+    "update",
+    "move_sensor"
+  ],
+  "primary_geometry": {
+    "mean_abs_sensor_minus_estimate": 0.11067071894160492,
+    "mean_abs_sensor_minus_truth": 0.4858499405250424,
+    "mean_filter_r": 0.06274562383604876,
+    "mean_world_noise_variance": 0.40013587031943576,
+    "r_matches_estimate_steps": 800,
+    "steps_where_geometry_differs_and_r_ignores_truth": 800,
+    "steps_total": 800
+  },
+  "scored_primary_supported": false,
+  "recomputed_feedback_rmse_mean": 0.38720408880327495,
+  "classifications": [
+    {
+      "class": "biological_mismatch",
+      "applies": true,
+      "because": "The episode is one scalar tracker. It does not implement Eigenmannia refuge gain, two controllers, sensory-slip regulation, or the Gnathonemus sensorimotor adjustments measured by Pedraja and colleagues."
+    },
+    {
+      "class": "mathematical_mismatch",
+      "applies": true,
+      "because": "Inside this same simulator, filter measurement variance uses |sensor - estimate| and the observation noise uses |sensor - truth|. The second writing reproduces that split. The Kalman baseline remains the baseline that exposed it."
+    },
+    {
+      "class": "implementation_defect",
+      "applies": false,
+      "because": "Not indicated by this audit."
+    },
+    {
+      "class": "measurement_defect",
+      "applies": false,
+      "because": "Not indicated by this audit."
+    },
+    {
+      "class": "experimental_defect",
+      "applies": false,
+      "because": "Not indicated by this audit."
+    },
+    {
+      "class": "resource_constraint",
+      "applies": false,
+      "because": "Not indicated by this audit."
+    },
+    {
+      "class": "conceptual_limitation",
+      "applies": true,
+      "because": "Predictive variance was tight while the error was large, so the std gate is not evidence that uncertainty is reliable enough for adaptive sensing. Reported variance does not stand in for observation reliability."
+    }
+  ],
+  "order": "Each step adds process noise to the truth and to the variance, decides, updates only if an observation is drawn, then moves the sensor.",
+  "units": "The world is one synthetic step. There is no seconds conversion in the filter.",
+  "variance_versus_std": "The gate and the 1.96 interval use sqrt(variance). The reported ratio divides squared error by variance.",
+  "arms": [
+    {
+      "name": "kalman_always",
+      "summary": {
+        "rmse_mean": 0.5115203485889293,
+        "rmse_std": 0.2314568023463239,
+        "observations_mean": 40.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 10.87751914479043,
+        "variance_ratio_mean_std": 8.95939689959415,
+        "fraction_outside_1_96_std_mean": 0.33749999999999997,
+        "fraction_outside_1_96_std_std": 0.08131323450252828
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_std_0.25",
+      "summary": {
+        "rmse_mean": 0.5115203485889293,
+        "rmse_std": 0.2314568023463239,
+        "observations_mean": 40.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 10.87751914479043,
+        "variance_ratio_mean_std": 8.95939689959415,
+        "fraction_outside_1_96_std_mean": 0.33749999999999997,
+        "fraction_outside_1_96_std_std": 0.08131323450252828
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_std_0.45",
+      "summary": {
+        "rmse_mean": 0.6013651534443022,
+        "rmse_std": 0.1129676122223347,
+        "observations_mean": 20.2,
+        "observations_std": 0.4103913408340616,
+        "variance_ratio_mean_mean": 8.882777735984062,
+        "variance_ratio_mean_std": 3.069273095608541,
+        "fraction_outside_1_96_std_mean": 0.34500000000000003,
+        "fraction_outside_1_96_std_std": 0.07805193952207654
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_std_0.70",
+      "summary": {
+        "rmse_mean": 0.7819173087822296,
+        "rmse_std": 0.37152989797993163,
+        "observations_mean": 10.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 11.843881099446424,
+        "variance_ratio_mean_std": 14.755388935904692,
+        "fraction_outside_1_96_std_mean": 0.29125,
+        "fraction_outside_1_96_std_std": 0.14078609194167768
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_std_1.00",
+      "summary": {
+        "rmse_mean": 1.0281227639750283,
+        "rmse_std": 0.522999167755881,
+        "observations_mean": 5.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 12.167672892775212,
+        "variance_ratio_mean_std": 14.11674746745953,
+        "fraction_outside_1_96_std_mean": 0.25875,
+        "fraction_outside_1_96_std_std": 0.22350011774399348
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_value",
+      "summary": {
+        "rmse_mean": 0.5231013108394286,
+        "rmse_std": 0.20345473424172414,
+        "observations_mean": 36.5,
+        "observations_std": 1.5727950313140984,
+        "variance_ratio_mean_mean": 9.638602517583138,
+        "variance_ratio_mean_std": 8.267413737253767,
+        "fraction_outside_1_96_std_mean": 0.3450000000000001,
+        "fraction_outside_1_96_std_std": 0.0894427190999916
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_first_10",
+      "summary": {
+        "rmse_mean": 1.383904985208888,
+        "rmse_std": 0.6488946324615731,
+        "observations_mean": 10.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 5.204305876032101,
+        "variance_ratio_mean_std": 4.591120412388863,
+        "fraction_outside_1_96_std_mean": 0.18250000000000002,
+        "fraction_outside_1_96_std_std": 0.18692455556636803
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_first_20",
+      "summary": {
+        "rmse_mean": 0.8001811774233432,
+        "rmse_std": 0.35890038332810337,
+        "observations_mean": 20.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 7.598278094429526,
+        "variance_ratio_mean_std": 7.279566163018725,
+        "fraction_outside_1_96_std_mean": 0.20375000000000001,
+        "fraction_outside_1_96_std_std": 0.10521750654815257
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_first_30",
+      "summary": {
+        "rmse_mean": 0.6052089396149778,
+        "rmse_std": 0.19872502620107113,
+        "observations_mean": 30.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 8.907778735884415,
+        "variance_ratio_mean_std": 7.101517303814096,
+        "fraction_outside_1_96_std_mean": 0.27249999999999996,
+        "fraction_outside_1_96_std_std": 0.0873212459828649
+      },
+      "fields_that_differ": []
+    },
+    {
+      "name": "kalman_first_40",
+      "summary": {
+        "rmse_mean": 0.5115203485889293,
+        "rmse_std": 0.2314568023463239,
+        "observations_mean": 40.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 10.87751914479043,
+        "variance_ratio_mean_std": 8.95939689959415,
+        "fraction_outside_1_96_std_mean": 0.33749999999999997,
+        "fraction_outside_1_96_std_std": 0.08131323450252828
+      },
+      "fields_that_differ": []
+    }
+  ],
+  "related_research_question": "RQ-001 Self-Influence Awareness. Registered. Not implemented."
+}

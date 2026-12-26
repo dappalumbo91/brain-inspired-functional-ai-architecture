@@ -1,0 +1,104 @@
+{
+  "experiment_id": "E231",
+  "status": "executed",
+  "software_version": "0.1.0",
+  "ran_at": "2026-12-24T07:35:11.515543+00:00",
+  "detector": {
+    "leaky_split_flagged": true,
+    "group_split_passed": true,
+    "leaky": {
+      "unit_key": "unit",
+      "train_count": 3,
+      "test_count": 3,
+      "unit_overlap": [
+        "s1",
+        "s2"
+      ],
+      "adjacent_window_leaks": [
+        {
+          "unit": "s1",
+          "window": 1
+        },
+        {
+          "unit": "s2",
+          "window": 0
+        }
+      ],
+      "passed": false
+    },
+    "clean": {
+      "unit_key": "unit",
+      "train_count": 3,
+      "test_count": 3,
+      "unit_overlap": [],
+      "adjacent_window_leaks": [],
+      "passed": true
+    }
+  },
+  "acquired_sources": [
+    {
+      "manifest_id": "D04",
+      "sha256": "935b7d07ef4b19b9e3386b95e96d08c90557e4a07d0b7a736af7d5ea3396f1db",
+      "bytes": 1768184,
+      "license": "CC BY 4.0",
+      "role": "raw",
+      "confirmatory_split": "not_supported",
+      "reason": "The acquired batch is one file or one session per source. Adjacent windows inside that file are not independent replications."
+    },
+    {
+      "manifest_id": "D04-overview",
+      "sha256": "b5736ffc9aef239e874d8fe7dc31d5a71b08d2d8fe79f3bd39c6301f378f59e3",
+      "bytes": 13537149,
+      "license": "CC BY 4.0",
+      "role": "raw",
+      "confirmatory_split": "not_supported",
+      "reason": "The acquired batch is one file or one session per source. Adjacent windows inside that file are not independent replications."
+    },
+    {
+      "manifest_id": "D21",
+      "sha256": "409248e0f48fc8382bfb21819d2cf0b2c06000f341ad92c15bb237b28e765b63",
+      "bytes": 109830,
+      "license": "CC BY 4.0",
+      "role": "raw",
+      "confirmatory_split": "not_supported",
+      "reason": "The acquired batch is one file or one session per source. Adjacent windows inside that file are not independent replications."
+    },
+    {
+      "manifest_id": "D22",
+      "sha256": "ed70cbaa4c9ac65a4365bb805e4fb2f8689de7e0f867f9a8247285980acf7781",
+      "bytes": 72628704,
+      "license": "CC BY 4.0",
+      "role": "raw",
+      "confirmatory_split": "not_supported",
+      "reason": "The acquired batch is one file or one session per source. Adjacent windows inside that file are not independent replications."
+    },
+    {
+      "manifest_id": "D23",
+      "sha256": "311de59768282dfe9bb7df249abf0e1efb5383981c6fe93d5760a32da9fe6270",
+      "bytes": 25582000,
+      "license": "CC BY 4.0",
+      "role": "raw",
+      "confirmatory_split": "not_supported",
+      "reason": "The acquired batch is one file or one session per source. Adjacent windows inside that file are not independent replications."
+    },
+    {
+      "manifest_id": "D18",
+      "sha256": "0a50db92e7175171813b4af5c8546a44674fd4f624092d02ed37d82661d572a8",
+      "bytes": 4485308,
+      "license": "CC BY 4.0",
+      "role": "raw",
+      "confirmatory_split": "not_supported",
+      "reason": "The acquired batch is one file or one session per source. Adjacent windows inside that file are not independent replications."
+    },
+    {
+      "manifest_id": "D19",
+      "sha256": "8476b128a36a88335bf9fbc4c3474d125c79a8c17706d58db5dbd4860ff4eb83",
+      "bytes": 106233072,
+      "license": "CC BY 4.0",
+      "role": "raw",
+      "confirmatory_split": "not_supported",
+      "reason": "The acquired batch is one file or one session per source. Adjacent windows inside that file are not independent replications."
+    }
+  ],
+  "confirmatory_claims_allowed": false
+}

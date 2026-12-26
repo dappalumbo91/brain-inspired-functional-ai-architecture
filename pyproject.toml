@@ -1,0 +1,38 @@
+[project]
+name = "aia-research"
+version = "0.1.0"
+description = "Local data, experiment, and runtime scaffold for the brain-inspired functional AI architecture milestone."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "openpyxl>=3.1",
+  "h5py>=3.11",
+  "pynwb>=2.8",
+  "hdmf>=3.14",
+  "requests>=2.32",
+  "jsonschema[format]>=4.23",
+  "networkx>=3.3",
+  "psutil>=6.0",
+  "imageio>=2.35",
+  "imageio-ffmpeg>=0.5",
+  "pypdf>=5.0",
+]
+
+[project.scripts]
+aia-research = "aia_research.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+aia_research = ["schemas/*.json", "schemas/*.tla", "schemas/*.cfg"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "prototypes"]
+testpaths = ["tests"]

@@ -1,0 +1,210 @@
+{
+  "experiment_id": "E233",
+  "status": "executed_not_accepted",
+  "domain": "synthetic_1d_tracking",
+  "replaces_e227_scores": false,
+  "biological_dataset": "not_used",
+  "filter": {
+    "state": "random walk, prediction leaves the mean unchanged and adds process variance 0.35**2",
+    "initial_variance": 1.0,
+    "measurement_variance_uses": "abs(sensor - estimate), never the hidden truth",
+    "actual_observation_noise_uses": "abs(sensor - truth)",
+    "sensor_moves": "every step, including steps with no observation"
+  },
+  "scored_feedback_rmse_mean": 0.38720408880327495,
+  "recomputed_feedback_rmse_mean": 0.38720408880327495,
+  "recomputed_feedback_observations_mean": 40.0,
+  "cost_claim_rule": "Only kalman_std_0.45 can support a cost claim, and only if its mean RMSE is at most 1.05 times the scored feedback mean and its mean observation count is below 40. The tau grid and the budget grid are reported in full and are not a search.",
+  "rmse_limit": 0.40656429324343873,
+  "primary_supported": false,
+  "arms": [
+    {
+      "name": "kalman_always",
+      "primary": false,
+      "notes": "Predict every step, observe every step, move the sensor every step.",
+      "summary": {
+        "rmse_mean": 0.5115203485889293,
+        "rmse_std": 0.2314568023463239,
+        "observations_mean": 40.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 10.87751914479043,
+        "variance_ratio_mean_std": 8.95939689959415,
+        "fraction_outside_1_96_std_mean": 0.33749999999999997,
+        "fraction_outside_1_96_std_std": 0.08131323450252828
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_std_0.25",
+      "primary": false,
+      "notes": "Sample after the predict step when sqrt(variance) exceeds this tau. Tau 0.45 is the only arm eligible for the cost claim.",
+      "summary": {
+        "rmse_mean": 0.5115203485889293,
+        "rmse_std": 0.2314568023463239,
+        "observations_mean": 40.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 10.87751914479043,
+        "variance_ratio_mean_std": 8.95939689959415,
+        "fraction_outside_1_96_std_mean": 0.33749999999999997,
+        "fraction_outside_1_96_std_std": 0.08131323450252828
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_std_0.45",
+      "primary": true,
+      "notes": "Sample after the predict step when sqrt(variance) exceeds this tau. Tau 0.45 is the only arm eligible for the cost claim.",
+      "summary": {
+        "rmse_mean": 0.6013651534443022,
+        "rmse_std": 0.1129676122223347,
+        "observations_mean": 20.2,
+        "observations_std": 0.4103913408340616,
+        "variance_ratio_mean_mean": 8.882777735984062,
+        "variance_ratio_mean_std": 3.069273095608541,
+        "fraction_outside_1_96_std_mean": 0.34500000000000003,
+        "fraction_outside_1_96_std_std": 0.07805193952207654
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": true
+    },
+    {
+      "name": "kalman_std_0.70",
+      "primary": false,
+      "notes": "Sample after the predict step when sqrt(variance) exceeds this tau. Tau 0.45 is the only arm eligible for the cost claim.",
+      "summary": {
+        "rmse_mean": 0.7819173087822296,
+        "rmse_std": 0.37152989797993163,
+        "observations_mean": 10.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 11.843881099446424,
+        "variance_ratio_mean_std": 14.755388935904692,
+        "fraction_outside_1_96_std_mean": 0.29125,
+        "fraction_outside_1_96_std_std": 0.14078609194167768
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_std_1.00",
+      "primary": false,
+      "notes": "Sample after the predict step when sqrt(variance) exceeds this tau. Tau 0.45 is the only arm eligible for the cost claim.",
+      "summary": {
+        "rmse_mean": 1.0281227639750283,
+        "rmse_std": 0.522999167755881,
+        "observations_mean": 5.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 12.167672892775212,
+        "variance_ratio_mean_std": 14.11674746745953,
+        "fraction_outside_1_96_std_mean": 0.25875,
+        "fraction_outside_1_96_std_std": 0.22350011774399348
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_value",
+      "primary": false,
+      "notes": "Sample when the expected drop in standard deviation exceeds the 0.12 noise floor.",
+      "summary": {
+        "rmse_mean": 0.5231013108394286,
+        "rmse_std": 0.20345473424172414,
+        "observations_mean": 36.5,
+        "observations_std": 1.5727950313140984,
+        "variance_ratio_mean_mean": 9.638602517583138,
+        "variance_ratio_mean_std": 8.267413737253767,
+        "fraction_outside_1_96_std_mean": 0.3450000000000001,
+        "fraction_outside_1_96_std_std": 0.0894427190999916
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_first_10",
+      "primary": false,
+      "notes": "Observe the first K steps, then predict without observations. The sensor still moves.",
+      "summary": {
+        "rmse_mean": 1.383904985208888,
+        "rmse_std": 0.6488946324615731,
+        "observations_mean": 10.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 5.204305876032101,
+        "variance_ratio_mean_std": 4.591120412388863,
+        "fraction_outside_1_96_std_mean": 0.18250000000000002,
+        "fraction_outside_1_96_std_std": 0.18692455556636803
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_first_20",
+      "primary": false,
+      "notes": "Observe the first K steps, then predict without observations. The sensor still moves.",
+      "summary": {
+        "rmse_mean": 0.8001811774233432,
+        "rmse_std": 0.35890038332810337,
+        "observations_mean": 20.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 7.598278094429526,
+        "variance_ratio_mean_std": 7.279566163018725,
+        "fraction_outside_1_96_std_mean": 0.20375000000000001,
+        "fraction_outside_1_96_std_std": 0.10521750654815257
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_first_30",
+      "primary": false,
+      "notes": "Observe the first K steps, then predict without observations. The sensor still moves.",
+      "summary": {
+        "rmse_mean": 0.6052089396149778,
+        "rmse_std": 0.19872502620107113,
+        "observations_mean": 30.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 8.907778735884415,
+        "variance_ratio_mean_std": 7.101517303814096,
+        "fraction_outside_1_96_std_mean": 0.27249999999999996,
+        "fraction_outside_1_96_std_std": 0.0873212459828649
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    },
+    {
+      "name": "kalman_first_40",
+      "primary": false,
+      "notes": "Observe the first K steps, then predict without observations. The sensor still moves.",
+      "summary": {
+        "rmse_mean": 0.5115203485889293,
+        "rmse_std": 0.2314568023463239,
+        "observations_mean": 40.0,
+        "observations_std": 0.0,
+        "variance_ratio_mean_mean": 10.87751914479043,
+        "variance_ratio_mean_std": 8.95939689959415,
+        "fraction_outside_1_96_std_mean": 0.33749999999999997,
+        "fraction_outside_1_96_std_std": 0.08131323450252828
+      },
+      "meets_numeric_band": false,
+      "cost_claim": false,
+      "cost_claim_eligible": false
+    }
+  ],
+  "scored_voi_proxy_treated_as_std": {
+    "rmse_mean": 0.4445825641270756,
+    "observations_mean": 27.25,
+    "proxy_ratio_mean": 0.850180006479218,
+    "fraction_outside_1_96_proxy_mean": 0.05,
+    "interpretation": "The scored proxy is a smoothed residual, not a standard deviation. This ratio shows that misuse."
+  },
+  "accepted_as_architecture": false
+}

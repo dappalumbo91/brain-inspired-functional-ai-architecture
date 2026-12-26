@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/brain-inspired/schemas/action-proposal-v0.1.schema.json",
+  "title": "Action Proposal v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "action_id",
+    "operation",
+    "target",
+    "arguments_digest",
+    "requesting_principal",
+    "idempotency_key",
+    "created_at",
+    "risk_class"
+  ],
+  "properties": {
+    "action_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "operation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "arguments_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "arguments_ref": {
+      "type": "string"
+    },
+    "requesting_principal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "deadline_ms": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "risk_class": {
+      "enum": [
+        "low",
+        "moderate",
+        "high",
+        "irreversible"
+      ]
+    },
+    "expected_effect": {
+      "type": "string"
+    },
+    "resource_estimate": {
+      "type": "object"
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

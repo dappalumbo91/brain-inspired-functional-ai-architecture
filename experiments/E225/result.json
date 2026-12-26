@@ -1,0 +1,340 @@
+{
+  "experiment_id": "E225",
+  "hypothesis": "A typed NWB adapter preserves task timing, units and lineage where a path listing does not.",
+  "software_version": "0.1.0",
+  "ran_at": "2026-12-24T07:35:07.015032+00:00",
+  "failure_cases": [
+    {
+      "case": "not_hdf5",
+      "passed": true,
+      "errors": [
+        "OSError: Unable to synchronously open file (file signature not found)"
+      ]
+    },
+    {
+      "case": "minimal_without_subject_or_trials",
+      "passed": true,
+      "warnings": [
+        "subject metadata is absent",
+        "trials table is absent"
+      ],
+      "invented_subject_id": false
+    },
+    {
+      "case": "truncated",
+      "passed": true,
+      "errors": [
+        "OSError: Unable to synchronously open file (truncated file: eof = 80, sblock->base_addr = 0, stored_eof = 170312)"
+      ]
+    },
+    {
+      "case": "nonmonotonic_timestamps",
+      "passed": true,
+      "timestamps_monotonic": false
+    }
+  ],
+  "failure_cases_passed": true,
+  "real_data": {
+    "manifest_id": "D22",
+    "path": "<local-path-redacted>",
+    "sha256": "ed70cbaa4c9ac65a4365bb805e4fb2f8689de7e0f867f9a8247285980acf7781",
+    "bytes": 72628704,
+    "license": "CC BY 4.0",
+    "version": "0.220126.1852",
+    "doi": "10.48324/dandi.000004/0.220126.1852",
+    "comparison": {
+      "typed_status": "ok",
+      "typed_warnings": [
+        "electrode table has no unit column"
+      ],
+      "typed_errors": [],
+      "generic_dataset_count_listed": 62,
+      "generic_has_nwb_version_attr": true,
+      "required_field_presence": {
+        "identifier": true,
+        "session_start_time": true,
+        "subject_or_explicit_absence": true,
+        "trials_or_explicit_absence": true,
+        "units_or_explicit_absence": true
+      },
+      "generic_interprets_trials": true,
+      "note": "The generic listing preserves HDF5 paths, shapes and dtypes. It does not assign NWB meaning. Trial alignment and subject lineage are reported only by the typed adapter, and only when those objects exist.",
+      "typed": {
+        "loader": "typed_pynwb",
+        "path": "<local-path-redacted>",
+        "sha256": "ed70cbaa4c9ac65a4365bb805e4fb2f8689de7e0f867f9a8247285980acf7781",
+        "byte_length": 72628704,
+        "warnings": [
+          "electrode table has no unit column"
+        ],
+        "errors": [],
+        "identifier": {
+          "value": "H11_9",
+          "status": "present"
+        },
+        "session_description": {
+          "value": "New/Old recognition task for ID: 9. ",
+          "status": "present"
+        },
+        "session_start_time": {
+          "value": "2006-11-01T00:00:00-07:00",
+          "status": "present"
+        },
+        "session_id": {
+          "value": null,
+          "status": "absent"
+        },
+        "institution": {
+          "value": "Hunigton Memorial Hospital",
+          "status": "present"
+        },
+        "experiment_description": {
+          "value": "The data contained within this file describes a new/old recogntion task performed in patients with intractable epilepsy implanted with depth electrodes and Behnke-Fried microwires in the human Medical Temporal Lobe (MTL).",
+          "status": "present"
+        },
+        "subject": {
+          "status": "present",
+          "subject_id": {
+            "value": "P11HMH",
+            "status": "present"
+          },
+          "species": {
+            "value": "Human",
+            "status": "present"
+          },
+          "age": {
+            "value": "16",
+            "status": "present"
+          },
+          "sex": {
+            "value": "M",
+            "status": "present"
+          },
+          "description": {
+            "value": "Right Lateral Frontal",
+            "status": "present"
+          }
+        },
+        "trials": {
+          "status": "present",
+          "columns": [
+            "start_time",
+            "stop_time",
+            "stim_on_time",
+            "stim_off_time",
+            "delay1_time",
+            "delay2_time",
+            "stim_phase",
+            "stimCategory",
+            "category_name",
+            "external_image_file",
+            "new_old_labels_recog",
+            "response_value",
+            "response_time"
+          ],
+          "count": 200,
+          "start_time_monotonic": true,
+          "start_time_min": 6821.208244,
+          "start_time_max": 9089.634663,
+          "nonpositive_duration_count": 0
+        },
+        "units": {
+          "status": "present",
+          "columns": [
+            "origClusterID",
+            "waveform_mean_encoding",
+            "waveform_mean_recognition",
+            "IsolationDist",
+            "SNR",
+            "waveform_mean_sampling_rate",
+            "spike_times",
+            "electrodes"
+          ],
+          "count": 25,
+          "first_unit_spike_preview": [
+            5932.811644,
+            6081.077044,
+            6091.982364,
+            6093.127644,
+            6095.068204,
+            6097.438244,
+            6116.694804,
+            6129.827604,
+            6134.825004,
+            6142.583924,
+            6148.385364,
+            6149.993804,
+            6150.397044,
+            6155.302324,
+            6160.684004,
+            6164.865244,
+            6165.967804,
+            6166.810564,
+            6169.882924,
+            6173.715884
+          ],
+          "first_unit_spike_dtype": "float",
+          "first_unit_preview_monotonic": true
+        },
+        "electrodes": {
+          "status": "present",
+          "columns": [
+            "x",
+            "y",
+            "z",
+            "imp",
+            "location",
+            "filtering",
+            "group",
+            "group_name",
+            "origChannel"
+          ],
+          "count": 9,
+          "unit_values_unique": null
+        },
+        "intervals": {
+          "trials": {
+            "columns": [
+              "start_time",
+              "stop_time",
+              "stim_on_time",
+              "stim_off_time",
+              "delay1_time",
+              "delay2_time",
+              "stim_phase",
+              "stimCategory",
+              "category_name",
+              "external_image_file",
+              "new_old_labels_recog",
+              "response_value",
+              "response_time"
+            ],
+            "count": 200
+          }
+        },
+        "processing_modules": [],
+        "acquisition_preview": {
+          "events": {
+            "status": "present",
+            "unit": {
+              "value": "n/a",
+              "status": "present"
+            },
+            "rate_hz": null,
+            "starting_time": null,
+            "timestamp_preview": [
+              6820.092244,
+              6821.208244,
+              6822.210644,
+              6822.711364,
+              6825.934244,
+              6826.937364,
+              6827.084244,
+              6828.079084,
+              6828.579804,
+              6829.579044,
+              6830.582604,
+              6830.675884,
+              6831.674324,
+              6832.175044,
+              6832.644884,
+              6833.647084,
+              6833.779164,
+              6834.778844,
+              6835.279524,
+              6836.166244
+            ],
+            "timestamps_monotonic": true,
+            "data_preview": [
+              "55.0",
+              "1.0",
+              "2.0",
+              "3.0",
+              "20.0",
+              "6.0",
+              "1.0",
+              "2.0",
+              "3.0",
+              "21.0",
+              "6.0",
+              "1.0",
+              "2.0",
+              "3.0",
+              "21.0",
+              "6.0",
+              "1.0",
+              "2.0",
+              "3.0",
+              "21.0"
+            ],
+            "data_dtype": "object"
+          },
+          "experiment_ids": {
+            "status": "present",
+            "unit": {
+              "value": "NA",
+              "status": "present"
+            },
+            "rate_hz": null,
+            "starting_time": null,
+            "timestamp_preview": [
+              6820.092244,
+              6821.208244,
+              6822.210644,
+              6822.711364,
+              6825.934244,
+              6826.937364,
+              6827.084244,
+              6828.079084,
+              6828.579804,
+              6829.579044,
+              6830.582604,
+              6830.675884,
+              6831.674324,
+              6832.175044,
+              6832.644884,
+              6833.647084,
+              6833.779164,
+              6834.778844,
+              6835.279524,
+              6836.166244
+            ],
+            "timestamps_monotonic": true,
+            "data_preview": [
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0,
+              80.0
+            ],
+            "data_dtype": "float64"
+          }
+        },
+        "status": "ok"
+      },
+      "generic_summary": {
+        "nwb_version_attr": "2.1.0",
+        "dataset_count_listed": 62,
+        "listing_truncated": false,
+        "errors": []
+      }
+    },
+    "clinical_note": "Intracranial clinical cohort. One session is not a universal cognition sample."
+  },
+  "status": "executed"
+}

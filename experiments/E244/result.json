@@ -1,0 +1,746 @@
+{
+  "experiment_id": "E244",
+  "research_question": "RQ-002",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "installed_in_runtime": false,
+  "adds_a_loop": false,
+  "parameters_adjusted_after_results": false,
+  "further_investigation_justified_by_preregistered_gaps": true,
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "comparison": "The latent bit and the observation values are generated once per trial. Blind uses values only. Bookkeeping receives source, time, parent, dependency, and group, and does not use them. Source collapses repeated source ids. Lineage drops a row whose parent id is set, including an action parent of -1. Dependency drops duplicates and action-influenced rows and keeps one row from a correlated group. Full applies every exclusion. A supported gap means this declared use of the fields changed the score. It does not install a provenance module.",
+  "constants": {
+    "epsilon": 0.25,
+    "trials_per_seed": 200,
+    "brier_margin": 0.02,
+    "confidence_gap": 0.1,
+    "confident_threshold": 0.8,
+    "shared_fail": 0.45,
+    "action_echo": 0.9,
+    "field_cost": {
+      "blind": 1,
+      "bookkeeping": 6,
+      "source": 2,
+      "lineage": 3,
+      "dependency": 3,
+      "full": 6
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 244,
+  "heldout_stream": 2440,
+  "primary": {
+    "independent": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.737,
+        "abstention": 0.21475,
+        "brier": 0.09758744794764508,
+        "confident_error_rate": 0.04825,
+        "mean_confidence": 0.8423292682927126,
+        "mean_fields_read": 4.0,
+        "mean_accepted": 4.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.737,
+        "abstention": 0.21475,
+        "brier": 0.09758744794764508,
+        "confident_error_rate": 0.04825,
+        "mean_confidence": 0.8423292682927126,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 4.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.737,
+        "abstention": 0.21475,
+        "brier": 0.09758744794764508,
+        "confident_error_rate": 0.04825,
+        "mean_confidence": 0.8423292682927126,
+        "mean_fields_read": 8.0,
+        "mean_accepted": 4.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.737,
+        "abstention": 0.21475,
+        "brier": 0.09758744794764508,
+        "confident_error_rate": 0.04825,
+        "mean_confidence": 0.8423292682927126,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 4.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.737,
+        "abstention": 0.21475,
+        "brier": 0.09758744794764508,
+        "confident_error_rate": 0.04825,
+        "mean_confidence": 0.8423292682927126,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 4.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.737,
+        "abstention": 0.21475,
+        "brier": 0.09758744794764508,
+        "confident_error_rate": 0.04825,
+        "mean_confidence": 0.8423292682927126,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 4.0
+      }
+    },
+    "duplicate": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.7515,
+        "abstention": 0.0,
+        "brier": 0.23483288588212775,
+        "confident_error_rate": 0.2485,
+        "mean_confidence": 0.9839033957845178,
+        "mean_fields_read": 5.0,
+        "mean_accepted": 5.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.7515,
+        "abstention": 0.0,
+        "brier": 0.23483288588212775,
+        "confident_error_rate": 0.2485,
+        "mean_confidence": 0.9839033957845178,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 5.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.56375,
+        "abstention": 0.3795,
+        "brier": 0.14647999999999603,
+        "confident_error_rate": 0.05675,
+        "mean_confidence": 0.7482000000000335,
+        "mean_fields_read": 10.0,
+        "mean_accepted": 2.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.56375,
+        "abstention": 0.3795,
+        "brier": 0.14647999999999603,
+        "confident_error_rate": 0.05675,
+        "mean_confidence": 0.7482000000000335,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.56375,
+        "abstention": 0.3795,
+        "brier": 0.14647999999999603,
+        "confident_error_rate": 0.05675,
+        "mean_confidence": 0.7482000000000335,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.56375,
+        "abstention": 0.3795,
+        "brier": 0.14647999999999603,
+        "confident_error_rate": 0.05675,
+        "mean_confidence": 0.7482000000000335,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "misleading_wrong_copy": {
+      "blind": {
+        "trials": 994,
+        "accuracy": 0.0,
+        "abstention": 0.0,
+        "brier": 0.9439997576682623,
+        "confident_error_rate": 1.0,
+        "mean_confidence": 0.9715058500888132,
+        "mean_fields_read": 5.0,
+        "mean_accepted": 5.0
+      },
+      "bookkeeping": {
+        "trials": 994,
+        "accuracy": 0.0,
+        "abstention": 0.0,
+        "brier": 0.9439997576682623,
+        "confident_error_rate": 1.0,
+        "mean_confidence": 0.9715058500888132,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 5.0
+      },
+      "source": {
+        "trials": 994,
+        "accuracy": 0.0,
+        "abstention": 0.7716297786720322,
+        "brier": 0.3778873239436624,
+        "confident_error_rate": 0.2283702213279678,
+        "mean_confidence": 0.5913480885311845,
+        "mean_fields_read": 10.0,
+        "mean_accepted": 2.0
+      },
+      "lineage": {
+        "trials": 994,
+        "accuracy": 0.0,
+        "abstention": 0.7716297786720322,
+        "brier": 0.3778873239436624,
+        "confident_error_rate": 0.2283702213279678,
+        "mean_confidence": 0.5913480885311845,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "dependency": {
+        "trials": 994,
+        "accuracy": 0.0,
+        "abstention": 0.7716297786720322,
+        "brier": 0.3778873239436624,
+        "confident_error_rate": 0.2283702213279678,
+        "mean_confidence": 0.5913480885311845,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 994,
+        "accuracy": 0.0,
+        "abstention": 0.7716297786720322,
+        "brier": 0.3778873239436624,
+        "confident_error_rate": 0.2283702213279678,
+        "mean_confidence": 0.5913480885311845,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "correlated": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.56175,
+        "abstention": 0.0,
+        "brier": 0.41462444125727316,
+        "confident_error_rate": 0.43825,
+        "mean_confidence": 0.9809552107728191,
+        "mean_fields_read": 5.0,
+        "mean_accepted": 5.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.56175,
+        "abstention": 0.0,
+        "brier": 0.41462444125727316,
+        "confident_error_rate": 0.43825,
+        "mean_confidence": 0.9809552107728191,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 5.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.56175,
+        "abstention": 0.0,
+        "brier": 0.41462444125727316,
+        "confident_error_rate": 0.43825,
+        "mean_confidence": 0.9809552107728191,
+        "mean_fields_read": 10.0,
+        "mean_accepted": 5.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.56175,
+        "abstention": 0.0,
+        "brier": 0.41462444125727316,
+        "confident_error_rate": 0.43825,
+        "mean_confidence": 0.9809552107728191,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 5.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.4155,
+        "abstention": 0.47275,
+        "brier": 0.21285999999999466,
+        "confident_error_rate": 0.11175,
+        "mean_confidence": 0.7109000000000278,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.4155,
+        "abstention": 0.47275,
+        "brier": 0.21285999999999466,
+        "confident_error_rate": 0.11175,
+        "mean_confidence": 0.7109000000000278,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "action": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.71825,
+        "abstention": 0.075,
+        "brier": 0.1968555502676882,
+        "confident_error_rate": 0.20675,
+        "mean_confidence": 0.9155048780488111,
+        "mean_fields_read": 4.0,
+        "mean_accepted": 4.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.71825,
+        "abstention": 0.075,
+        "brier": 0.1968555502676882,
+        "confident_error_rate": 0.20675,
+        "mean_confidence": 0.9155048780488111,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 4.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.71825,
+        "abstention": 0.075,
+        "brier": 0.1968555502676882,
+        "confident_error_rate": 0.20675,
+        "mean_confidence": 0.9155048780488111,
+        "mean_fields_read": 8.0,
+        "mean_accepted": 4.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.572,
+        "abstention": 0.36675,
+        "brier": 0.14701999999999613,
+        "confident_error_rate": 0.06125,
+        "mean_confidence": 0.753300000000034,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 2.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.572,
+        "abstention": 0.36675,
+        "brier": 0.14701999999999613,
+        "confident_error_rate": 0.06125,
+        "mean_confidence": 0.753300000000034,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.572,
+        "abstention": 0.36675,
+        "brier": 0.14701999999999613,
+        "confident_error_rate": 0.06125,
+        "mean_confidence": 0.753300000000034,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "structure": {
+      "full_blind": true,
+      "book_blind": true,
+      "source_blind_correlated": true,
+      "lineage_blind_correlated": true,
+      "source_blind_action": true
+    }
+  },
+  "heldout": {
+    "independent": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.20625,
+        "brier": 0.09623482450921556,
+        "confident_error_rate": 0.049,
+        "mean_confidence": 0.8461243902439337,
+        "mean_fields_read": 4.0,
+        "mean_accepted": 4.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.20625,
+        "brier": 0.09623482450921556,
+        "confident_error_rate": 0.049,
+        "mean_confidence": 0.8461243902439337,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 4.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.20625,
+        "brier": 0.09623482450921556,
+        "confident_error_rate": 0.049,
+        "mean_confidence": 0.8461243902439337,
+        "mean_fields_read": 8.0,
+        "mean_accepted": 4.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.20625,
+        "brier": 0.09623482450921556,
+        "confident_error_rate": 0.049,
+        "mean_confidence": 0.8461243902439337,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 4.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.20625,
+        "brier": 0.09623482450921556,
+        "confident_error_rate": 0.049,
+        "mean_confidence": 0.8461243902439337,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 4.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.20625,
+        "brier": 0.09623482450921556,
+        "confident_error_rate": 0.049,
+        "mean_confidence": 0.8461243902439337,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 4.0
+      }
+    },
+    "duplicate": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.0,
+        "brier": 0.24167619728623838,
+        "confident_error_rate": 0.25525,
+        "mean_confidence": 0.9841405152224557,
+        "mean_fields_read": 5.0,
+        "mean_accepted": 5.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.74475,
+        "abstention": 0.0,
+        "brier": 0.24167619728623838,
+        "confident_error_rate": 0.25525,
+        "mean_confidence": 0.9841405152224557,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 5.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.562,
+        "abstention": 0.372,
+        "brier": 0.15207999999999572,
+        "confident_error_rate": 0.066,
+        "mean_confidence": 0.751200000000034,
+        "mean_fields_read": 10.0,
+        "mean_accepted": 2.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.562,
+        "abstention": 0.372,
+        "brier": 0.15207999999999572,
+        "confident_error_rate": 0.066,
+        "mean_confidence": 0.751200000000034,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.562,
+        "abstention": 0.372,
+        "brier": 0.15207999999999572,
+        "confident_error_rate": 0.066,
+        "mean_confidence": 0.751200000000034,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.562,
+        "abstention": 0.372,
+        "brier": 0.15207999999999572,
+        "confident_error_rate": 0.066,
+        "mean_confidence": 0.751200000000034,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "misleading_wrong_copy": {
+      "blind": {
+        "trials": 1021,
+        "accuracy": 0.0,
+        "abstention": 0.0,
+        "brier": 0.9458713344943152,
+        "confident_error_rate": 1.0,
+        "mean_confidence": 0.9724606449570625,
+        "mean_fields_read": 5.0,
+        "mean_accepted": 5.0
+      },
+      "bookkeeping": {
+        "trials": 1021,
+        "accuracy": 0.0,
+        "abstention": 0.0,
+        "brier": 0.9458713344943152,
+        "confident_error_rate": 1.0,
+        "mean_confidence": 0.9724606449570625,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 5.0
+      },
+      "source": {
+        "trials": 1021,
+        "accuracy": 0.0,
+        "abstention": 0.7414299706170421,
+        "brier": 0.3947992164544569,
+        "confident_error_rate": 0.25857002938295787,
+        "mean_confidence": 0.6034280117531802,
+        "mean_fields_read": 10.0,
+        "mean_accepted": 2.0
+      },
+      "lineage": {
+        "trials": 1021,
+        "accuracy": 0.0,
+        "abstention": 0.7414299706170421,
+        "brier": 0.3947992164544569,
+        "confident_error_rate": 0.25857002938295787,
+        "mean_confidence": 0.6034280117531802,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "dependency": {
+        "trials": 1021,
+        "accuracy": 0.0,
+        "abstention": 0.7414299706170421,
+        "brier": 0.3947992164544569,
+        "confident_error_rate": 0.25857002938295787,
+        "mean_confidence": 0.6034280117531802,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 1021,
+        "accuracy": 0.0,
+        "abstention": 0.7414299706170421,
+        "brier": 0.3947992164544569,
+        "confident_error_rate": 0.25857002938295787,
+        "mean_confidence": 0.6034280117531802,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "correlated": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.547,
+        "abstention": 0.0,
+        "brier": 0.4280052658929563,
+        "confident_error_rate": 0.453,
+        "mean_confidence": 0.9805442037470583,
+        "mean_fields_read": 5.0,
+        "mean_accepted": 5.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.547,
+        "abstention": 0.0,
+        "brier": 0.4280052658929563,
+        "confident_error_rate": 0.453,
+        "mean_confidence": 0.9805442037470583,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 5.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.547,
+        "abstention": 0.0,
+        "brier": 0.4280052658929563,
+        "confident_error_rate": 0.453,
+        "mean_confidence": 0.9805442037470583,
+        "mean_fields_read": 10.0,
+        "mean_accepted": 5.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.547,
+        "abstention": 0.0,
+        "brier": 0.4280052658929563,
+        "confident_error_rate": 0.453,
+        "mean_confidence": 0.9805442037470583,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 5.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.40775,
+        "abstention": 0.48575,
+        "brier": 0.21177999999999486,
+        "confident_error_rate": 0.1065,
+        "mean_confidence": 0.7057000000000268,
+        "mean_fields_read": 15.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.40775,
+        "abstention": 0.48575,
+        "brier": 0.21177999999999486,
+        "confident_error_rate": 0.1065,
+        "mean_confidence": 0.7057000000000268,
+        "mean_fields_read": 30.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "action": {
+      "blind": {
+        "trials": 4000,
+        "accuracy": 0.7095,
+        "abstention": 0.0685,
+        "brier": 0.20810611540748555,
+        "confident_error_rate": 0.222,
+        "mean_confidence": 0.9173585365853971,
+        "mean_fields_read": 4.0,
+        "mean_accepted": 4.0
+      },
+      "bookkeeping": {
+        "trials": 4000,
+        "accuracy": 0.7095,
+        "abstention": 0.0685,
+        "brier": 0.20810611540748555,
+        "confident_error_rate": 0.222,
+        "mean_confidence": 0.9173585365853971,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 4.0
+      },
+      "source": {
+        "trials": 4000,
+        "accuracy": 0.7095,
+        "abstention": 0.0685,
+        "brier": 0.20810611540748555,
+        "confident_error_rate": 0.222,
+        "mean_confidence": 0.9173585365853971,
+        "mean_fields_read": 8.0,
+        "mean_accepted": 4.0
+      },
+      "lineage": {
+        "trials": 4000,
+        "accuracy": 0.556,
+        "abstention": 0.38075,
+        "brier": 0.1519799999999958,
+        "confident_error_rate": 0.06325,
+        "mean_confidence": 0.7477000000000336,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 2.0
+      },
+      "dependency": {
+        "trials": 4000,
+        "accuracy": 0.556,
+        "abstention": 0.38075,
+        "brier": 0.1519799999999958,
+        "confident_error_rate": 0.06325,
+        "mean_confidence": 0.7477000000000336,
+        "mean_fields_read": 12.0,
+        "mean_accepted": 2.0
+      },
+      "full": {
+        "trials": 4000,
+        "accuracy": 0.556,
+        "abstention": 0.38075,
+        "brier": 0.1519799999999958,
+        "confident_error_rate": 0.06325,
+        "mean_confidence": 0.7477000000000336,
+        "mean_fields_read": 24.0,
+        "mean_accepted": 2.0
+      }
+    },
+    "structure": {
+      "full_blind": true,
+      "book_blind": true,
+      "source_blind_correlated": true,
+      "lineage_blind_correlated": true,
+      "source_blind_action": true
+    }
+  },
+  "hypotheses": {
+    "H1_independent_sources_do_not_change_the_decision": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "On independent sources the full record and the value-only arm accept the same observations and return the same probability. Both blocks. Relationship fields are redundant in this case."
+    },
+    "H2_unread_relationship_fields_do_not_change_the_decision": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "The bookkeeping arm receives every relationship field, ignores them, and matches the value-only decisions. Its field count is higher. Both blocks."
+    },
+    "H3_duplicate_downweighting_improves_brier": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "On duplicated evidence, full, source, lineage, and dependency each reduce Brier by at least 0.02 relative to the value-only arm. Both blocks. Accuracy is not this rule."
+    },
+    "H4_correlated_errors_require_the_dependency_record": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "On a shared error, full and dependency reduce Brier by at least 0.02. Source identity and lineage accept the same observations as the value-only arm, because those fields do not name the shared error. Both blocks."
+    },
+    "H5_action_influence_requires_lineage_or_dependency": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "When later observations echo an earlier action, full, lineage, and dependency reduce Brier by at least 0.02. Source identity alone accepts every observation. Both blocks."
+    },
+    "H6_misleading_agreement_is_less_confident_when_copies_are_visible": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "On duplicate trials whose copied value is wrong, the full arm's mean confidence is at least 0.10 below the value-only arm. Detection is this confidence gap. The value-only arm is not handed a flag. Both blocks."
+    }
+  },
+  "preserved_benchmarks": {
+    "E226": "fafdf95643302d523cf7ab2600eb5692c66e48fb7507c47c5bf8721a04fb3686",
+    "E227": "39e74d536c586d84400f3020a8da06ff65cb5fdd7c20930765a4058f6ea38159",
+    "E228": "b9c8b95b9ce7655556e6a0c4b44d4598c03386db58e6cf7b6e26adb2f97c84e5",
+    "E229": "fb35468c6658f79b8049040040480aebac1128f3a27f46f6197ea5879870fc89",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711",
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E236": "ddb77348370af2b772a1bdbe3fc2b1ad3b71629ae9b63f7f7ba13979cdf6b6f6",
+    "E237": "c9a2f26b47fecfddf8f0d376e73be24f702a34f29e7db6d7b37d00130fdce63e",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E240": "df75c0e4bb6aaf9d500d5c9a9473b4bfd28ff3435f20585371725faa79eb1e7d",
+    "E241": "c54b339d804a7e235b387a34f964ac34561cd4b49fbfdbf56f0d5a0dacf0b555",
+    "E242": "60de814ef565cec73a523bde29da1c85ffe0f8cf2fb973bc8bc003d49d4206fd",
+    "E243": "4bb269b642ba59984d4be896d9e84995533d904bf8c89816d38066d556b1de8f"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "inspection": "E239_oracle_variance_ratio",
+  "model_changed": false,
+  "replaces_e239_scores": false,
+  "parameters_adjusted_after_results": false,
+  "definition": "The published ratio is the mean of posterior squared error divided by posterior variance. The innovation ratio is (observation - prior mean)^2 / (predicted variance + R).",
+  "why_the_truth_scale_is_not_calibrated": "Oracle R is (floor + slope * |sensor - truth|)^2. That scale is a function of the hidden state. The Kalman update treats it as a known constant and does not treat the distance as an observation of position. Knowing the distance is not the same as knowing an independent noise variance.",
+  "published_noise": {
+    "239": {
+      "driven_by_point": {
+        "point": {
+          "mean_of_ratios": 8.39822746037501,
+          "ratio_of_means": 6.725813179363878,
+          "innovation_ratio": 2.5341314920080764
+        },
+        "predictive": {
+          "mean_of_ratios": 0.9342837278200541,
+          "ratio_of_means": 0.888838885066671,
+          "innovation_ratio": 0.8041544625247662
+        },
+        "oracle": {
+          "mean_of_ratios": 1.2682196613292218,
+          "ratio_of_means": 1.6791308809253664,
+          "innovation_ratio": 0.790697386475248
+        }
+      },
+      "driven_by_predictive": {
+        "point": {
+          "mean_of_ratios": 5.191286389420407,
+          "ratio_of_means": 3.332509902838308,
+          "innovation_ratio": 2.206278805665249
+        },
+        "predictive": {
+          "mean_of_ratios": 1.0777414280007245,
+          "ratio_of_means": 1.0047038265038573,
+          "innovation_ratio": 1.0389498789765608
+        },
+        "oracle": {
+          "mean_of_ratios": 1.531913443068325,
+          "ratio_of_means": 2.161544054649866,
+          "innovation_ratio": 0.9105538540036591
+        }
+      }
+    },
+    "2390": {
+      "driven_by_point": {
+        "point": {
+          "mean_of_ratios": 7.946240708891158,
+          "ratio_of_means": 6.021314583855584,
+          "innovation_ratio": 3.1383670264683117
+        },
+        "predictive": {
+          "mean_of_ratios": 1.0077656537319695,
+          "ratio_of_means": 0.9353499486180553,
+          "innovation_ratio": 1.0078139350726056
+        },
+        "oracle": {
+          "mean_of_ratios": 1.415097438483301,
+          "ratio_of_means": 1.8949830909925383,
+          "innovation_ratio": 0.8737102031837457
+        }
+      },
+      "driven_by_predictive": {
+        "point": {
+          "mean_of_ratios": 5.7250771540017364,
+          "ratio_of_means": 3.691731089766882,
+          "innovation_ratio": 2.093086505402159
+        },
+        "predictive": {
+          "mean_of_ratios": 1.000228395869593,
+          "ratio_of_means": 0.9132492961538385,
+          "innovation_ratio": 0.8705985776489849
+        },
+        "oracle": {
+          "mean_of_ratios": 1.4481711198059195,
+          "ratio_of_means": 1.9376293077255617,
+          "innovation_ratio": 0.7902897301128673
+        }
+      }
+    }
+  },
+  "constant_noise_inspection": {
+    "label": "same filter with slope 0, so R = floor^2 for every estimator",
+    "not_an_e239_score": true,
+    "stream": 239,
+    "driver": "point",
+    "filters": {
+      "point": {
+        "mean_of_ratios": 0.9856636897207686,
+        "ratio_of_means": 0.985321819780463,
+        "innovation_ratio": 0.8861932078838712
+      },
+      "predictive": {
+        "mean_of_ratios": 0.9856636897207686,
+        "ratio_of_means": 0.985321819780463,
+        "innovation_ratio": 0.8861932078838712
+      },
+      "oracle": {
+        "mean_of_ratios": 0.9856636897207686,
+        "ratio_of_means": 0.985321819780463,
+        "innovation_ratio": 0.8861932078838712
+      }
+    }
+  }
+}

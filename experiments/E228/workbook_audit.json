@@ -1,0 +1,2418 @@
+{
+  "path": "<local-path-redacted>",
+  "sha256": "409248e0f48fc8382bfb21819d2cf0b2c06000f341ad92c15bb237b28e765b63",
+  "byte_length": 109830,
+  "sheet_count": 16,
+  "sheets": [
+    {
+      "name": "Exp 1-1",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 60,
+      "columns": [
+        "Order",
+        "Colony",
+        "Trial no.",
+        "Number of bees on the dance floor",
+        "Number of returning bees  per 10 min",
+        "Number of foragers that returned to the nest and danced each 10 min",
+        "Dancing propensity  (% of returning foragers that danced)",
+        "Distance (m)",
+        "Audience size & phase",
+        "Number of dance followers",
+        "Phase order",
+        "Order2",
+        "Treatment order"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 1.0,
+          "max": 60.0,
+          "mean": 30.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 60,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "Trial no.": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 5,
+          "min": 1.0,
+          "max": 5.0,
+          "mean": 3.0
+        },
+        "Number of bees on the dance floor": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 52,
+          "min": 30.0,
+          "max": 271.0,
+          "mean": 173.08333333333334
+        },
+        "Number of returning bees  per 10 min": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 25,
+          "min": 14.0,
+          "max": 52.0,
+          "mean": 32.38333333333333
+        },
+        "Number of foragers that returned to the nest and danced each 10 min": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 26,
+          "min": 0.0,
+          "max": 31.0,
+          "mean": 11.483333333333333
+        },
+        "Dancing propensity  (% of returning foragers that danced)": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 37,
+          "min": 0.0,
+          "max": 69.0,
+          "mean": 33.21666666666667
+        },
+        "Distance (m)": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 1,
+          "min": 500.0,
+          "max": 500.0,
+          "mean": 500.0
+        },
+        "Audience size & phase": {
+          "dtype": "str",
+          "non_null": 60,
+          "null": 0,
+          "unique": 4,
+          "values": [
+            "High control",
+            "Medium",
+            "Low",
+            "High recovery"
+          ]
+        },
+        "Number of dance followers": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 48,
+          "min": 0.0,
+          "max": 244.0,
+          "mean": 71.58466666666666
+        },
+        "Phase order": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 4,
+          "min": 1.0,
+          "max": 4.0,
+          "mean": 2.5
+        },
+        "Order2": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 20,
+          "min": 1.0,
+          "max": 20.0,
+          "mean": 10.5
+        },
+        "Treatment order": {
+          "dtype": "str",
+          "non_null": 15,
+          "null": 45,
+          "unique": 2,
+          "values": [
+            "L-Hrecovery",
+            "M-Hrecovery"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Exp 1-2 & Control analysis 2",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 72,
+      "columns": [
+        "Order",
+        "Colony",
+        "Bee ID",
+        "Distance (m)",
+        "Number of bees on the dance floor",
+        "Rotated mean waggle angles (degrees)",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return phase durations (ms)",
+        "Return phase durations stdev (ms)",
+        "Return phase durations CV",
+        "Number of dance followers",
+        "Number of trophallactic contacts",
+        "Duration of trophallactic contacts (s)",
+        "Mean trophallactic contact duration (s)",
+        "Unloading delay time (s)",
+        "Audience size & phase",
+        "Phase order",
+        "Order 2",
+        "Treatment order"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 72,
+          "min": 1.0,
+          "max": 72.0,
+          "mean": 36.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "Bee ID": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 72
+        },
+        "Distance (m)": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 1,
+          "min": 500.0,
+          "max": 500.0,
+          "mean": 500.0
+        },
+        "Number of bees on the dance floor": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 55,
+          "min": 24.0,
+          "max": 263.0,
+          "mean": 169.11111111111111
+        },
+        "Rotated mean waggle angles (degrees)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 67,
+          "min": 66.7666666666667,
+          "max": 130.5,
+          "mean": 102.5570138888889
+        },
+        "Waggle run angle standard deviation": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 66,
+          "min": 2.07,
+          "max": 26.85,
+          "mean": 11.797500000000001
+        },
+        "Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 48,
+          "min": 633.33,
+          "max": 1206.67,
+          "mean": 926.5559722222222
+        },
+        "Waggle run durations stdev": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 63,
+          "min": 25.3,
+          "max": 274.13,
+          "mean": 146.16972222222225
+        },
+        "Waggle run durations CV": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 23,
+          "min": 0.03,
+          "max": 0.27,
+          "mean": 0.15930555555555556
+        },
+        "Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 33,
+          "min": 7.17,
+          "max": 12.83,
+          "mean": 9.762916666666667
+        },
+        "Number of waggles per waggle run (stdev)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 37,
+          "min": 0.41,
+          "max": 3.33,
+          "mean": 1.4694444444444446
+        },
+        "Number of waggles per waggle run CV": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 22,
+          "min": 0.04,
+          "max": 0.32,
+          "mean": 0.15222222222222223
+        },
+        "Return phase durations (ms)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 63,
+          "min": 1366.67,
+          "max": 3300.0,
+          "mean": 1886.9906944444447
+        },
+        "Return phase durations stdev (ms)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 70,
+          "min": 132.66,
+          "max": 1745.53,
+          "mean": 366.9244444444444
+        },
+        "Return phase durations CV": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 28,
+          "min": 0.07,
+          "max": 0.53,
+          "mean": 0.18513888888888885
+        },
+        "Number of dance followers": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 26,
+          "min": 1.5,
+          "max": 5.83,
+          "mean": 3.3518055555555555
+        },
+        "Number of trophallactic contacts": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 20,
+          "min": 2.0,
+          "max": 29.0,
+          "mean": 9.305555555555555
+        },
+        "Duration of trophallactic contacts (s)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 71,
+          "min": 2.476,
+          "max": 46.532,
+          "mean": 29.497597222222225
+        },
+        "Mean trophallactic contact duration (s)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 71,
+          "min": 0.825333333333333,
+          "max": 13.8455,
+          "mean": 4.215379020941534
+        },
+        "Unloading delay time (s)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 71,
+          "min": 0.845,
+          "max": 51.867,
+          "mean": 12.189638888888888
+        },
+        "Audience size & phase": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 4,
+          "values": [
+            "High control",
+            "Medium",
+            "High recovery",
+            "Low"
+          ]
+        },
+        "Phase order": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 4,
+          "min": 1.0,
+          "max": 4.0,
+          "mean": 2.5
+        },
+        "Order 2": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 24,
+          "min": 1.0,
+          "max": 24.0,
+          "mean": 12.5
+        },
+        "Treatment order": {
+          "dtype": "str",
+          "non_null": 18,
+          "null": 54,
+          "unique": 2,
+          "values": [
+            "L-Hrecovery",
+            "M-Hrecovery"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Exp 1-3",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 72,
+      "columns": [
+        "Order",
+        "Colony",
+        "BeeID",
+        "Time spent on the dance floor (s)",
+        "Number of waggle runs     ",
+        "Unloading delay time (s)",
+        "Number of trophallactic contacts",
+        "Duration of trophallactic contacts (s)",
+        "Number of total follower bees",
+        "Followers per waggle run",
+        "Number of bees on the dance floor",
+        "Audience size & phase",
+        "Phase order",
+        "Order2",
+        "Treatment order"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 72,
+          "min": 1.0,
+          "max": 72.0,
+          "mean": 36.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "BeeID": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 72
+        },
+        "Time spent on the dance floor (s)": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 57,
+          "min": 74.0,
+          "max": 247.0,
+          "mean": 129.40277777777777
+        },
+        "Number of waggle runs     ": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 33,
+          "min": 6.0,
+          "max": 53.0,
+          "mean": 20.666666666666668
+        },
+        "Unloading delay time (s)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 71,
+          "min": 0.845,
+          "max": 51.867,
+          "mean": 12.189638888888888
+        },
+        "Number of trophallactic contacts": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 20,
+          "min": 2.0,
+          "max": 29.0,
+          "mean": 9.305555555555555
+        },
+        "Duration of trophallactic contacts (s)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 71,
+          "min": 2.476,
+          "max": 46.532,
+          "mean": 29.497597222222225
+        },
+        "Number of total follower bees": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 55,
+          "min": 6.0,
+          "max": 186.0,
+          "mean": 53.833333333333336
+        },
+        "Followers per waggle run": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 63,
+          "min": 0.857142857142857,
+          "max": 4.08333333333333,
+          "mean": 2.232910710069436
+        },
+        "Number of bees on the dance floor": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 55,
+          "min": 10.0,
+          "max": 277.0,
+          "mean": 169.97222222222223
+        },
+        "Audience size & phase": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 4,
+          "values": [
+            "High control",
+            "Medium",
+            "Low",
+            "High recovery"
+          ]
+        },
+        "Phase order": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 4,
+          "min": 1.0,
+          "max": 4.0,
+          "mean": 2.5
+        },
+        "Order2": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 24,
+          "min": 1.0,
+          "max": 24.0,
+          "mean": 12.5
+        },
+        "Treatment order": {
+          "dtype": "str",
+          "non_null": 18,
+          "null": 54,
+          "unique": 2,
+          "values": [
+            "L-Hrecovery",
+            "M-Hrecovery"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Exp 1-4 same follower VS phase",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 21,
+      "columns": [
+        "Order",
+        "Colony",
+        "Bee ID",
+        "Distance (m)",
+        "Number of bees on the dance floor",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return run durations (ms)",
+        "Return run durations stdev (ms)",
+        "Return run durations CV",
+        "Number of dance followers",
+        "Audience size & phase"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 21,
+          "min": 1.0,
+          "max": 71.0,
+          "mean": 31.047619047619047
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 21,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "B",
+            "A",
+            "C"
+          ]
+        },
+        "Bee ID": {
+          "dtype": "str",
+          "non_null": 21,
+          "null": 0,
+          "unique": 21
+        },
+        "Distance (m)": {
+          "dtype": "int64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 1,
+          "min": 500.0,
+          "max": 500.0,
+          "mean": 500.0
+        },
+        "Number of bees on the dance floor": {
+          "dtype": "int64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 18,
+          "min": 124.0,
+          "max": 263.0,
+          "mean": 193.8095238095238
+        },
+        "Waggle run angle standard deviation": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 21,
+          "min": 4.23,
+          "max": 22.53,
+          "mean": 10.760952380952384
+        },
+        "Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 21,
+          "min": 713.33,
+          "max": 1206.67,
+          "mean": 967.3014285714287
+        },
+        "Waggle run durations stdev": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 20,
+          "min": 25.3,
+          "max": 211.28,
+          "mean": 128.22380952380954
+        },
+        "Waggle run durations CV": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 13,
+          "min": 0.03,
+          "max": 0.25,
+          "mean": 0.13476190476190472
+        },
+        "Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 17,
+          "min": 8.17,
+          "max": 12.5,
+          "mean": 10.174761904761905
+        },
+        "Number of waggles per waggle run (stdev)": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 15,
+          "min": 0.52,
+          "max": 2.64,
+          "mean": 1.3904761904761902
+        },
+        "Number of waggles per waggle run CV": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 13,
+          "min": 0.06,
+          "max": 0.32,
+          "mean": 0.1380952380952381
+        },
+        "Return run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 18,
+          "min": 1366.67,
+          "max": 3026.67,
+          "mean": 1896.6028571428574
+        },
+        "Return run durations stdev (ms)": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 21,
+          "min": 169.71,
+          "max": 1219.75,
+          "mean": 369.1919047619047
+        },
+        "Return run durations CV": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 15,
+          "min": 0.09,
+          "max": 0.4,
+          "mean": 0.18523809523809526
+        },
+        "Number of dance followers": {
+          "dtype": "float64",
+          "non_null": 21,
+          "null": 0,
+          "unique": 7,
+          "min": 2.83,
+          "max": 5.17,
+          "mean": 3.540952380952381
+        },
+        "Audience size & phase": {
+          "dtype": "str",
+          "non_null": 21,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "Medium",
+            "High control"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Exp 1-6  dance trajectory",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 59,
+      "columns": [
+        "Order",
+        "BeeID",
+        "Colony",
+        "Phase",
+        "Waggle duration mean (s)",
+        "Waggle duration (stdv)",
+        "Waggle duration CV",
+        "Waggle distance mean (cm)",
+        "Waggle distance (stdv)",
+        "Waggle distance CV",
+        "Return duration mean(s)",
+        "Return duration (stdv)",
+        "Return duration CV",
+        "Return distance mean (cm)",
+        "Return distance (stdv)",
+        "Return distance CV",
+        "Duration of the first six waggle runs\uff08s\uff09",
+        "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09",
+        "Mean run waggle speed (cm/s)",
+        "Mean return duration speed (cm/s)"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 1.0,
+          "max": 59.0,
+          "mean": 30.0
+        },
+        "BeeID": {
+          "dtype": "str",
+          "non_null": 59,
+          "null": 0,
+          "unique": 58
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 59,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "Phase": {
+          "dtype": "str",
+          "non_null": 59,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "High control",
+            "Low"
+          ]
+        },
+        "Waggle duration mean (s)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 56,
+          "min": 0.5,
+          "max": 1.21633333333333,
+          "mean": 0.935442372881356
+        },
+        "Waggle duration (stdv)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 56,
+          "min": 0.0829457654133109,
+          "max": 0.681622304994978,
+          "mean": 0.2996212167023229
+        },
+        "Waggle duration CV": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 0.0943396226415094,
+          "max": 0.693152855248015,
+          "mean": 0.3277944607410937
+        },
+        "Waggle distance mean (cm)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 57,
+          "min": 0.954666666666667,
+          "max": 3.02316666666667,
+          "mean": 1.8705206299435027
+        },
+        "Waggle distance (stdv)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 58,
+          "min": 0.368870934971389,
+          "max": 1.94,
+          "mean": 0.8325449227117832
+        },
+        "Waggle distance CV": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 0.158273381294964,
+          "max": 0.989795918367347,
+          "mean": 0.4510369448920137
+        },
+        "Return duration mean(s)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 58,
+          "min": 1.31,
+          "max": 7.76,
+          "mean": 2.9932723163841803
+        },
+        "Return duration (stdv)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 0.10851866198954,
+          "max": 9.43,
+          "mean": 2.180106408025915
+        },
+        "Return duration CV": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 0.07390265730696,
+          "max": 2.13316582914573,
+          "mean": 0.5654359135397136
+        },
+        "Return distance mean (cm)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 1.68,
+          "max": 9.5582,
+          "mean": 4.064848645197739
+        },
+        "Return distance (stdv)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 0.161096244524818,
+          "max": 8.49013132996186,
+          "mean": 2.7335478235101665
+        },
+        "Return distance CV": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 0.0809935869908587,
+          "max": 1.50287907869482,
+          "mean": 0.562674899864959
+        },
+        "Duration of the first six waggle runs\uff08s\uff09": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 13.5858,
+          "max": 51.72,
+          "mean": 23.57228813559322
+        },
+        "Distance covered by the waggle dancer during the first 6 waggle runs\uff08cm\uff09": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 17.5674,
+          "max": 70.3962,
+          "mean": 35.61221565084745
+        },
+        "Mean run waggle speed (cm/s)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 1.06585090967637,
+          "max": 3.30555555555556,
+          "mean": 2.015595406272524
+        },
+        "Mean return duration speed (cm/s)": {
+          "dtype": "float64",
+          "non_null": 59,
+          "null": 0,
+          "unique": 59,
+          "min": 0.58562091503268,
+          "max": 2.53954355440063,
+          "mean": 1.419667261036877
+        }
+      }
+    },
+    {
+      "name": "Exp 2-1",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 45,
+      "columns": [
+        "Order",
+        "Colony",
+        "Number of returning bees per 10 min",
+        "Number of foragers that returned to the nest and danced per 10 min",
+        "Dancing propensity  (% of returning foragers that danced)",
+        "Number of adult bees",
+        "Number of young bees",
+        "Percentage of young bees on the dance floor",
+        "Audience composition & phase",
+        "Number of dance followers",
+        "Phase order",
+        "Total audience",
+        "Order 2",
+        "Treatment order",
+        "\u2206Dancing propensity (Medium adults - Low adults)"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 45,
+          "min": 1.0,
+          "max": 45.0,
+          "mean": 23.0
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 45,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        "Number of returning bees per 10 min": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 22,
+          "min": 8.0,
+          "max": 40.0,
+          "mean": 19.977777777777778
+        },
+        "Number of foragers that returned to the nest and danced per 10 min": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 15,
+          "min": 0.0,
+          "max": 19.0,
+          "mean": 5.511111111111111
+        },
+        "Dancing propensity  (% of returning foragers that danced)": {
+          "dtype": "float64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 32,
+          "min": 0.0,
+          "max": 80.0,
+          "mean": 24.247333333333337
+        },
+        "Number of adult bees": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 36,
+          "min": 15.0,
+          "max": 123.0,
+          "mean": 63.888888888888886
+        },
+        "Number of young bees": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 25,
+          "min": 0.0,
+          "max": 90.0,
+          "mean": 39.77777777777778
+        },
+        "Percentage of young bees on the dance floor": {
+          "dtype": "float64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 31,
+          "min": 0.0,
+          "max": 85.71,
+          "mean": 38.10977777777777
+        },
+        "Audience composition & phase": {
+          "dtype": "str",
+          "non_null": 45,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "High adults",
+            "Low adults",
+            "Medium adults"
+          ]
+        },
+        "Number of dance followers": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 32,
+          "min": 0.0,
+          "max": 129.0,
+          "mean": 32.733333333333334
+        },
+        "Phase order": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 3,
+          "min": 1.0,
+          "max": 3.0,
+          "mean": 2.0
+        },
+        "Total audience": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 30,
+          "min": 85.0,
+          "max": 123.0,
+          "mean": 103.66666666666667
+        },
+        "Order 2": {
+          "dtype": "int64",
+          "non_null": 45,
+          "null": 0,
+          "unique": 15,
+          "min": 1.0,
+          "max": 15.0,
+          "mean": 8.0
+        },
+        "Treatment order": {
+          "dtype": "str",
+          "non_null": 15,
+          "null": 30,
+          "unique": 2,
+          "values": [
+            "Low adults\u2014Medium adults",
+            "Medium adults\u2014Low adults"
+          ]
+        },
+        "\u2206Dancing propensity (Medium adults - Low adults)": {
+          "dtype": "float64",
+          "non_null": 15,
+          "null": 30,
+          "unique": 15,
+          "min": 0.0,
+          "max": 37.04,
+          "mean": 15.626000000000003
+        }
+      }
+    },
+    {
+      "name": "Exp 2-2 & Control analysis 2",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 60,
+      "columns": [
+        "Order",
+        "Colony",
+        "Bee ID",
+        "Rotated mean waggle angle (degrees)",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return run durations (ms)",
+        "Return run durations stdev (ms)",
+        "Return run durations CV",
+        "Number of dance followers",
+        "Distance (m)",
+        "Total bees on dance floor",
+        "Proportion of young bees on the dance floor",
+        "Phase",
+        "Unloading delay time (s)",
+        "Number of trophallaxis contacts with adult bees",
+        "Number of trophallaxis contacts with young bees",
+        "Duration of trophallaxis contact with adult bees(s)",
+        "Duration of trophallaxis contact with young bees(s)"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 1.0,
+          "max": 60.0,
+          "mean": 30.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 60,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        "Bee ID": {
+          "dtype": "str",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60
+        },
+        "Rotated mean waggle angle (degrees)": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 11.2066666666667,
+          "max": 66.9833333333333,
+          "mean": 35.69997222222222
+        },
+        "Waggle run angle standard deviation": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 58,
+          "min": 3.36,
+          "max": 20.04,
+          "mean": 9.8085
+        },
+        "Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 58,
+          "min": 560.0,
+          "max": 1252.83,
+          "mean": 909.147
+        },
+        "Waggle run durations stdev": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 39.98,
+          "max": 401.34,
+          "mean": 150.66966666666667
+        },
+        "Waggle run durations CV": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 0.0504,
+          "max": 0.4538,
+          "mean": 0.1654733333333333
+        },
+        "Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 27,
+          "min": 6.33,
+          "max": 14.17,
+          "mean": 10.377833333333333
+        },
+        "Number of waggles per waggle run (stdev)": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 36,
+          "min": 0.41,
+          "max": 3.6,
+          "mean": 1.463
+        },
+        "Number of waggles per waggle run CV": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 52,
+          "min": 0.0417,
+          "max": 0.3043,
+          "mean": 0.140685
+        },
+        "Return run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 1407.0,
+          "max": 2624.0,
+          "mean": 1919.6101666666666
+        },
+        "Return run durations stdev (ms)": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 85.07,
+          "max": 659.05,
+          "mean": 268.0808333333334
+        },
+        "Return run durations CV": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 60,
+          "min": 0.0554,
+          "max": 0.324,
+          "mean": 0.13819833333333334
+        },
+        "Number of dance followers": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 21,
+          "min": 2.0,
+          "max": 6.0,
+          "mean": 3.4996666666666667
+        },
+        "Distance (m)": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 1,
+          "min": 500.0,
+          "max": 500.0,
+          "mean": 500.0
+        },
+        "Total bees on dance floor": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 29,
+          "min": 75.0,
+          "max": 128.0,
+          "mean": 104.2
+        },
+        "Proportion of young bees on the dance floor": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 16,
+          "min": 0.0,
+          "max": 0.56,
+          "mean": 0.19666666666666668
+        },
+        "Phase": {
+          "dtype": "str",
+          "non_null": 60,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "Medium adults",
+            "High adults"
+          ]
+        },
+        "Unloading delay time (s)": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 38,
+          "min": 0.0,
+          "max": 84.0,
+          "mean": 21.916666666666668
+        },
+        "Number of trophallaxis contacts with adult bees": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 20,
+          "min": 3.0,
+          "max": 28.0,
+          "mean": 12.116666666666667
+        },
+        "Number of trophallaxis contacts with young bees": {
+          "dtype": "int64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 4,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.45
+        },
+        "Duration of trophallaxis contact with adult bees(s)": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 31,
+          "min": 5.0,
+          "max": 59.4,
+          "mean": 33.89
+        },
+        "Duration of trophallaxis contact with young bees(s)": {
+          "dtype": "float64",
+          "non_null": 60,
+          "null": 0,
+          "unique": 8,
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 0.3466666666666667
+        }
+      }
+    },
+    {
+      "name": "Exp 2-3",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 96,
+      "columns": [
+        "Order",
+        "Colony",
+        "Audience composition & phase",
+        "Bee ID",
+        "Time spent on the dance floor (s)",
+        "Number of waggle runs      ",
+        "Unloading delay time (s)",
+        "Number of trophallaxis contacts with adult bees",
+        "Number of trophallaxis contacts with young bees",
+        "Duration of trophallaxis contact with adult bees(s)",
+        "Duration of trophallaxis contact with young bees(s)",
+        "Total duration of trophallactic contacts with all bees",
+        "Total trophallactic contacts with all bees"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 96,
+          "min": 1.0,
+          "max": 96.0,
+          "mean": 48.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 96,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        "Audience composition & phase": {
+          "dtype": "str",
+          "non_null": 96,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "Medium adults",
+            "High adults"
+          ]
+        },
+        "Bee ID": {
+          "dtype": "str",
+          "non_null": 96,
+          "null": 0,
+          "unique": 96
+        },
+        "Time spent on the dance floor (s)": {
+          "dtype": "int64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 64,
+          "min": 78.0,
+          "max": 325.0,
+          "mean": 132.34375
+        },
+        "Number of waggle runs      ": {
+          "dtype": "int64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 30,
+          "min": 6.0,
+          "max": 56.0,
+          "mean": 15.197916666666666
+        },
+        "Unloading delay time (s)": {
+          "dtype": "int64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 48,
+          "min": 0.0,
+          "max": 84.0,
+          "mean": 18.989583333333332
+        },
+        "Number of trophallaxis contacts with adult bees": {
+          "dtype": "int64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 21,
+          "min": 3.0,
+          "max": 28.0,
+          "mean": 11.53125
+        },
+        "Number of trophallaxis contacts with young bees": {
+          "dtype": "int64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 4,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 0.4375
+        },
+        "Duration of trophallaxis contact with adult bees(s)": {
+          "dtype": "float64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 36,
+          "min": 5.0,
+          "max": 59.4,
+          "mean": 33.12916666666667
+        },
+        "Duration of trophallaxis contact with young bees(s)": {
+          "dtype": "float64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 9,
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 0.3302083333333333
+        },
+        "Total duration of trophallactic contacts with all bees": {
+          "dtype": "float64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 41,
+          "min": 5.2,
+          "max": 60.0,
+          "mean": 33.459375
+        },
+        "Total trophallactic contacts with all bees": {
+          "dtype": "int64",
+          "non_null": 96,
+          "null": 0,
+          "unique": 22,
+          "min": 3.0,
+          "max": 30.0,
+          "mean": 11.96875
+        }
+      }
+    },
+    {
+      "name": "Exp2 Same # followers vs phase",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 49,
+      "columns": [
+        "Order",
+        "Colony",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run (stdev)",
+        "Number of waggles per waggle run CV",
+        "Return run durations (ms)",
+        "Return run durations stdev (ms)",
+        "Return run durations CV",
+        "Number of dance followers",
+        "Distance (m)",
+        "Total bees on dance floor",
+        "Proportion of young bees on the dance floor",
+        "Phase",
+        "Unnamed: 17"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 49,
+          "min": 1.0,
+          "max": 60.0,
+          "mean": 29.306122448979593
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 49,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        "Waggle run angle standard deviation": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 47,
+          "min": 3.36,
+          "max": 20.04,
+          "mean": 9.651632653061224
+        },
+        "Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 47,
+          "min": 560.0,
+          "max": 1252.83,
+          "mean": 911.1324489795919
+        },
+        "Waggle run durations stdev": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 49,
+          "min": 39.98,
+          "max": 401.34,
+          "mean": 150.92489795918368
+        },
+        "Waggle run durations CV": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 49,
+          "min": 0.0504,
+          "max": 0.4538,
+          "mean": 0.16559387755102042
+        },
+        "Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 25,
+          "min": 6.33,
+          "max": 14.17,
+          "mean": 10.391428571428571
+        },
+        "Number of waggles per waggle run (stdev)": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 29,
+          "min": 0.41,
+          "max": 3.6,
+          "mean": 1.429795918367347
+        },
+        "Number of waggles per waggle run CV": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 41,
+          "min": 0.0417,
+          "max": 0.3043,
+          "mean": 0.1376387755102041
+        },
+        "Return run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 49,
+          "min": 1407.0,
+          "max": 2624.0,
+          "mean": 1932.1626530612243
+        },
+        "Return run durations stdev (ms)": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 49,
+          "min": 85.07,
+          "max": 659.05,
+          "mean": 274.19591836734696
+        },
+        "Return run durations CV": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 49,
+          "min": 0.0605,
+          "max": 0.324,
+          "mean": 0.14028979591836735
+        },
+        "Number of dance followers": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 13,
+          "min": 2.33,
+          "max": 4.67,
+          "mean": 3.27530612244898
+        },
+        "Distance (m)": {
+          "dtype": "int64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 1,
+          "min": 500.0,
+          "max": 500.0,
+          "mean": 500.0
+        },
+        "Total bees on dance floor": {
+          "dtype": "int64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 26,
+          "min": 75.0,
+          "max": 128.0,
+          "mean": 104.85714285714286
+        },
+        "Proportion of young bees on the dance floor": {
+          "dtype": "float64",
+          "non_null": 49,
+          "null": 0,
+          "unique": 15,
+          "min": 0.0,
+          "max": 0.56,
+          "mean": 0.21061224489795918
+        },
+        "Phase": {
+          "dtype": "str",
+          "non_null": 49,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "Medium adults",
+            "High adults"
+          ]
+        },
+        "Unnamed: 17": {
+          "dtype": "float64",
+          "non_null": 3,
+          "null": 46,
+          "unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "name": "Ctrl 1  before after aspirator",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 30,
+      "columns": [
+        "Order",
+        "Colony",
+        "BeeID",
+        "Aspirator treatment",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run CV"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 30,
+          "null": 0,
+          "unique": 30,
+          "min": 1.0,
+          "max": 30.0,
+          "mean": 15.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 30,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        },
+        "BeeID": {
+          "dtype": "int64",
+          "non_null": 30,
+          "null": 0,
+          "unique": 15,
+          "min": 1.0,
+          "max": 15.0,
+          "mean": 8.0
+        },
+        "Aspirator treatment": {
+          "dtype": "str",
+          "non_null": 30,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "Before aspirator removed bees",
+            "After aspirator removed bees"
+          ]
+        },
+        "Waggle run angle standard deviation": {
+          "dtype": "float64",
+          "non_null": 30,
+          "null": 0,
+          "unique": 30,
+          "min": 2.51,
+          "max": 15.25,
+          "mean": 9.414280289914789
+        },
+        "Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 30,
+          "null": 0,
+          "unique": 26,
+          "min": 610.9,
+          "max": 902.0,
+          "mean": 723.5906666666666
+        },
+        "Waggle run durations CV": {
+          "dtype": "float64",
+          "non_null": 30,
+          "null": 0,
+          "unique": 14,
+          "min": 0.02,
+          "max": 0.25,
+          "mean": 0.13806666666666667
+        },
+        "Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 30,
+          "null": 0,
+          "unique": 25,
+          "min": 4.7,
+          "max": 9.0,
+          "mean": 7.092233333333334
+        },
+        "Number of waggles per waggle run CV": {
+          "dtype": "float64",
+          "non_null": 30,
+          "null": 0,
+          "unique": 14,
+          "min": 0.0,
+          "max": 0.25,
+          "mean": 0.12166666666666669
+        }
+      }
+    },
+    {
+      "name": "Ctrl 2 aspirator vs pinched",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 36,
+      "columns": [
+        "Order",
+        "Colony",
+        "Treatment",
+        "Number of  bees removed from comb in 1 min",
+        "Number of  bees fanning to removal device in 1 min",
+        "Number of  bees aggression to removal device in 1 min",
+        "Number of  bees lunging towards removal device in 1 min"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 36,
+          "null": 0,
+          "unique": 36,
+          "min": 1.0,
+          "max": 36.0,
+          "mean": 18.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 36,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        },
+        "Treatment": {
+          "dtype": "str",
+          "non_null": 36,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "Aspirator removal",
+            "Forceps removal"
+          ]
+        },
+        "Number of  bees removed from comb in 1 min": {
+          "dtype": "int64",
+          "non_null": 36,
+          "null": 0,
+          "unique": 23,
+          "min": 14.0,
+          "max": 175.0,
+          "mean": 77.83333333333333
+        },
+        "Number of  bees fanning to removal device in 1 min": {
+          "dtype": "int64",
+          "non_null": 36,
+          "null": 0,
+          "unique": 3,
+          "min": 0.0,
+          "max": 2.0,
+          "mean": 0.25
+        },
+        "Number of  bees aggression to removal device in 1 min": {
+          "dtype": "int64",
+          "non_null": 36,
+          "null": 0,
+          "unique": 8,
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 1.3888888888888888
+        },
+        "Number of  bees lunging towards removal device in 1 min": {
+          "dtype": "int64",
+          "non_null": 36,
+          "null": 0,
+          "unique": 10,
+          "min": 0.0,
+          "max": 12.0,
+          "mean": 3.138888888888889
+        }
+      }
+    },
+    {
+      "name": "Ctrl 3 SPME",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 54,
+      "columns": [
+        "Order",
+        "Component",
+        "Time/min",
+        "Colony",
+        "Trial",
+        "Treatment",
+        "Peak area"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 54,
+          "null": 0,
+          "unique": 54,
+          "min": 1.0,
+          "max": 54.0,
+          "mean": 27.5
+        },
+        "Component": {
+          "dtype": "str",
+          "non_null": 54,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "MB",
+            "IPA"
+          ]
+        },
+        "Time/min": {
+          "dtype": "float64",
+          "non_null": 54,
+          "null": 0,
+          "unique": 2,
+          "min": 2.964,
+          "max": 4.854,
+          "mean": 3.9090000000000007
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 54,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        },
+        "Trial": {
+          "dtype": "int64",
+          "non_null": 54,
+          "null": 0,
+          "unique": 9,
+          "min": 1.0,
+          "max": 9.0,
+          "mean": 5.0
+        },
+        "Treatment": {
+          "dtype": "str",
+          "non_null": 54,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "Control",
+            "Aspirator",
+            "Tweezer"
+          ]
+        },
+        "Peak area": {
+          "dtype": "float64",
+          "non_null": 54,
+          "null": 0,
+          "unique": 19,
+          "min": 0.0,
+          "max": 29.8,
+          "mean": 4.5
+        }
+      }
+    },
+    {
+      "name": "Ctrl 4 side AB",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 72,
+      "columns": [
+        "Order",
+        "BeeID",
+        "Colony",
+        "Comb",
+        "Waggle run angle standard deviation",
+        "Waggle run durations (ms)",
+        "Waggle run durations stdev",
+        "Waggle run durations CV",
+        "Number of waggles per waggle run",
+        "Number of waggles per waggle run standard deviation",
+        "Number of waggles per waggle run CV",
+        "Return phase durations (ms)",
+        "Return phase durations stdev (ms)",
+        "Return phase durations CV",
+        "Number of dance followers",
+        "Number of dance followers standard deviation",
+        "Number of dance followers CV",
+        "Number of bees on comb"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 72,
+          "min": 1.0,
+          "max": 72.0,
+          "mean": 36.5
+        },
+        "BeeID": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 36,
+          "min": 1.0,
+          "max": 36.0,
+          "mean": 18.5
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "H",
+            "I",
+            "J"
+          ]
+        },
+        "Comb": {
+          "dtype": "str",
+          "non_null": 72,
+          "null": 0,
+          "unique": 2,
+          "values": [
+            "Side A",
+            "Side B"
+          ]
+        },
+        "Waggle run angle standard deviation": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 71,
+          "min": 2.56,
+          "max": 29.25,
+          "mean": 10.830277777777777
+        },
+        "Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 47,
+          "min": 546.67,
+          "max": 1073.33,
+          "mean": 852.5179166666666
+        },
+        "Waggle run durations stdev": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 63,
+          "min": 41.31,
+          "max": 212.29,
+          "mean": 123.20347222222222
+        },
+        "Waggle run durations CV": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 70,
+          "min": 0.0484103453529115,
+          "max": 0.298717690745788,
+          "mean": 0.14646707565528322
+        },
+        "Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 30,
+          "min": 6.5,
+          "max": 12.5,
+          "mean": 9.785694444444445
+        },
+        "Number of waggles per waggle run standard deviation": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 35,
+          "min": 0.52,
+          "max": 2.86,
+          "mean": 1.2801388888888892
+        },
+        "Number of waggles per waggle run CV": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 61,
+          "min": 0.044,
+          "max": 0.290946083418108,
+          "mean": 0.13243437686217774
+        },
+        "Return phase durations (ms)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 57,
+          "min": 1140.0,
+          "max": 2186.67,
+          "mean": 1714.5655555555556
+        },
+        "Return phase durations stdev (ms)": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 72,
+          "min": 76.94,
+          "max": 741.67,
+          "mean": 276.2652777777778
+        },
+        "Return phase durations CV": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 72,
+          "min": 0.0425553097345133,
+          "max": 0.410655038392265,
+          "mean": 0.1582801584983245
+        },
+        "Number of dance followers": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 28,
+          "min": 1.0,
+          "max": 7.0,
+          "mean": 2.773888888888889
+        },
+        "Number of dance followers standard deviation": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 20,
+          "min": 0.0,
+          "max": 1.72,
+          "mean": 0.7525
+        },
+        "Number of dance followers CV": {
+          "dtype": "float64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 48,
+          "min": 0.0,
+          "max": 0.63,
+          "mean": 0.29933948194624105
+        },
+        "Number of bees on comb": {
+          "dtype": "int64",
+          "non_null": 72,
+          "null": 0,
+          "unique": 49,
+          "min": 348.0,
+          "max": 894.0,
+          "mean": 618.6805555555555
+        }
+      }
+    },
+    {
+      "name": "Ctrl Image J analysis",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 17,
+      "columns": [
+        "Order",
+        "Colony",
+        "BeeID",
+        "Group",
+        "Software",
+        "Waggle run divergence angle (deg)",
+        "Waggle run durations (ms)",
+        "Number of waggles per waggle run",
+        "Return phase durations (ms)",
+        "Software.1",
+        "ImageJ Waggle run standard deviation",
+        "ImageJ Waggle run durations (ms)",
+        "ImageJ Number of waggles per waggle run",
+        "ImageJ Return phase durations (ms)"
+      ],
+      "column_profiles": {
+        "Order": {
+          "dtype": "int64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 17,
+          "min": 1.0,
+          "max": 17.0,
+          "mean": 9.0
+        },
+        "Colony": {
+          "dtype": "str",
+          "non_null": 17,
+          "null": 0,
+          "unique": 3,
+          "values": [
+            "C4",
+            "C5",
+            "C6"
+          ]
+        },
+        "BeeID": {
+          "dtype": "int64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 17,
+          "min": 1.0,
+          "max": 17.0,
+          "mean": 9.0
+        },
+        "Group": {
+          "dtype": "int64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 3,
+          "min": 1.0,
+          "max": 3.0,
+          "mean": 2.1176470588235294
+        },
+        "Software": {
+          "dtype": "str",
+          "non_null": 17,
+          "null": 0,
+          "unique": 1,
+          "values": [
+            "Tracker"
+          ]
+        },
+        "Waggle run divergence angle (deg)": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 17,
+          "min": 2.07,
+          "max": 19.92,
+          "mean": 12.07294117647059
+        },
+        "Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 16,
+          "min": 633.33,
+          "max": 1112.0,
+          "mean": 931.5876470588236
+        },
+        "Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 14,
+          "min": 7.17,
+          "max": 12.17,
+          "mean": 9.987647058823528
+        },
+        "Return phase durations (ms)": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 16,
+          "min": 1366.67,
+          "max": 2546.67,
+          "mean": 1819.7058823529412
+        },
+        "Software.1": {
+          "dtype": "str",
+          "non_null": 17,
+          "null": 0,
+          "unique": 1,
+          "values": [
+            "Fiji  imageJ"
+          ]
+        },
+        "ImageJ Waggle run standard deviation": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 16,
+          "min": 3.09,
+          "max": 19.1,
+          "mean": 12.328823529411764
+        },
+        "ImageJ Waggle run durations (ms)": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 15,
+          "min": 653.33,
+          "max": 1120.0,
+          "mean": 931.7641176470588
+        },
+        "ImageJ Number of waggles per waggle run": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 14,
+          "min": 7.5,
+          "max": 12.17,
+          "mean": 9.977058823529413
+        },
+        "ImageJ Return phase durations (ms)": {
+          "dtype": "float64",
+          "non_null": 17,
+          "null": 0,
+          "unique": 17,
+          "min": 1340.0,
+          "max": 2620.0,
+          "mean": 1820.745294117647
+        }
+      }
+    },
+    {
+      "name": "Sample sizes table",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 23,
+      "columns": [
+        "Experiment",
+        "Description",
+        "Colonies used",
+        "Number of bees used in this experiment "
+      ],
+      "column_profiles": {
+        "Experiment": {
+          "dtype": "object",
+          "non_null": 6,
+          "null": 17,
+          "unique": 6,
+          "values": [
+            "1",
+            "2",
+            "Ctrl 1",
+            "Ctrl 2",
+            "Ctrl 3",
+            "Ctrl 4"
+          ]
+        },
+        "Description": {
+          "dtype": "str",
+          "non_null": 6,
+          "null": 17,
+          "unique": 6,
+          "values": [
+            "Altering total audience",
+            "Young bee experiment",
+            "Comparing dances before and after aspirator removal of followers",
+            "Comparing effects of aspiration vs. tweezer removal",
+            "Measuring alarm volatiles resulting from aspiration vs. tweezer removal",
+            "Different audiences in the same colony (side A vs. side B)"
+          ]
+        },
+        "Colonies used": {
+          "dtype": "str",
+          "non_null": 18,
+          "null": 5,
+          "unique": 12,
+          "values": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ]
+        },
+        "Number of bees used in this experiment ": {
+          "dtype": "float64",
+          "non_null": 18,
+          "null": 5,
+          "unique": 5,
+          "min": 6.0,
+          "max": 24.0,
+          "mean": 16.0
+        }
+      }
+    },
+    {
+      "name": "test",
+      "kind_heuristic": "unclassified_sheet",
+      "kind_note": "Heuristic from the sheet name only. It is not an experimental-role assignment.",
+      "rows": 0,
+      "columns": [],
+      "column_profiles": {}
+    }
+  ],
+  "experimental_unit": {
+    "status": "unresolved",
+    "reason": "The workbook audit does not assign colony, bee, dance, or trial identity unless a later reviewed data dictionary names that column."
+  },
+  "confirmatory_statistics": "not_computed"
+}

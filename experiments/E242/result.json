@@ -1,0 +1,371 @@
+{
+  "experiment_id": "E242",
+  "follows": "FQ-238",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_e238_scores": false,
+  "parameters_adjusted_after_results": false,
+  "speed_comparison": "unresolved",
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "references": [
+    {
+      "citation": "Myerscough, Proc. R. Soc. Lond. B 270:577-582, 2003",
+      "doi": "10.1098/rspb.2002.2293",
+      "pmid": "12769456",
+      "used": "Dance aging, cessation, and recruitment propagation are kept as separate events. Equations were not copied."
+    },
+    {
+      "citation": "Seeley, Visscher, Schlegel, Hogan, Franks, and Marshall, Science, 2012",
+      "pmid": "22157081",
+      "doi": "10.1126/science.1210361",
+      "used": "Targeted stop signals are a separate cross-inhibition mechanism. They are not implemented in this follow-up."
+    }
+  ],
+  "parameters": {
+    "n_scouts": 48,
+    "n_cycles": 40,
+    "travel_cycles_each_way": 2,
+    "first_dance_cycle": 5,
+    "quorum": 15,
+    "hold_cycles": 3,
+    "decay_per_dancing_cycle": 15.0,
+    "initial_circuits_at_quality_1": 90.0,
+    "declared_scale": true,
+    "p_discover": 0.35,
+    "p_revisit": 0.4,
+    "p_leave": 0.3,
+    "recruit_alpha": 0.15,
+    "recruit_alpha_note": "Same expression as the frozen E238 rule, not refit. The lifecycle around it is different.",
+    "late_open": 3,
+    "move_eligible": "max(discover_at) + first_dance_cycle",
+    "quorum_counts": "returned scouts in dance, silent, or locked-commit phases",
+    "stop_signals": "not implemented"
+  },
+  "scenarios": {
+    "equal": {
+      "qualities": [
+        0.8,
+        0.8
+      ],
+      "discover_at": [
+        0,
+        0
+      ]
+    },
+    "delayed": {
+      "qualities": [
+        0.4,
+        0.9
+      ],
+      "discover_at": [
+        0,
+        3
+      ]
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 242,
+  "heldout_stream": 2420,
+  "primary": {
+    "equal": {
+      "time_resolved": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 78.55,
+        "revisit_events_max": 93,
+        "dual_visitor_rate": 1.0,
+        "dual_visitors_mean": 21.65,
+        "late_site_visits_mean": 79.7,
+        "quorum_fraction": 1.0,
+        "implementation_fraction": 0.6,
+        "separation_holds": true,
+        "any_separated_pair": true,
+        "mean_quorum_time": 7.55,
+        "mean_implementation_time": 19.0,
+        "chose_best_rate": null,
+        "processes_after_quorum_mean": 100.7,
+        "silent_scout_cycles_mean": 196.05,
+        "eligible_cycle": 5,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 64,
+          "dual_visitors": 37,
+          "quorum_time": 6,
+          "implementation_time": 8,
+          "late_site_visits": 84,
+          "chose_best": null
+        }
+      },
+      "dance_stop_is_commit": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 0.0,
+        "revisit_events_max": 0,
+        "dual_visitor_rate": 0.0,
+        "dual_visitors_mean": 0.0,
+        "late_site_visits_mean": 23.25,
+        "quorum_fraction": 0.7,
+        "implementation_fraction": 0.05,
+        "separation_holds": true,
+        "any_separated_pair": true,
+        "mean_quorum_time": 6.285714285714286,
+        "mean_implementation_time": 8.0,
+        "chose_best_rate": null,
+        "processes_after_quorum_mean": 0.0,
+        "silent_scout_cycles_mean": 0.0,
+        "eligible_cycle": 5,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 0,
+          "dual_visitors": 0,
+          "quorum_time": 6,
+          "implementation_time": null,
+          "late_site_visits": 25,
+          "chose_best": null
+        }
+      }
+    },
+    "delayed": {
+      "time_resolved": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 88.75,
+        "revisit_events_max": 101,
+        "dual_visitor_rate": 1.0,
+        "dual_visitors_mean": 27.75,
+        "late_site_visits_mean": 58.95,
+        "quorum_fraction": 1.0,
+        "implementation_fraction": 1.0,
+        "separation_holds": true,
+        "any_separated_pair": true,
+        "mean_quorum_time": 5.3,
+        "mean_implementation_time": 10.0,
+        "chose_best_rate": 0.0,
+        "processes_after_quorum_mean": 115.75,
+        "silent_scout_cycles_mean": 221.0,
+        "eligible_cycle": 8,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 87,
+          "dual_visitors": 31,
+          "quorum_time": 5,
+          "implementation_time": 10,
+          "late_site_visits": 67,
+          "chose_best": false
+        }
+      },
+      "dance_stop_is_commit": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 0.0,
+        "revisit_events_max": 0,
+        "dual_visitor_rate": 0.0,
+        "dual_visitors_mean": 0.0,
+        "late_site_visits_mean": 4.7,
+        "quorum_fraction": 1.0,
+        "implementation_fraction": 1.0,
+        "separation_holds": true,
+        "any_separated_pair": true,
+        "mean_quorum_time": 5.3,
+        "mean_implementation_time": 10.0,
+        "chose_best_rate": 0.0,
+        "processes_after_quorum_mean": 0.2,
+        "silent_scout_cycles_mean": 0.0,
+        "eligible_cycle": 8,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 0,
+          "dual_visitors": 0,
+          "quorum_time": 5,
+          "implementation_time": 10,
+          "late_site_visits": 5,
+          "chose_best": false
+        }
+      }
+    }
+  },
+  "heldout": {
+    "equal": {
+      "time_resolved": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 76.65,
+        "revisit_events_max": 89,
+        "dual_visitor_rate": 1.0,
+        "dual_visitors_mean": 22.3,
+        "late_site_visits_mean": 83.25,
+        "quorum_fraction": 1.0,
+        "implementation_fraction": 0.55,
+        "separation_holds": true,
+        "any_separated_pair": true,
+        "mean_quorum_time": 9.4,
+        "mean_implementation_time": 23.272727272727273,
+        "chose_best_rate": null,
+        "processes_after_quorum_mean": 93.65,
+        "silent_scout_cycles_mean": 194.2,
+        "eligible_cycle": 5,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 80,
+          "dual_visitors": 19,
+          "quorum_time": 36,
+          "implementation_time": null,
+          "late_site_visits": 81,
+          "chose_best": null
+        }
+      },
+      "dance_stop_is_commit": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 0.0,
+        "revisit_events_max": 0,
+        "dual_visitor_rate": 0.0,
+        "dual_visitors_mean": 0.0,
+        "late_site_visits_mean": 23.6,
+        "quorum_fraction": 0.7,
+        "implementation_fraction": 0.0,
+        "separation_holds": false,
+        "any_separated_pair": false,
+        "mean_quorum_time": 6.071428571428571,
+        "mean_implementation_time": null,
+        "chose_best_rate": null,
+        "processes_after_quorum_mean": 0.0,
+        "silent_scout_cycles_mean": 0.0,
+        "eligible_cycle": 5,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 0,
+          "dual_visitors": 0,
+          "quorum_time": 6,
+          "implementation_time": null,
+          "late_site_visits": 25,
+          "chose_best": null
+        }
+      }
+    },
+    "delayed": {
+      "time_resolved": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 87.55,
+        "revisit_events_max": 101,
+        "dual_visitor_rate": 1.0,
+        "dual_visitors_mean": 27.45,
+        "late_site_visits_mean": 61.25,
+        "quorum_fraction": 1.0,
+        "implementation_fraction": 1.0,
+        "separation_holds": true,
+        "any_separated_pair": true,
+        "mean_quorum_time": 5.3,
+        "mean_implementation_time": 10.55,
+        "chose_best_rate": 0.05,
+        "processes_after_quorum_mean": 113.9,
+        "silent_scout_cycles_mean": 217.7,
+        "eligible_cycle": 8,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 82,
+          "dual_visitors": 37,
+          "quorum_time": 5,
+          "implementation_time": 21,
+          "late_site_visits": 83,
+          "chose_best": true
+        }
+      },
+      "dance_stop_is_commit": {
+        "trials": 20,
+        "first_dance_min": 5,
+        "first_dance_all_at_or_after_trip": true,
+        "revisit_events_mean": 0.0,
+        "revisit_events_max": 0,
+        "dual_visitor_rate": 0.0,
+        "dual_visitors_mean": 0.0,
+        "late_site_visits_mean": 4.55,
+        "quorum_fraction": 1.0,
+        "implementation_fraction": 1.0,
+        "separation_holds": true,
+        "any_separated_pair": true,
+        "mean_quorum_time": 5.25,
+        "mean_implementation_time": 10.0,
+        "chose_best_rate": 0.0,
+        "processes_after_quorum_mean": 0.15,
+        "silent_scout_cycles_mean": 0.0,
+        "eligible_cycle": 8,
+        "seed0": {
+          "min_first_dance": 5,
+          "revisit_events": 0,
+          "dual_visitors": 0,
+          "quorum_time": 5,
+          "implementation_time": 10,
+          "late_site_visits": 3,
+          "chose_best": false
+        }
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_dance_does_not_start_before_a_trip": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "Every trial that produces a dance does so at or after cycle 5, which is outbound travel, one inspection, and the return. Both conditions, both scenarios, both blocks."
+    },
+    "H2_ending_a_dance_is_not_a_permanent_commit": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "In the time-resolved arm, mean revisits after silence are above 0. In the arm that treats dance cessation as commitment, the revisit count is 0. Both scenarios and both blocks."
+    },
+    "H3_quorum_time_and_move_time_are_different_events": {
+      "supported": true,
+      "status": "supported",
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Where a move is recorded, its cycle is later than the first unique quorum cycle. At least one time-resolved scenario on each comparison must actually record both. If no move is recorded, the check is inconclusive rather than a pass. Chose-best is not part of this rule."
+    },
+    "H4_a_scout_can_visit_both_sites_only_when_silence_does_not_lock_it": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "On the delayed scenario, the time-resolved arm has a dual-site visitor on more than zero of the trials, and the permanent-commit arm has none. Both blocks. This does not require the better site to win."
+    }
+  },
+  "chose_best_is_descriptive_only": true,
+  "preserved_benchmarks": {
+    "E234": "5ae50847c2f32e8d0bfce7420bed96a21843db3af1e4bcc874a6cbcc4b98d880",
+    "E235": "8f64e51da3d3ea114bed1a5fbfe10b718c75c506dd129061c25e3eaa5eb71d9c",
+    "E238": "30d4cb3fda293da43ce7d42023ed067a3e70bd954b7ec6a43082c90e9ad2de1a",
+    "E239": "cf8310363b504c10c6c8166317f366b728dd804946bdb66be6ae178bfdf4580a",
+    "E232": "c560c40da01ad86057d2836eb4924ca9ec866907bb3bb8086ac9bc664beb4053",
+    "E233": "a1ae923266dbc2baa37f06d8e3865b9885d3cf580f13fbb93c21ea0c9981c711"
+  }
+}

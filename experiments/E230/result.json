@@ -1,0 +1,7 @@
+{
+  "experiment_id": "E230",
+  "status": "deferred",
+  "software_version": "0.1.0",
+  "ran_at": "2026-12-24T07:35:11.515543+00:00",
+  "reason": "DANDI 000727 is catalogued at 609.6 GB across 18 files. The milestone download budget is 1 GB, and no small session containing both structural connectivity and synchronized behavior was selected. Structure, activity and behavior stay separate evidence layers."
+}

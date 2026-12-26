@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/brain-inspired/schemas/representation-record-v0.1.schema.json",
+  "title": "Representation Record v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "representation_id",
+    "representation_kind",
+    "modality",
+    "source_observation_ids",
+    "encoder",
+    "payload_ref"
+  ],
+  "properties": {
+    "representation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "representation_kind": {
+      "enum": [
+        "modality_private",
+        "shared_aligned",
+        "symbolic"
+      ]
+    },
+    "modality": {
+      "enum": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "spatial",
+        "tactile",
+        "proprioceptive",
+        "symbolic",
+        "mixed"
+      ]
+    },
+    "source_observation_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "encoder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model_id",
+        "revision",
+        "preprocessing_revision"
+      ],
+      "properties": {
+        "model_id": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "string"
+        },
+        "preprocessing_revision": {
+          "type": "string"
+        },
+        "pooling_method": {
+          "type": "string"
+        }
+      }
+    },
+    "dtype": {
+      "type": "string"
+    },
+    "dimension": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "normalization": {
+      "enum": [
+        "none",
+        "l2",
+        "other"
+      ]
+    },
+    "space_id": {
+      "type": "string"
+    },
+    "space_version": {
+      "type": "string"
+    },
+    "projection_id": {
+      "type": "string"
+    },
+    "payload_ref": {
+      "$ref": "cognitive-envelope.schema.json#/$defs/payloadRef"
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "representation_kind": {
+            "const": "shared_aligned"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "space_id",
+          "space_version",
+          "dimension",
+          "normalization",
+          "projection_id"
+        ]
+      }
+    }
+  ]
+}

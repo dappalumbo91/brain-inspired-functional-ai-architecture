@@ -1,0 +1,65 @@
+{
+  "experiment_id": "E227",
+  "status": "executed_synthetic_only",
+  "software_version": "0.1.0",
+  "ran_at": "2026-12-24T07:35:07.275217+00:00",
+  "suite": {
+    "domain": "synthetic_1d_tracking",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 40,
+    "summary": {
+      "passive": {
+        "rmse_mean": 0.747756493952786,
+        "rmse_std": 0.427308986939228,
+        "observations_mean": 40.0,
+        "observations_std": 0.0
+      },
+      "feedback": {
+        "rmse_mean": 0.38720408880327495,
+        "rmse_std": 0.15344802006215652,
+        "observations_mean": 40.0,
+        "observations_std": 0.0
+      },
+      "value_of_information": {
+        "rmse_mean": 0.4445825641270756,
+        "rmse_std": 0.13287319018548224,
+        "observations_mean": 27.25,
+        "observations_std": 1.8027756377319946
+      }
+    },
+    "feedback_lower_rmse_than_passive_count": 19,
+    "feedback_observation_count_le_passive": true,
+    "voi_fewer_observations_than_feedback_count": 20,
+    "predeclared_rule": "On this synthetic task, feedback supports the active-sensing hypothesis only if its mean RMSE is lower than passive sampling at the same step budget. Value-of-information supports a cost reduction only if its mean observation count is lower and its mean RMSE is not higher than feedback.",
+    "support": {
+      "feedback_lower_mean_rmse_than_passive": true,
+      "voi_lower_cost_without_higher_rmse": false
+    },
+    "biological_dataset": {
+      "manifest_id": "D24",
+      "status": "not_acquired_this_milestone",
+      "reason": "CC BY-NC 4.0 permits local non-commercial use, but the 230.5 MB archive was left for the next batch so the first milestone stayed inside the smaller verified set."
+    }
+  }
+}

@@ -1,0 +1,1022 @@
+{
+  "experiment_id": "E238",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_e232_scores": false,
+  "empirical_honeybee_workbook_used": false,
+  "parameters_adjusted_after_results": false,
+  "organism": "Apis mellifera",
+  "model": "individual scouts, competing cavities, nested mechanisms",
+  "omitted": [
+    "spatial waggle angle and distance code",
+    "a scout visiting both cavities before choosing",
+    "piping and flight biomechanics",
+    "the Perdriau and Myerscough transition matrix",
+    "travel time between cavity and cluster"
+  ],
+  "information_roles": {
+    "acquisition": "independent discovery and site inspection",
+    "processing": "dance circuits scaled by the quality estimate",
+    "control": "decay, stop signals, and the quorum transition"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": [
+    238,
+    "seed",
+    "scenario_index",
+    "condition_index"
+  ],
+  "heldout_stream": [
+    2380,
+    "seed",
+    "scenario_index",
+    "condition_index"
+  ],
+  "parameters": {
+    "n_scouts": 48,
+    "n_cycles": 30,
+    "quorum": 15,
+    "dance_decay_per_visit": 15,
+    "initial_circuits_at_quality_1": 90.0,
+    "recruit_alpha": 0.15,
+    "p_discover": 0.25,
+    "p_stop": 0.3,
+    "stop_limit": 3,
+    "quality_noise": 0.05
+  },
+  "primary": {
+    "equal_high": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.15,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 3,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          67683.13538818233,
+          56044.39971742403
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.1,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 2,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          5380.850557554017,
+          6112.291896384343
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.2,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 4,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 65.55,
+        "mean_dance_totals": [
+          7896.58231439776,
+          7169.740314512468
+        ],
+        "stop_other": 948,
+        "stop_same": 1240
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.4,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 8,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 67.2,
+        "mean_dance_totals": [
+          6984.214942506769,
+          8000.09985751536
+        ],
+        "stop_other": 1997,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.2,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 1.0,
+        "n_single": 4,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 46.35,
+        "mean_dance_totals": [
+          509.4062557992044,
+          482.4747803122482
+        ],
+        "stop_other": 258,
+        "stop_same": 0
+      }
+    },
+    "unequal_delayed": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          49871.40911198858,
+          0.0
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          1876.8826021041884,
+          0.0
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 50.65,
+        "mean_dance_totals": [
+          1967.0813391117922,
+          51.771446159507306
+        ],
+        "stop_other": 0,
+        "stop_same": 869
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          1854.5447491720097,
+          0.0
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 1.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 38.35,
+        "mean_dance_totals": [
+          478.5751503879251,
+          0.0
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      }
+    },
+    "low_pair": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.5,
+        "chose_best_rate": 0.45,
+        "implementation_rate": 0.0,
+        "n_single": 10,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          13995.75806804834,
+          47657.3797101743
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.5,
+        "chose_best_rate": 0.35,
+        "implementation_rate": 0.0,
+        "n_single": 10,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          463.967802621387,
+          2487.0649902179766
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.6,
+        "chose_best_rate": 0.45,
+        "implementation_rate": 0.0,
+        "n_single": 12,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 52.75,
+        "mean_dance_totals": [
+          492.38061829915404,
+          2751.059862864058
+        ],
+        "stop_other": 371,
+        "stop_same": 696
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.5,
+        "chose_best_rate": 0.4,
+        "implementation_rate": 0.0,
+        "n_single": 10,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 52.7,
+        "mean_dance_totals": [
+          437.2146234939689,
+          2834.5518895455652
+        ],
+        "stop_other": 836,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.6,
+        "chose_best_rate": 0.45,
+        "implementation_rate": 1.0,
+        "n_single": 12,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 39.6,
+        "mean_dance_totals": [
+          171.00336448936844,
+          310.9142056561823
+        ],
+        "stop_other": 230,
+        "stop_same": 0
+      }
+    },
+    "high_pair": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.3,
+        "chose_best_rate": 0.15,
+        "implementation_rate": 0.0,
+        "n_single": 6,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          41586.55633460353,
+          65657.12406755959
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.3,
+        "chose_best_rate": 0.3,
+        "implementation_rate": 0.0,
+        "n_single": 6,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          2264.4969340768985,
+          6969.145513028158
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.2,
+        "chose_best_rate": 0.2,
+        "implementation_rate": 0.0,
+        "n_single": 4,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 61.15,
+        "mean_dance_totals": [
+          2860.0697939950796,
+          8709.166464783782
+        ],
+        "stop_other": 724,
+        "stop_same": 1110
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.25,
+        "chose_best_rate": 0.15,
+        "implementation_rate": 0.0,
+        "n_single": 5,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 61.45,
+        "mean_dance_totals": [
+          3044.2903585949352,
+          7963.495547125041
+        ],
+        "stop_other": 1623,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.3,
+        "chose_best_rate": 0.2,
+        "implementation_rate": 1.0,
+        "n_single": 6,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 45.45,
+        "mean_dance_totals": [
+          418.79904546570543,
+          528.5826715040309
+        ],
+        "stop_other": 263,
+        "stop_same": 0
+      }
+    },
+    "single_cavity": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          100788.05935688724
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          7598.274452844834
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 59.5,
+        "mean_dance_totals": [
+          9237.183590852426
+        ],
+        "stop_other": 0,
+        "stop_same": 1722
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          7623.672659404991
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 1.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 45.15,
+        "mean_dance_totals": [
+          891.6054516620858
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      }
+    },
+    "split_cavities": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.35,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 7,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          57096.90268699392,
+          43995.52699272319
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.55,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 11,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          3819.984073021472,
+          3805.0887124164974
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.2,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 4,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 60.4,
+        "mean_dance_totals": [
+          4569.109688897337,
+          4882.341018245761
+        ],
+        "stop_other": 851,
+        "stop_same": 941
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.1,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 2,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 59.85,
+        "mean_dance_totals": [
+          4036.2214928950343,
+          5085.319251481608
+        ],
+        "stop_other": 1579,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.3,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 1.0,
+        "n_single": 6,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 44.5,
+        "mean_dance_totals": [
+          371.85171989353887,
+          449.593435014003
+        ],
+        "stop_other": 288,
+        "stop_same": 0
+      }
+    }
+  },
+  "heldout": {
+    "equal_high": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.15,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 3,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          65216.468593633675,
+          58702.231295123485
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.4,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 8,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          5445.853253420886,
+          6067.674112209538
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.25,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 5,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 66.3,
+        "mean_dance_totals": [
+          8382.924683965231,
+          6916.880273996333
+        ],
+        "stop_other": 1041,
+        "stop_same": 1193
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.15,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 3,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 67.5,
+        "mean_dance_totals": [
+          7671.480107964431,
+          7684.419299847335
+        ],
+        "stop_other": 2081,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.4,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 1.0,
+        "n_single": 8,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 46.55,
+        "mean_dance_totals": [
+          527.765268681145,
+          512.2533219235114
+        ],
+        "stop_other": 288,
+        "stop_same": 0
+      }
+    },
+    "unequal_delayed": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          50687.37557449176,
+          0.0
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          1819.1848723873002,
+          15.75
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 50.6,
+        "mean_dance_totals": [
+          1918.99628990407,
+          38.652151927119235
+        ],
+        "stop_other": 2,
+        "stop_same": 851
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          1829.1356552319928,
+          0.0
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 1.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 41.65,
+        "mean_dance_totals": [
+          499.41398883491485,
+          0.0
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      }
+    },
+    "low_pair": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.45,
+        "chose_best_rate": 0.4,
+        "implementation_rate": 0.0,
+        "n_single": 9,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          14244.030001634053,
+          46874.601201507896
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.5,
+        "chose_best_rate": 0.4,
+        "implementation_rate": 0.0,
+        "n_single": 10,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          434.43918505015324,
+          2502.9540713344095
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.5,
+        "chose_best_rate": 0.45,
+        "implementation_rate": 0.0,
+        "n_single": 10,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 53.5,
+        "mean_dance_totals": [
+          434.3624338935075,
+          2889.064764658353
+        ],
+        "stop_other": 357,
+        "stop_same": 749
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.4,
+        "chose_best_rate": 0.35,
+        "implementation_rate": 0.0,
+        "n_single": 8,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 53.5,
+        "mean_dance_totals": [
+          509.8718425676092,
+          2827.0350122935633
+        ],
+        "stop_other": 947,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.35,
+        "chose_best_rate": 0.35,
+        "implementation_rate": 1.0,
+        "n_single": 7,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 41.0,
+        "mean_dance_totals": [
+          179.86017964510074,
+          379.63308350942646
+        ],
+        "stop_other": 269,
+        "stop_same": 0
+      }
+    },
+    "high_pair": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.4,
+        "chose_best_rate": 0.3,
+        "implementation_rate": 0.0,
+        "n_single": 8,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          36816.09952939201,
+          72170.06769223709
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.25,
+        "chose_best_rate": 0.25,
+        "implementation_rate": 0.0,
+        "n_single": 5,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          2512.6357362255017,
+          6483.185070727433
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.3,
+        "chose_best_rate": 0.2,
+        "implementation_rate": 0.0,
+        "n_single": 6,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 61.75,
+        "mean_dance_totals": [
+          3038.865135212096,
+          8375.11258571775
+        ],
+        "stop_other": 771,
+        "stop_same": 1117
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.2,
+        "chose_best_rate": 0.2,
+        "implementation_rate": 0.0,
+        "n_single": 4,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 60.25,
+        "mean_dance_totals": [
+          2534.345742058814,
+          8767.61186133481
+        ],
+        "stop_other": 1547,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.2,
+        "chose_best_rate": 0.1,
+        "implementation_rate": 1.0,
+        "n_single": 4,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 45.25,
+        "mean_dance_totals": [
+          394.5235464630917,
+          528.9115173233806
+        ],
+        "stop_other": 250,
+        "stop_same": 0
+      }
+    },
+    "single_cavity": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          100941.8628475751
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          7544.652297210841
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 60.6,
+        "mean_dance_totals": [
+          9374.907823239588
+        ],
+        "stop_other": 0,
+        "stop_same": 1773
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 0.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          7588.976449296379
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 1.0,
+        "chose_best_rate": 1.0,
+        "implementation_rate": 1.0,
+        "n_single": 20,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 45.3,
+        "mean_dance_totals": [
+          891.9167884104332
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      }
+    },
+    "split_cavities": {
+      "recruitment": {
+        "n": 20,
+        "single_rate": 0.55,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 11,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          47845.36682990411,
+          53230.5310578042
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "recruitment_decay": {
+        "n": 20,
+        "single_rate": 0.15,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 3,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 48.0,
+        "mean_dance_totals": [
+          3538.973464207336,
+          4022.12495033866
+        ],
+        "stop_other": 0,
+        "stop_same": 0
+      },
+      "indiscriminate_inhibition": {
+        "n": 20,
+        "single_rate": 0.3,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 6,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 60.25,
+        "mean_dance_totals": [
+          4231.6850380355945,
+          5184.377754004442
+        ],
+        "stop_other": 787,
+        "stop_same": 977
+      },
+      "targeted_inhibition": {
+        "n": 20,
+        "single_rate": 0.15,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 0.0,
+        "n_single": 3,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 62.3,
+        "mean_dance_totals": [
+          4842.149451698414,
+          4708.450457790224
+        ],
+        "stop_other": 1760,
+        "stop_same": 0
+      },
+      "full_quorum": {
+        "n": 20,
+        "single_rate": 0.2,
+        "chose_best_rate": 0.0,
+        "implementation_rate": 1.0,
+        "n_single": 4,
+        "mean_decision_time": 0.0,
+        "mean_discoveries": 45.7,
+        "mean_dance_totals": [
+          492.8848877690567,
+          443.58789407631565
+        ],
+        "stop_other": 262,
+        "stop_same": 0
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_targeted_inhibition_breaks_equal_site_deadlock_more_than_decay_alone": {
+      "supported": false,
+      "rule": "On equal_high, targeted_inhibition single_rate exceeds recruitment_decay on both seed blocks."
+    },
+    "H2_dance_decay_improves_choice_when_the_better_site_is_found_later": {
+      "supported": false,
+      "rule": "On unequal_delayed, recruitment_decay chose_best_rate exceeds recruitment on both seed blocks."
+    },
+    "H3_targeted_stops_do_not_hit_the_same_site": {
+      "supported": true,
+      "kind": "implementation_check",
+      "rule": "On equal_high, targeted_inhibition and full_quorum record stop_same = 0. Indiscriminate inhibition records stop_same > 0."
+    },
+    "H4_splitting_one_site_across_two_cavities_delays_quorum": {
+      "supported": false,
+      "status": "inconclusive",
+      "primary_time_gap": 0.0,
+      "heldout_time_gap": null,
+      "rule": "In full_quorum, mean decision time is later for split_cavities than single_cavity on both blocks, and each block has at least 5 single decisions."
+    },
+    "H5_better_site_accumulates_more_dance_circuits": {
+      "supported": true,
+      "kind": "specification_check",
+      "rule": "On high_pair, full_quorum mean dance total is higher for quality 1.0 than for quality 0.7 on both blocks. Initial circuits scale with the scout's quality estimate."
+    },
+    "H6_targeted_inhibition_resolves_equal_sites_more_often_than_indiscriminate": {
+      "supported": false,
+      "rule": "On equal_high, targeted_inhibition single_rate exceeds indiscriminate_inhibition on both seed blocks."
+    },
+    "H7_low_quality_pair_is_chosen_more_reliably_than_high_quality_pair": {
+      "supported": true,
+      "kind": "perdriau_scenario_not_their_equations",
+      "rule": "full_quorum chose_best_rate on low_pair exceeds high_pair on both blocks. This is the 2007 scenario, not a port of that Markov chain."
+    }
+  }
+}

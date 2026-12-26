@@ -1,0 +1,15 @@
+{
+  "source_zip_sha256": "8476b128a36a88335bf9fbc4c3474d125c79a8c17706d58db5dbd4860ff4eb83",
+  "member": "Image_processing_and_Lane_states_extraction-mainF/Output/XVK_N_8_13_110622.xlsx",
+  "sheet": "Sheet1",
+  "rows": 1978,
+  "time_column": "Time (in sec)",
+  "time_min_s": 1.0,
+  "time_max_s": 11863.0,
+  "lane_columns": 64,
+  "lane_names": "A1-A8 through H1-H8",
+  "value_min": 0.0,
+  "value_max": 1.0,
+  "routing_comparison": "not_run",
+  "reason": "The table does not state which lanes are edges between which places. Treating the 64 columns as a path graph would invent connectivity. One filename is one trial."
+}

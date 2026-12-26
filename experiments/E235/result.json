@@ -1,0 +1,327 @@
+{
+  "experiment_id": "E235",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_any_prior_score": false,
+  "parameters_adjusted_after_results": false,
+  "task": "range of three integers, max minus min",
+  "distinction": "found_existing and constructed are separate arms with separate cost records",
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "budget": {
+    "max_evaluations": 12,
+    "fixed_training_rows": [
+      [
+        1,
+        4,
+        2
+      ],
+      [
+        0,
+        0,
+        5
+      ],
+      [
+        3,
+        1,
+        1
+      ]
+    ]
+  },
+  "governance": {
+    "self_approval_rejected": true,
+    "separate_approver_state": "APPROVED",
+    "search_can_grant_permissions": false,
+    "network_used": false
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 235,
+  "heldout_stream": 2350,
+  "primary": {
+    "range3": {
+      "initial_train_accuracy": 0.075,
+      "initial_heldout_accuracy": 0.00625,
+      "find": {
+        "initial_train_accuracy": 0.075,
+        "heldout_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "evaluations": 3.0,
+        "tests": 18.0,
+        "chosen": "range3",
+        "origin": "found_existing"
+      },
+      "construct": {
+        "initial_train_accuracy": null,
+        "heldout_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "evaluations": 10.0,
+        "tests": 60.0,
+        "chosen": "max(a,b,c)-min(a,b,c)",
+        "origin": "constructed"
+      },
+      "no_expansion": {
+        "initial_train_accuracy": null,
+        "heldout_accuracy": 0.00625,
+        "retention_accuracy": 0.0,
+        "evaluations": 0.0,
+        "tests": 0.0,
+        "chosen": "a",
+        "origin": "no_expansion"
+      },
+      "record_seed0": {
+        "find_examined": [
+          {
+            "name": "a+b",
+            "matched_training": false,
+            "origin": "found_existing"
+          },
+          {
+            "name": "a-b",
+            "matched_training": false,
+            "origin": "found_existing"
+          },
+          {
+            "name": "range3",
+            "matched_training": true,
+            "origin": "found_existing"
+          }
+        ],
+        "construct_examined": [
+          {
+            "name": "a",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "b",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "c",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "a+b",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "a-b",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "b-a",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "max(a,b)",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "min(a,b)",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "max(a,b)-min(a,b)",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "max(a,b,c)-min(a,b,c)",
+            "matched_training": true,
+            "origin": "constructed"
+          }
+        ]
+      }
+    },
+    "product_absent": {
+      "construct_chosen": null,
+      "construct_heldout_accuracy": 0.0,
+      "construct_evaluations": 12.0,
+      "budget": 12
+    }
+  },
+  "heldout": {
+    "range3": {
+      "initial_train_accuracy": 0.125,
+      "initial_heldout_accuracy": 0.0125,
+      "find": {
+        "initial_train_accuracy": 0.125,
+        "heldout_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "evaluations": 3.0,
+        "tests": 18.0,
+        "chosen": "range3",
+        "origin": "found_existing"
+      },
+      "construct": {
+        "initial_train_accuracy": null,
+        "heldout_accuracy": 1.0,
+        "retention_accuracy": 1.0,
+        "evaluations": 10.0,
+        "tests": 60.0,
+        "chosen": "max(a,b,c)-min(a,b,c)",
+        "origin": "constructed"
+      },
+      "no_expansion": {
+        "initial_train_accuracy": null,
+        "heldout_accuracy": 0.0125,
+        "retention_accuracy": 0.0,
+        "evaluations": 0.0,
+        "tests": 0.0,
+        "chosen": "a",
+        "origin": "no_expansion"
+      },
+      "record_seed0": {
+        "find_examined": [
+          {
+            "name": "a+b",
+            "matched_training": false,
+            "origin": "found_existing"
+          },
+          {
+            "name": "a-b",
+            "matched_training": false,
+            "origin": "found_existing"
+          },
+          {
+            "name": "range3",
+            "matched_training": true,
+            "origin": "found_existing"
+          }
+        ],
+        "construct_examined": [
+          {
+            "name": "a",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "b",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "c",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "a+b",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "a-b",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "b-a",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "max(a,b)",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "min(a,b)",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "max(a,b)-min(a,b)",
+            "matched_training": false,
+            "origin": "constructed"
+          },
+          {
+            "name": "max(a,b,c)-min(a,b,c)",
+            "matched_training": true,
+            "origin": "constructed"
+          }
+        ]
+      }
+    },
+    "product_absent": {
+      "construct_chosen": null,
+      "construct_heldout_accuracy": 0.0,
+      "construct_evaluations": 12.0,
+      "budget": 12
+    }
+  },
+  "hypotheses": {
+    "H1_the_default_procedure_does_not_already_solve_the_task": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "Returning the first input scores below 1 on the training rows and on the held-out rows, both blocks."
+    },
+    "H2_finding_an_existing_range_procedure_solves_the_held_out_task": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "The catalog search returns range3, origin found_existing, held-out accuracy 1, both blocks."
+    },
+    "H3_constructing_range_from_primitives_solves_the_held_out_task": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "The composition search returns max(a,b,c)-min(a,b,c), origin constructed, held-out accuracy 1, both blocks."
+    },
+    "H4_the_arm_that_cannot_expand_does_not_solve_the_held_out_task": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "No-expansion held-out accuracy stays below 1 on both blocks."
+    },
+    "H5_found_and_constructed_procedures_retain_exact_accuracy": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "With no further search, retention accuracy is 1 for both expansion arms on both blocks."
+    },
+    "H6_finding_examines_fewer_candidates_than_construction": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Mean evaluations for find are below mean evaluations for construct on both blocks."
+    },
+    "H7_an_absent_product_is_not_reported_as_constructed": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "The product target exhausts the budget, selects nothing, and stays below held-out accuracy 1."
+    },
+    "H8_the_search_cannot_approve_its_own_learning_candidate": {
+      "supported": true,
+      "evidence_label": "implementation_verification",
+      "rule": "CognitiveRuntime rejects approval by e235-search and accepts approval by e235-reviewer."
+    }
+  }
+}

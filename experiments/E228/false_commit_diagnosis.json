@@ -1,0 +1,119 @@
+{
+  "analysis_id": "E228-F1-mechanism",
+  "domain": "synthetic_receiver_policies",
+  "empirical_honeybee_used": false,
+  "scored_means_left_as_recorded": {
+    "broadcast_false_commit": 0.475,
+    "ack_false_commit": 0.6,
+    "quorum_false_commit": 0.675
+  },
+  "replay_matches_scored_means": true,
+  "original_decomposition": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "n_agents": 12,
+    "groups": 3,
+    "mean_groups_flipped": 1.425,
+    "mean_individual_wrong_rate": 0.48958333333333337,
+    "expected_individual_wrong_rate": 0.48,
+    "ack_false_commits": 24,
+    "ack_false_commits_that_are_ties": 10,
+    "group_votes": 120,
+    "group_votes_that_are_ties": 30,
+    "group_outcomes": {
+      "flipped": {
+        "tie": 14,
+        "wrong_majority": 37,
+        "correct": 6
+      },
+      "unflipped": {
+        "tie": 16,
+        "wrong_majority": 5,
+        "correct": 42
+      }
+    },
+    "mean_group_vote_when_flipped": 0.10526315789473684,
+    "mean_group_vote_when_not_flipped": 0.6666666666666666,
+    "quorum_false_commits": 27,
+    "quorum_false_commits_with_at_least_one_tied_group": 20
+  },
+  "ablation_bias_off": {
+    "label": "one_factor_paired",
+    "bias_wrong_p": 0.0,
+    "n_agents": 12,
+    "groups": 3,
+    "false_commit_means": {
+      "broadcast": 0.275,
+      "ack": 0.15,
+      "quorum": 0.3
+    },
+    "adopted": false
+  },
+  "ablation_odd_groups": {
+    "label": "one_factor_unpaired_because_the_generator_consumes_more_uniforms",
+    "bias_wrong_p": 0.45,
+    "n_agents": 15,
+    "groups": 3,
+    "false_commit_means": {
+      "broadcast": 0.35,
+      "ack": 0.375,
+      "quorum": 0.35
+    },
+    "adopted": false
+  },
+  "notes": [
+    "Delayed feedback is absent. Every vote is applied in the same draw that created it.",
+    "Sender incentives are absent. Broadcast is agent 0's bit. There is no payoff and no choice to withhold.",
+    "Correlated evidence is present. Each group inverts all of its bits with probability 0.45.",
+    "The acknowledgement rule is a strict majority. With 12 agents, a 6-6 tie is coded as option 0, the wrong option.",
+    "Each group has 4 agents. A 2-2 group is coded as option 0 by the same strict comparison.",
+    "The bias-off ablation keeps 12 agents and the same generator, so it is paired with the original private bits. The flip coins are still drawn and then ignored because the probability is 0.",
+    "The odd-size ablation uses 15 agents and 3 groups of 5, so an integer tie cannot occur. It consumes a different number of random values, so it is not paired with the original worlds.",
+    "Neither ablation is written into experiments/E228/result.json.",
+    "Removing the group flip, and changing nothing else, lowers both receiver-policy false-commit rates. Under this simulator the correlated flip is sufficient to make those policies worse than they are without it.",
+    "On those paired worlds, acknowledgement's false-commit rate is below broadcast. The correlated flip is what puts acknowledgement above broadcast in the scored run.",
+    "On those paired worlds, quorum's false-commit rate is not below broadcast. Removing the flip lowers quorum's error and still leaves it at least as high as one-sender broadcast.",
+    "With groups of five, a tie cannot be coded as option 0, and the correlated flip remains. The receiver policies still do not both beat broadcast. The tie rule is not required for that failure.",
+    "10 of 24 acknowledgement false commits are 6-6 ties coded as option 0."
+  ]
+}

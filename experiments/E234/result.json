@@ -1,0 +1,274 @@
+{
+  "experiment_id": "E234",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_e226_scores": false,
+  "parameters_adjusted_after_results": false,
+  "evidence_labels": {
+    "implementation_verification": "established",
+    "synthetic_mechanism_evidence": "established",
+    "biological_correspondence": "not_claimed",
+    "architectural_evidence": "not_established"
+  },
+  "comparison": "The learner is softmax regression from zero weights. Ordered and shuffled arms use the same sequences, dimension, sparsity, step budget, and learning rate. The shuffled arm permutes window position before the same encoding. The duration arm stores symbol counts and is reported beside the matched contrast.",
+  "successor_ceiling": 0.8875,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 234,
+  "heldout_stream": 2340,
+  "primary": {
+    "successor": {
+      "ordered": {
+        "early_accuracy": 0.6075,
+        "late_accuracy": 0.8612499999999998,
+        "retention_accuracy": 0.8594999999999999,
+        "initial_predictor_on_late_labels": 0.24124999999999996
+      },
+      "shuffled": {
+        "early_accuracy": 0.16750000000000004,
+        "late_accuracy": 0.30625,
+        "retention_accuracy": 0.35225,
+        "initial_predictor_on_late_labels": 0.24124999999999996
+      },
+      "duration": {
+        "early_accuracy": 0.03750000000000001,
+        "late_accuracy": 0.276875,
+        "retention_accuracy": 0.36974999999999997,
+        "initial_predictor_on_late_labels": 0.24124999999999996
+      },
+      "matched": {
+        "updates": 400,
+        "retention_steps": 200,
+        "feature_dim": 16,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 4,
+        "arms_sharing_sequences": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "transfer": {
+      "ordered": {
+        "early_accuracy": 0.7849999999999999,
+        "late_accuracy": 0.9981250000000002,
+        "retention_accuracy": 0.9969999999999999,
+        "initial_predictor_on_late_labels": 0.24937500000000004
+      },
+      "shuffled": {
+        "early_accuracy": 0.165,
+        "late_accuracy": 0.215625,
+        "retention_accuracy": 0.3057500000000001,
+        "initial_predictor_on_late_labels": 0.24937500000000004
+      },
+      "duration": {
+        "early_accuracy": 0.06250000000000001,
+        "late_accuracy": 0.052500000000000005,
+        "retention_accuracy": 0.2879999999999999,
+        "initial_predictor_on_late_labels": 0.24937500000000004
+      },
+      "matched": {
+        "updates": 400,
+        "retention_steps": 200,
+        "feature_dim": 16,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 4,
+        "arms_sharing_sequences": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "control": {
+      "ordered": {
+        "early_accuracy": 0.2575,
+        "late_accuracy": 0.256875,
+        "retention_accuracy": 0.24575000000000005,
+        "initial_predictor_on_late_labels": 0.25
+      },
+      "shuffled": {
+        "early_accuracy": 0.27749999999999997,
+        "late_accuracy": 0.24625,
+        "retention_accuracy": 0.2565,
+        "initial_predictor_on_late_labels": 0.25
+      },
+      "duration": {
+        "early_accuracy": 0.275,
+        "late_accuracy": 0.240625,
+        "retention_accuracy": 0.24450000000000002,
+        "initial_predictor_on_late_labels": 0.25
+      },
+      "matched": {
+        "updates": 400,
+        "retention_steps": 200,
+        "feature_dim": 16,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 4,
+        "arms_sharing_sequences": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    }
+  },
+  "heldout": {
+    "successor": {
+      "ordered": {
+        "early_accuracy": 0.63,
+        "late_accuracy": 0.8506250000000002,
+        "retention_accuracy": 0.8657499999999999,
+        "initial_predictor_on_late_labels": 0.253125
+      },
+      "shuffled": {
+        "early_accuracy": 0.16,
+        "late_accuracy": 0.28625,
+        "retention_accuracy": 0.32775000000000004,
+        "initial_predictor_on_late_labels": 0.253125
+      },
+      "duration": {
+        "early_accuracy": 0.037500000000000006,
+        "late_accuracy": 0.27125,
+        "retention_accuracy": 0.34575,
+        "initial_predictor_on_late_labels": 0.253125
+      },
+      "matched": {
+        "updates": 400,
+        "retention_steps": 200,
+        "feature_dim": 16,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 4,
+        "arms_sharing_sequences": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "transfer": {
+      "ordered": {
+        "early_accuracy": 0.8150000000000001,
+        "late_accuracy": 0.9974999999999999,
+        "retention_accuracy": 0.9977499999999999,
+        "initial_predictor_on_late_labels": 0.25625000000000003
+      },
+      "shuffled": {
+        "early_accuracy": 0.1775,
+        "late_accuracy": 0.22875,
+        "retention_accuracy": 0.28325,
+        "initial_predictor_on_late_labels": 0.25625000000000003
+      },
+      "duration": {
+        "early_accuracy": 0.037500000000000006,
+        "late_accuracy": 0.0475,
+        "retention_accuracy": 0.28049999999999997,
+        "initial_predictor_on_late_labels": 0.25625000000000003
+      },
+      "matched": {
+        "updates": 400,
+        "retention_steps": 200,
+        "feature_dim": 16,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 4,
+        "arms_sharing_sequences": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    },
+    "control": {
+      "ordered": {
+        "early_accuracy": 0.2375,
+        "late_accuracy": 0.26187499999999997,
+        "retention_accuracy": 0.23725000000000002,
+        "initial_predictor_on_late_labels": 0.25562499999999994
+      },
+      "shuffled": {
+        "early_accuracy": 0.265,
+        "late_accuracy": 0.24812499999999998,
+        "retention_accuracy": 0.2612499999999999,
+        "initial_predictor_on_late_labels": 0.25562499999999994
+      },
+      "duration": {
+        "early_accuracy": 0.2699999999999999,
+        "late_accuracy": 0.23937500000000003,
+        "retention_accuracy": 0.24725000000000005,
+        "initial_predictor_on_late_labels": 0.25562499999999994
+      },
+      "matched": {
+        "updates": 400,
+        "retention_steps": 200,
+        "feature_dim": 16,
+        "learning_rate": 0.5,
+        "initial_weights": "zeros",
+        "alphabet": 4,
+        "window": 4,
+        "arms_sharing_sequences": [
+          "ordered",
+          "shuffled",
+          "duration"
+        ]
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_ordered_memory_learns_the_successor_better_than_a_shuffled_window": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Successor late accuracy: ordered minus shuffled exceeds 0.10 on both seed blocks."
+    },
+    "H2_ordered_memory_retains_that_advantage": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Frozen successor accuracy keeps the 0.10 gap, and ordered retention exceeds 0.50, on both blocks."
+    },
+    "H3_ordered_memory_learns_a_new_lag_label_under_the_same_budget": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "A fresh model predicts the symbol at lag 2. Ordered late accuracy exceeds shuffled by 0.15 on both blocks. Weights are not reused."
+    },
+    "H4_order_does_not_change_an_independent_label": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "On i.i.d. labels, frozen ordered and shuffled retention accuracies differ by less than 0.08 on both blocks."
+    },
+    "H5_ordered_accuracy_moves_above_the_starting_predictor": {
+      "supported": true,
+      "evidence_label": "synthetic_mechanism_evidence",
+      "rule": "Ordered late accuracy exceeds the zero-weight predictor, which always chooses class 0, by more than 0.10 on the same late labels. Both blocks."
+    }
+  }
+}

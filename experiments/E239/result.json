@@ -1,0 +1,311 @@
+{
+  "experiment_id": "E239",
+  "status": "executed_not_accepted",
+  "accepted_as_architecture": false,
+  "replaces_e233_scores": false,
+  "parameters_adjusted_after_results": false,
+  "organisms": {
+    "part_a": "Eigenmannia virescens, two controllers and the (1-\u03b3) slip identity",
+    "part_b": "synthetic distance-dependent noise, predictive variance, not a fish dataset",
+    "part_c": "Gnathonemus petersii label for a separate learning curve, not the same controller"
+  },
+  "ideal_amplitudes": {
+    "-1.00": 0.5,
+    "0.22": 1.282051282051282,
+    "0.50": 2.0
+  },
+  "information_roles": {
+    "acquisition": "active amplitude regulated against sensory slip",
+    "processing": "predictive measurement variance from the belief, sensor position, and noise law",
+    "control": "task correction of position, separate from the sensing controller"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "primary_stream": 239,
+  "heldout_stream": 2390,
+  "primary": {
+    "sensing": {
+      "task_only": {
+        "-1.00": {
+          "position_rms": 0.022261003170553812,
+          "amplitude": 1.0,
+          "slip": 2.0
+        },
+        "0.22": {
+          "position_rms": 0.022633558628454682,
+          "amplitude": 1.0,
+          "slip": 0.78
+        },
+        "0.50": {
+          "position_rms": 0.022842948443881,
+          "amplitude": 1.0,
+          "slip": 0.5
+        }
+      },
+      "sensing_only": {
+        "-1.00": {
+          "position_rms": 1.6803170957665177,
+          "amplitude": 0.5003053310919636,
+          "slip": 1.0006106621839272
+        },
+        "0.22": {
+          "position_rms": 1.4639941420537168,
+          "amplitude": 1.282812625902082,
+          "slip": 1.0005938482036243
+        },
+        "0.50": {
+          "position_rms": 1.593893832725777,
+          "amplitude": 1.998145926657385,
+          "slip": 0.9990729633286926
+        }
+      },
+      "independent": {
+        "-1.00": {
+          "position_rms": 0.0240160252016123,
+          "amplitude": 0.5001423745720448,
+          "slip": 1.0002847491440896
+        },
+        "0.22": {
+          "position_rms": 0.02333374825389603,
+          "amplitude": 1.2820870820972021,
+          "slip": 1.0000279240358174
+        },
+        "0.50": {
+          "position_rms": 0.021439453904633064,
+          "amplitude": 2.0006264883428857,
+          "slip": 1.0003132441714429
+        }
+      },
+      "interacting": {
+        "-1.00": {
+          "position_rms": 0.45264690133667174,
+          "amplitude": 0.4996823740980797,
+          "slip": 0.9993647481961594
+        },
+        "0.22": {
+          "position_rms": 0.45479047949415785,
+          "amplitude": 1.282386887475233,
+          "slip": 1.0002617722306821
+        },
+        "0.50": {
+          "position_rms": 0.4544275987393253,
+          "amplitude": 2.00151321336695,
+          "slip": 1.000756606683475
+        }
+      },
+      "fixed_amplitude": {
+        "-1.00": {
+          "position_rms": 0.022004599508813213,
+          "amplitude": 1.0,
+          "slip": 2.0
+        },
+        "0.22": {
+          "position_rms": 0.02287986034023756,
+          "amplitude": 1.0,
+          "slip": 0.78
+        },
+        "0.50": {
+          "position_rms": 0.02312727263604389,
+          "amplitude": 1.0,
+          "slip": 0.5
+        }
+      }
+    },
+    "tracking": {
+      "driven_by_point": {
+        "point_rmse": 0.4668140920354905,
+        "point_variance_ratio": 8.39822746037501,
+        "point_outside": 0.31625,
+        "predictive_rmse": 0.36569331966325985,
+        "predictive_variance_ratio": 0.9342837278200541,
+        "predictive_outside": 0.051250000000000004,
+        "oracle_rmse": 0.4022199149058955,
+        "oracle_variance_ratio": 1.2682196613292218,
+        "oracle_outside": 0.08875
+      },
+      "driven_by_predictive": {
+        "point_rmse": 0.45376300396479,
+        "point_variance_ratio": 5.191286389420407,
+        "point_outside": 0.255,
+        "predictive_rmse": 0.3804723496412581,
+        "predictive_variance_ratio": 1.0777414280007245,
+        "predictive_outside": 0.07250000000000001,
+        "oracle_rmse": 0.46352795079422676,
+        "oracle_variance_ratio": 1.531913443068325,
+        "oracle_outside": 0.10875000000000001
+      }
+    },
+    "learning": {
+      "mean_distance": 0.8599999999999997,
+      "mean_proxy": 0.8852666926414068,
+      "initial_proxy": 0.07336965136838285,
+      "species_label": "Gnathonemus petersii scenario, separate from the Eigenmannia controller"
+    }
+  },
+  "heldout": {
+    "sensing": {
+      "task_only": {
+        "-1.00": {
+          "position_rms": 0.022256468982850813,
+          "amplitude": 1.0,
+          "slip": 2.0
+        },
+        "0.22": {
+          "position_rms": 0.02177243256843903,
+          "amplitude": 1.0,
+          "slip": 0.78
+        },
+        "0.50": {
+          "position_rms": 0.022774123125751958,
+          "amplitude": 1.0,
+          "slip": 0.5
+        }
+      },
+      "sensing_only": {
+        "-1.00": {
+          "position_rms": 1.540469009258929,
+          "amplitude": 0.500399588080089,
+          "slip": 1.000799176160178
+        },
+        "0.22": {
+          "position_rms": 1.6104520468232244,
+          "amplitude": 1.2832305317518857,
+          "slip": 1.0009198147664709
+        },
+        "0.50": {
+          "position_rms": 1.3758273435447625,
+          "amplitude": 1.9985208451053453,
+          "slip": 0.9992604225526727
+        }
+      },
+      "independent": {
+        "-1.00": {
+          "position_rms": 0.0232951602419958,
+          "amplitude": 0.49940379577021154,
+          "slip": 0.9988075915404231
+        },
+        "0.22": {
+          "position_rms": 0.022814793600501038,
+          "amplitude": 1.2812797607352144,
+          "slip": 0.999398213373467
+        },
+        "0.50": {
+          "position_rms": 0.02327332094951631,
+          "amplitude": 2.0003431126229003,
+          "slip": 1.0001715563114502
+        }
+      },
+      "interacting": {
+        "-1.00": {
+          "position_rms": 0.45509717984547865,
+          "amplitude": 0.5001283709963344,
+          "slip": 1.000256741992669
+        },
+        "0.22": {
+          "position_rms": 0.4545758835646591,
+          "amplitude": 1.2814948069038037,
+          "slip": 0.9995659493849667
+        },
+        "0.50": {
+          "position_rms": 0.45459426517571144,
+          "amplitude": 2.000671395000057,
+          "slip": 1.0003356975000286
+        }
+      },
+      "fixed_amplitude": {
+        "-1.00": {
+          "position_rms": 0.022876926756310503,
+          "amplitude": 1.0,
+          "slip": 2.0
+        },
+        "0.22": {
+          "position_rms": 0.022458154118148048,
+          "amplitude": 1.0,
+          "slip": 0.78
+        },
+        "0.50": {
+          "position_rms": 0.022775353249448654,
+          "amplitude": 1.0,
+          "slip": 0.5
+        }
+      }
+    },
+    "tracking": {
+      "driven_by_point": {
+        "point_rmse": 0.4377031176860463,
+        "point_variance_ratio": 7.946240708891158,
+        "point_outside": 0.3225,
+        "predictive_rmse": 0.36648662577242097,
+        "predictive_variance_ratio": 1.0077656537319695,
+        "predictive_outside": 0.06499999999999999,
+        "oracle_rmse": 0.4268533057676061,
+        "oracle_variance_ratio": 1.415097438483301,
+        "oracle_outside": 0.1075
+      },
+      "driven_by_predictive": {
+        "point_rmse": 0.4737778095865569,
+        "point_variance_ratio": 5.7250771540017364,
+        "point_outside": 0.28125000000000006,
+        "predictive_rmse": 0.366718832450686,
+        "predictive_variance_ratio": 1.000228395869593,
+        "predictive_outside": 0.06750000000000002,
+        "oracle_rmse": 0.44321512232638505,
+        "oracle_variance_ratio": 1.4481711198059195,
+        "oracle_outside": 0.10875000000000001
+      }
+    },
+    "learning": {
+      "mean_distance": 0.9099999999999996,
+      "mean_proxy": 0.9123633374447501,
+      "initial_proxy": 0.07336965136838285,
+      "species_label": "Gnathonemus petersii scenario, separate from the Eigenmannia controller"
+    }
+  },
+  "hypotheses": {
+    "H1_active_amplitude_falls_as_reafferent_gain_enhances_slip": {
+      "supported": true,
+      "rule": "Interacting controller amplitudes satisfy A(\u03b3=-1) < A(\u03b3=0.22) < A(\u03b3=0.5), the ratio A(-1)/A(0.5) lies in (0.1, 0.5), and the fixed-amplitude ratio stays near 1. Both seed blocks."
+    },
+    "H2_slip_controller_holds_slip_while_fixed_amplitude_does_not": {
+      "supported": true,
+      "rule": "Slip ratio between \u03b3=-1 and \u03b3=0.5 is below 1.5 for the interacting controller and above 3 for fixed amplitude. Both seed blocks."
+    },
+    "H3_task_controller_reduces_position_rms_relative_to_sensing_only": {
+      "supported": true,
+      "rule": "At \u03b3=-1, task_only position RMS is below sensing_only on both seed blocks."
+    },
+    "H4_feeding_active_slip_into_the_task_measurement_raises_position_rms": {
+      "supported": true,
+      "rule": "At \u03b3=-1, interacting position RMS exceeds independent position RMS on both seed blocks."
+    },
+    "H5_predictive_measurement_variance_is_closer_to_calibrated_than_point_variance": {
+      "supported": true,
+      "rule": "|variance_ratio \u2212 1| is smaller for the predictive filter than for the point filter in both sensor-driver worlds and both seed blocks. The oracle uses the hidden truth and is not an available estimator."
+    },
+    "H6_gnathonemus_labeled_learning_raises_the_information_proxy": {
+      "supported": true,
+      "kind": "separate_species_scenario",
+      "rule": "Mean noise-free proxy at the learned distance exceeds the proxy at the start distance on both seed blocks."
+    }
+  }
+}

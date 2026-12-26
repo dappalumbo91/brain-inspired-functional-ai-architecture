@@ -1,0 +1,863 @@
+{
+  "experiment_id": "E232",
+  "status": "executed_not_accepted",
+  "domain": "synthetic_evidence_policies",
+  "empirical_honeybee_used": false,
+  "replaces_e228_scores": false,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "seed_stream": "[232, seed, cell_index]",
+  "option_coding": "1 is correct, 0 is a false commit, null is abstention",
+  "responsibilities_under_test": {
+    "delivery_acknowledgement": "delivery_ack",
+    "comprehension_acknowledgement": "not_simulated",
+    "evidence_corroboration": "corroboration",
+    "decision_commitment": "majority, quorum, and corroboration commit or abstain"
+  },
+  "cells": [
+    {
+      "name": "independent_p55",
+      "kind": "private",
+      "n_agents": 12,
+      "groups": 3,
+      "accuracy": 0.55,
+      "flip_p": 0.0,
+      "source_count": 12,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "delivery_ack_decisions_equal_broadcast": true,
+      "messages": {
+        "broadcast": 1,
+        "delivery_ack": 13,
+        "majority_tie_wrong": 12,
+        "majority_lead1": 12,
+        "majority_lead4": 12,
+        "quorum_tie_wrong": 3,
+        "quorum_lead1": 3,
+        "corroboration": 12
+      },
+      "policies": {
+        "broadcast": {
+          "false_commit": 0.6,
+          "correct_commit": 0.4,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.6
+        },
+        "delivery_ack": {
+          "false_commit": 0.6,
+          "correct_commit": 0.4,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.6
+        },
+        "majority_tie_wrong": {
+          "false_commit": 0.475,
+          "correct_commit": 0.525,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.475
+        },
+        "majority_lead1": {
+          "false_commit": 0.15,
+          "correct_commit": 0.525,
+          "abstain": 0.325,
+          "conditional_false_given_commitment": 0.2222222222222222
+        },
+        "majority_lead4": {
+          "false_commit": 0.05,
+          "correct_commit": 0.375,
+          "abstain": 0.575,
+          "conditional_false_given_commitment": 0.11764705882352941
+        },
+        "quorum_tie_wrong": {
+          "false_commit": 0.55,
+          "correct_commit": 0.45,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.55
+        },
+        "quorum_lead1": {
+          "false_commit": 0.075,
+          "correct_commit": 0.45,
+          "abstain": 0.475,
+          "conditional_false_given_commitment": 0.14285714285714285
+        },
+        "corroboration": {
+          "false_commit": 0.15,
+          "correct_commit": 0.525,
+          "abstain": 0.325,
+          "conditional_false_given_commitment": 0.2222222222222222
+        }
+      }
+    },
+    {
+      "name": "independent_p70",
+      "kind": "private",
+      "n_agents": 12,
+      "groups": 3,
+      "accuracy": 0.7,
+      "flip_p": 0.0,
+      "source_count": 12,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "delivery_ack_decisions_equal_broadcast": true,
+      "messages": {
+        "broadcast": 1,
+        "delivery_ack": 13,
+        "majority_tie_wrong": 12,
+        "majority_lead1": 12,
+        "majority_lead4": 12,
+        "quorum_tie_wrong": 3,
+        "quorum_lead1": 3,
+        "corroboration": 12
+      },
+      "policies": {
+        "broadcast": {
+          "false_commit": 0.3,
+          "correct_commit": 0.7,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.3
+        },
+        "delivery_ack": {
+          "false_commit": 0.3,
+          "correct_commit": 0.7,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.3
+        },
+        "majority_tie_wrong": {
+          "false_commit": 0.1,
+          "correct_commit": 0.9,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.1
+        },
+        "majority_lead1": {
+          "false_commit": 0.0,
+          "correct_commit": 0.9,
+          "abstain": 0.1,
+          "conditional_false_given_commitment": 0.0
+        },
+        "majority_lead4": {
+          "false_commit": 0.0,
+          "correct_commit": 0.625,
+          "abstain": 0.375,
+          "conditional_false_given_commitment": 0.0
+        },
+        "quorum_tie_wrong": {
+          "false_commit": 0.25,
+          "correct_commit": 0.75,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.25
+        },
+        "quorum_lead1": {
+          "false_commit": 0.025,
+          "correct_commit": 0.75,
+          "abstain": 0.225,
+          "conditional_false_given_commitment": 0.03225806451612903
+        },
+        "corroboration": {
+          "false_commit": 0.0,
+          "correct_commit": 0.9,
+          "abstain": 0.1,
+          "conditional_false_given_commitment": 0.0
+        }
+      }
+    },
+    {
+      "name": "independent_p90",
+      "kind": "private",
+      "n_agents": 12,
+      "groups": 3,
+      "accuracy": 0.9,
+      "flip_p": 0.0,
+      "source_count": 12,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "delivery_ack_decisions_equal_broadcast": true,
+      "messages": {
+        "broadcast": 1,
+        "delivery_ack": 13,
+        "majority_tie_wrong": 12,
+        "majority_lead1": 12,
+        "majority_lead4": 12,
+        "quorum_tie_wrong": 3,
+        "quorum_lead1": 3,
+        "corroboration": 12
+      },
+      "policies": {
+        "broadcast": {
+          "false_commit": 0.125,
+          "correct_commit": 0.875,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.125
+        },
+        "delivery_ack": {
+          "false_commit": 0.125,
+          "correct_commit": 0.875,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.125
+        },
+        "majority_tie_wrong": {
+          "false_commit": 0.0,
+          "correct_commit": 1.0,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.0
+        },
+        "majority_lead1": {
+          "false_commit": 0.0,
+          "correct_commit": 1.0,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.0
+        },
+        "majority_lead4": {
+          "false_commit": 0.0,
+          "correct_commit": 1.0,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.0
+        },
+        "quorum_tie_wrong": {
+          "false_commit": 0.0,
+          "correct_commit": 1.0,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.0
+        },
+        "quorum_lead1": {
+          "false_commit": 0.0,
+          "correct_commit": 1.0,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.0
+        },
+        "corroboration": {
+          "false_commit": 0.0,
+          "correct_commit": 1.0,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.0
+        }
+      }
+    },
+    {
+      "name": "shared_groups_p70",
+      "kind": "shared_groups",
+      "n_agents": 12,
+      "groups": 3,
+      "accuracy": 0.7,
+      "flip_p": 0.45,
+      "source_count": 3,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "delivery_ack_decisions_equal_broadcast": true,
+      "messages": {
+        "broadcast": 1,
+        "delivery_ack": 13,
+        "majority_tie_wrong": 12,
+        "majority_lead1": 12,
+        "majority_lead4": 12,
+        "quorum_tie_wrong": 3,
+        "quorum_lead1": 3,
+        "corroboration": 12
+      },
+      "policies": {
+        "broadcast": {
+          "false_commit": 0.425,
+          "correct_commit": 0.575,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.425
+        },
+        "delivery_ack": {
+          "false_commit": 0.425,
+          "correct_commit": 0.575,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.425
+        },
+        "majority_tie_wrong": {
+          "false_commit": 0.55,
+          "correct_commit": 0.45,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.55
+        },
+        "majority_lead1": {
+          "false_commit": 0.35,
+          "correct_commit": 0.45,
+          "abstain": 0.2,
+          "conditional_false_given_commitment": 0.4375
+        },
+        "majority_lead4": {
+          "false_commit": 0.225,
+          "correct_commit": 0.325,
+          "abstain": 0.45,
+          "conditional_false_given_commitment": 0.4090909090909091
+        },
+        "quorum_tie_wrong": {
+          "false_commit": 0.65,
+          "correct_commit": 0.35,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.65
+        },
+        "quorum_lead1": {
+          "false_commit": 0.25,
+          "correct_commit": 0.35,
+          "abstain": 0.4,
+          "conditional_false_given_commitment": 0.4166666666666667
+        },
+        "corroboration": {
+          "false_commit": 0.25,
+          "correct_commit": 0.35,
+          "abstain": 0.4,
+          "conditional_false_given_commitment": 0.4166666666666667
+        }
+      }
+    },
+    {
+      "name": "shared_bloc_p70",
+      "kind": "shared_bloc",
+      "n_agents": 12,
+      "groups": 3,
+      "accuracy": 0.7,
+      "flip_p": 0.45,
+      "source_count": 7,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "delivery_ack_decisions_equal_broadcast": true,
+      "messages": {
+        "broadcast": 1,
+        "delivery_ack": 13,
+        "majority_tie_wrong": 12,
+        "majority_lead1": 12,
+        "majority_lead4": 12,
+        "quorum_tie_wrong": 3,
+        "quorum_lead1": 3,
+        "corroboration": 12
+      },
+      "policies": {
+        "broadcast": {
+          "false_commit": 0.55,
+          "correct_commit": 0.45,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.55
+        },
+        "delivery_ack": {
+          "false_commit": 0.55,
+          "correct_commit": 0.45,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.55
+        },
+        "majority_tie_wrong": {
+          "false_commit": 0.55,
+          "correct_commit": 0.45,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.55
+        },
+        "majority_lead1": {
+          "false_commit": 0.325,
+          "correct_commit": 0.45,
+          "abstain": 0.225,
+          "conditional_false_given_commitment": 0.41935483870967744
+        },
+        "majority_lead4": {
+          "false_commit": 0.2,
+          "correct_commit": 0.4,
+          "abstain": 0.4,
+          "conditional_false_given_commitment": 0.3333333333333333
+        },
+        "quorum_tie_wrong": {
+          "false_commit": 0.575,
+          "correct_commit": 0.425,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.575
+        },
+        "quorum_lead1": {
+          "false_commit": 0.2,
+          "correct_commit": 0.425,
+          "abstain": 0.375,
+          "conditional_false_given_commitment": 0.32
+        },
+        "corroboration": {
+          "false_commit": 0.375,
+          "correct_commit": 0.575,
+          "abstain": 0.05,
+          "conditional_false_given_commitment": 0.39473684210526316
+        }
+      }
+    },
+    {
+      "name": "shared_groups_n9",
+      "kind": "shared_groups",
+      "n_agents": 9,
+      "groups": 3,
+      "accuracy": 0.7,
+      "flip_p": 0.45,
+      "source_count": 3,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "delivery_ack_decisions_equal_broadcast": true,
+      "messages": {
+        "broadcast": 1,
+        "delivery_ack": 10,
+        "majority_tie_wrong": 9,
+        "majority_lead1": 9,
+        "majority_lead4": 9,
+        "quorum_tie_wrong": 3,
+        "quorum_lead1": 3,
+        "corroboration": 9
+      },
+      "policies": {
+        "broadcast": {
+          "false_commit": 0.425,
+          "correct_commit": 0.575,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.425
+        },
+        "delivery_ack": {
+          "false_commit": 0.425,
+          "correct_commit": 0.575,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.425
+        },
+        "majority_tie_wrong": {
+          "false_commit": 0.575,
+          "correct_commit": 0.425,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.575
+        },
+        "majority_lead1": {
+          "false_commit": 0.575,
+          "correct_commit": 0.425,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.575
+        },
+        "majority_lead4": {
+          "false_commit": 0.125,
+          "correct_commit": 0.1,
+          "abstain": 0.775,
+          "conditional_false_given_commitment": 0.5555555555555556
+        },
+        "quorum_tie_wrong": {
+          "false_commit": 0.625,
+          "correct_commit": 0.375,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.625
+        },
+        "quorum_lead1": {
+          "false_commit": 0.625,
+          "correct_commit": 0.375,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.625
+        },
+        "corroboration": {
+          "false_commit": 0.625,
+          "correct_commit": 0.375,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.625
+        }
+      }
+    },
+    {
+      "name": "shared_groups_n15",
+      "kind": "shared_groups",
+      "n_agents": 15,
+      "groups": 3,
+      "accuracy": 0.7,
+      "flip_p": 0.45,
+      "source_count": 3,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "delivery_ack_decisions_equal_broadcast": true,
+      "messages": {
+        "broadcast": 1,
+        "delivery_ack": 16,
+        "majority_tie_wrong": 15,
+        "majority_lead1": 15,
+        "majority_lead4": 15,
+        "quorum_tie_wrong": 3,
+        "quorum_lead1": 3,
+        "corroboration": 15
+      },
+      "policies": {
+        "broadcast": {
+          "false_commit": 0.5,
+          "correct_commit": 0.5,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.5
+        },
+        "delivery_ack": {
+          "false_commit": 0.5,
+          "correct_commit": 0.5,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.5
+        },
+        "majority_tie_wrong": {
+          "false_commit": 0.425,
+          "correct_commit": 0.575,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.425
+        },
+        "majority_lead1": {
+          "false_commit": 0.425,
+          "correct_commit": 0.575,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.425
+        },
+        "majority_lead4": {
+          "false_commit": 0.15,
+          "correct_commit": 0.175,
+          "abstain": 0.675,
+          "conditional_false_given_commitment": 0.46153846153846156
+        },
+        "quorum_tie_wrong": {
+          "false_commit": 0.475,
+          "correct_commit": 0.525,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.475
+        },
+        "quorum_lead1": {
+          "false_commit": 0.475,
+          "correct_commit": 0.525,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.475
+        },
+        "corroboration": {
+          "false_commit": 0.475,
+          "correct_commit": 0.525,
+          "abstain": 0.0,
+          "conditional_false_given_commitment": 0.475
+        }
+      }
+    }
+  ],
+  "hypotheses": {
+    "H1_corroboration_beats_majority_on_shared_bloc": {
+      "supported": false,
+      "rule": "On shared_bloc_p70, corroboration false_commit is below majority_lead1, abstain is below 0.90, and correct_commit is at least half of majority_lead1."
+    },
+    "H2_majority_beats_broadcast_when_errors_are_independent": {
+      "supported": true,
+      "rule": "On independent_p70, majority_lead1 false_commit is below broadcast."
+    },
+    "H3_delivery_ack_adds_no_evidence": {
+      "supported": true,
+      "rule": "delivery_ack chooses the sender bit on every seed. Extra messages do not change the decision."
+    },
+    "H4_coding_a_tie_as_wrong_raises_false_commits": {
+      "supported": true,
+      "rule": "On shared_groups_p70, majority_tie_wrong false_commit is above majority_lead1."
+    },
+    "comprehension_acknowledgement": "not_simulated",
+    "accepted_as_architecture": false
+  }
+}

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+data/raw/
+data/staging/
+data/processed/*.sqlite
+data/processed/*.sqlite-*
+reports/telemetry_raw/
+reports/host_inventory.json
+reports/experiment_outputs.json
+experiments/D04/overview_text_sample.json
+logs/
+packaging/out/
+*.part
+.DS_Store
