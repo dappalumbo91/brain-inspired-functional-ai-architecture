@@ -4,5 +4,6 @@ experiments/E267/result.json -text
 experiments/E268/result.json -text
 experiments/E269/result.json -text
 experiments/E270/result.json -text
+experiments/E271/result.json -text
 LICENSE text eol=lf
 *.pdf binary

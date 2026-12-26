@@ -1082,6 +1082,28 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Next step.** Ask whether the same facts can select or construct the count on the indicated side when more than one procedure can be stored, without a field that names the operation, and without counting a refusal as if the other count had been performed. Leave the class caps unchanged. Leave the controller uninstalled.
 
+## E271 — selection and construction of two counts
+
+**Status.** One run. Not accepted. Not installed. E270 was not modified. The earlier abstraction step was not called. Result SHA-256 `a483a1cada22eb625147b63029f62c50c7d1af0c1594f00cc47e441239b54fab`, 1186723 bytes. A second `capability-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-055 asks two questions and scores them apart. Can independent facts select between a stored above-count and a stored below-count when the request does not name either one? When one of those counts is missing, can separate training rows support construction and later use? A handled refusal is not a completed count. D-055 also records that E270's published task-solution count of 40 included 20 executions and 20 refusals. That published field was not rewritten.
+
+**Rule.** The setpoint stays 0. The policy sentence is the E270 sentence and is not parsed. Probe labels count values on the same numeric side as the reference. The selector keeps the one stored callable that matches those labels. It does not receive the request and it does not use a direction name as a key. Empty training does not call the proposer.
+
+**Part A result.** Stream 271, 20 identifiable replicates, worst draw attempt 0, 100 primary cases an arm. The frozen arm completed 20 above-counts and 0 below-counts, and its 20 below-setpoint cases were one-procedure refusals. The descriptor baseline executed 0. The fact selector completed 20 above-counts and 20 below-counts, with 0 incorrect executions and 100 handled decisions. The shuffled arm completed 0 nominal tasks, recorded 40 nominal incorrect executions, and matched the attached facts on 100 of 100. Nominal handled decisions were 20, the collision between a missing reference and a reference at the setpoint. Scored trials were 0. Exposure trials were 48 on the frozen arm and 93 on the two-count arms. Stream 2719 had 43 and 99. The generator was not changed.
+
+**Part B result.** 80 cases an arm. Retrieval-only executed 0. Grounded construction completed 40 missing-count tasks, approved 40, reused 40 after the session break, and matched a second sequence on 40. Empty-training executions were 0. Scored trials were 90 and exposure trials were 194. Fresh construction completed 40 with 0 exposure trials and 90 scored trials. The two relations are `more_completed_tasks_without_more_incorrect_executions` and `more_completed_missing_tasks`. Both flags are true. They are not one score. `architecture_improvement_claimed` is false.
+
+**Diagnostics.** Outside the primary scores, a stale applicability record was a refusal and the facts were not consulted, 20 of 20, on the frozen arm, the selector, and the shuffled arm. A fixed label that matches the above-count did not change the selector's two sided executions, 20 of 20. A non-numeric reading abstained without execution, 20 of 20.
+
+**What did not fail.** Every arm kept `range`, `min`, and the first affine relationship on 20 of 20. Historical constructor trials were 2. Part A ended at 19 episodes and 0 constructor trials. Wall time was 0.161 seconds. Process time was 0.109 seconds. Resident memory was 239,480,832 bytes. The driver memory counter moved from 1181 MiB to 1169 MiB. `gpu_used` is false. Each reported cost, 2,734,375 ns, divides the whole-run process time by 40 completed tasks. Those equal quotients are not exclusive costs and are not equal work.
+
+**Reading.** The selector executes the stored count on the indicated side, including the below-count the frozen arm only refuses. Construction adds a missing count from training rows when those rows exist. The probes and the side rule were written in advance. The session break does not clear a persistent procedure. This is not general semantic understanding and not an accepted architecture.
+
+**Next step.** Ask whether the same facts still select or construct a count when the setpoint is not fixed at 0, or when the required behavior is outside these two counts, without a field that names the operation. Do not count a refusal as a completed task.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.

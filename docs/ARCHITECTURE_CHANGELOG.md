@@ -88,6 +88,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `objective-round` writes E270 once. Retrieval and the E269 check stay as they were. A further separate function compares a reference with a setpoint and does not read the task text. On stream 270, with applicability held supporting, that function accepted the stored above-count when the reference was above zero, refused it when the reference was below zero, and abstained when the reference was missing or split. A stale applicability record was still a refusal. Nothing is installed. D-054 records the run. The three loops remain a scaffold. The side check is not a fourth loop.
 
+`capability-round` writes E271 once. It does not revise E270. Part A selects between two stored counts by probe fit and does not read the request. Part B may construct a missing count from separate training rows. The scores are not combined. Nothing is installed. D-056 records the run. The three loops remain a scaffold. Probe fit is not a fourth loop.
+
 ## Not changed
 
 - Interface schema files.
