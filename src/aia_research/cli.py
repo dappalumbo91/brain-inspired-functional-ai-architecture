@@ -59,6 +59,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("abstraction-round")
     sub.add_parser("integrated-round")
     sub.add_parser("transfer-round")
+    sub.add_parser("evidence-round")
     sub.add_parser("milestone")
 
     args = parser.parse_args(argv)
@@ -234,6 +235,12 @@ def main(argv: list[str] | None = None) -> int:
         from aia_research.transfer_round import write_transfer_result
 
         written = write_transfer_result(root)
+        print(json.dumps(written, indent=2))
+        return 0
+    if args.command == "evidence-round":
+        from aia_research.evidence_round import write_evidence_result
+
+        written = write_evidence_result(root)
         print(json.dumps(written, indent=2))
         return 0
     if args.command == "alpha-milestone":

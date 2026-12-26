@@ -1028,6 +1028,34 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Next step.** The following experiment should ask whether a matching request can be refused when the observations do not confirm it. That check stays separate from the request text. The class caps stay as they are. Interval and inclusive programs are not added in order to score those traps. E266 stays closed.
 
+## E269 — evidence-gated procedural invocation
+
+**Status.** One run. Not accepted. Not installed. E266 and E268 were not modified. The E266 abstraction was not called. Result SHA-256 `c0b8fae636b30fc0b31fc27406a95973177abb4d70c35e7373e8eb2f60a4cf0b`, 376683 bytes. A second `evidence-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-050 asked whether a stored count can be withheld when the request matches it and an independent observation does not support the approval contract. The class cap stays 4. Construction is disabled on the scored problems. The verifier does not receive the request or the hidden count label.
+
+**Contract.** The clauses are finite inputs, the approval instrument, the approval seal, an observation epoch inside the approval epoch plus a horizon of 1, and agreement when a second record is present. The contract does not restate the count, the direction, or the pivot. The stored program `threshold:count:gt:0` was fit from exposure rows. The contract was copied from the exposure observation. Nothing in it was learned from the scored observations.
+
+**Evidence limit.** These observations do not say which operation the situation requires. A side diagnostic keeps the supporting record and scores the execution against a hidden below-count. The gated arm accepts, the execution matches the stored count, and it does not answer that hidden label. That case is outside the primary score. No answer-bearing field was added.
+
+**Arms.** Frozen contextual retrieval is the E268 path with construction off. Evidence-gated retrieval uses the same descriptor match and then the verifier. The shuffled arm rotates the observation records across the four conditions and leaves the request unchanged. Exposure may construct the one count. Scored problems may not.
+
+**Result.** Stream 269, 20 identifiable replicates, worst draw attempt 0. On 80 primary cases, frozen contextual recorded 20 correct acceptances and 60 false acceptances, executed all 80, and solved 20 tasks. Evidence-gated retrieval recorded 20 correct acceptances, 20 correct refusals, 20 correct abstentions, and 20 conflict abstentions. It executed 20, solved 40 tasks, and made 0 false acceptances and 0 false refusals. The shuffled arm made 20 false acceptances, 20 false refusals, and 0 task solutions. Scored constructor trials were 0 on every arm. Exposure successes were 20 and exposure trials were 56 on every arm. The stream-2699 registration check in D-050 had the same decision counts and 47 exposure trials. The generator was not changed.
+
+**Decisions.** Support was accepted by both scored arms, and the execution matched `threshold:count:gt:0`, 20 of 20. Contradict was accepted by the frozen arm and refused by the gated arm as a stale observation, 20 of 20. Insufficient evidence was accepted by the frozen arm and abstained by the gated arm, 20 of 20. Conflict was accepted by the frozen arm and abstained by the gated arm, 20 of 20. Abstention is not a solved task. A refusal counts as the solved task only on the contradictory condition. Coverage was 1.0, 0.25, and 0.25. Selective accuracy among executed cases was 1.0. The frozen arm's mathematical matches include its false acceptances.
+
+**Control.** The shuffled full outcome matched the attached record on 80 of 80 and the nominal condition on 0 of 80. The decision alone agreed with the nominal condition on 20 of 80, because an insufficient case that received a conflicting record still abstains. That arm is not in the improvement comparison. The registered relation is `fewer_false_acceptances`. `architecture_improvement_claimed` is false.
+
+**Failures, kept separate.** The gated primary classes are correct acceptance, correct refusal, correct abstention, and evidence conflict. Candidate-not-found, provenance failure, integrity failure, an incomplete contract, and a verification defect are 0 on those rows. A never-stored direction is `candidate_not_found` and does not execute. That row is outside the primary score. The unit checks cover a bad seal and a wrong instrument. Those were not the official contradictory condition.
+
+**What did not fail.** Every arm kept `range`, `min`, and the first affine relationship on 20 of 20. Historical constructor trials were 2. Final procedure counters were 5 and final episode counters were 19. Wall time was 0.080 seconds. Process time was 0.031 seconds. Resident memory of the whole process was 230,428,672 bytes. The driver memory counter did not change. No GPU buffer was allocated. The stored cost figure, 390,625 ns, divides that whole-run process time by the gated arm's 80 correctly handled decisions. It is not that arm's exclusive cost. Memory writes and candidate evaluations were not recorded as separate counters. Coordinator steps were 240, 260, and 260. Memory reads were 160 on every arm. Equal constructor trials are not equal work.
+
+**Reading.** Descriptor match finds the stored count. The evidence check decides whether the approval circumstances hold. On this bench the check refuses a stale record, abstains when the record is missing or in conflict, and still executes when the record supports the contract, including when a hidden label names the other count. The calculation can be the stored count and still fail to answer that hidden task. This is not truth verification, not general reasoning, and not an accepted architecture.
+
+**Next step.** The next observation should say whether the approved circumstances are the ones the situation requires. It must not be the request and it must not be the scorer's hidden label. Do not add a retrieval key that carries that answer. Leave the class caps unchanged. Leave the controller uninstalled.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.

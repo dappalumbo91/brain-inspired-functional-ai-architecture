@@ -84,6 +84,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `transfer-round` writes E268 once. A descriptor records the schema, direction, and pivot of an approved program. Exact-key retrieval still reads the context name. Contextual retrieval matches the descriptor. Construction still reads training rows only. On stream 268 the descriptor match transferred the stored counts, and the same match applied a lying request. That incorrect application keeps the largest scored count from counting as an improvement over fresh. A separate block compares the frozen E267 controller with a fixed count schedule and is not part of the retrieval score. Nothing is installed. D-049 records the run. The three loops remain a scaffold.
 
+`evidence-round` writes E269 once. Retrieval stays the E268 descriptor match. A separate check reads the approval contract and the observation record and does not read the request. Invocation accepts, refuses, or abstains, and only an acceptance executes. On stream 269 the check withheld a stale, missing, or conflicting record and still executed the stored count when the record supported the contract. It did not detect a hidden label that names the other count. Nothing is installed. D-051 records the run. The three loops remain a scaffold. The evidence check is not a fourth loop.
+
 ## Not changed
 
 - Interface schema files.
