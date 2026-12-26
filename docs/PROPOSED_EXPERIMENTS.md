@@ -1,4 +1,4 @@
-# Experiments E232–E265
+# Experiments E232–E266
 
 Status labels stay separate. Proposed is not executed. Executed is not accepted as an architectural decision. An audit is not a rescore.
 
@@ -36,6 +36,7 @@ Status labels stay separate. Proposed is not executed. Executed is not accepted 
 | E263 | Which preregistered cause explains the E262 recovery failure? | Unchanged E262 estimator. Noiseless specification checks, matched positive controls, the original generators on new seeds, a penalty audit that does not select, and a stored BIC contrast that does not select. | Executed. Primary cause unresolved. Identifiability limitation recorded. Biology not refit. Not installed. `experiments/E263/result.json`. D-039. |
 | E264 | Can Architecture Alpha construct a variable-length count that its closed grammar cannot express? | Finite fold class, training-only search, frozen 4-trial budget, matched arms. Seed stream 264. | Executed. Held-out acquisition 0 of 20. The target program was not examined. Not installed. `experiments/E264/result.json`. D-041. |
 | E265 | Can a different construction strategy discover that count inside the same four-trial budget? | Three arms: original allocation, targeted fold search, and training-example synthesis. Historical setup trials are recorded separately. Seed stream 265. | Executed. Held-out acquisition 1, 2, and 20 of 20. Related-task acquisition 0, 0, and 11 of 20. Not installed. `experiments/E265/result.json`. D-043. |
+| E266 | Can an abstraction formed from retained programs make a later capability cheaper or more reliable? | Four arms: fresh synthesis, exact retrieval, one-step anti-unification, and no expansion. Four trials per task. Seed stream 266. | Executed. The accepted abstraction tied exact retrieval and did not beat fresh synthesis on later tasks. Not installed. `experiments/E266/result.json`. D-045. |
 | E238 | Do recruitment, dance decay, targeted stop signals, and quorum change decision quality, speed, and robustness when they are separate processes? | The preregistered H1–H7 rules, on primary and held-out seeds, with scales frozen before the run. | Executed. Not accepted. `experiments/E238/result.json`. |
 | E239 | Can task control and active sensing be measured as separate controllers, and can observation reliability be predicted without the hidden truth? | The preregistered H1–H6 rules. Part C stays a separate learning scenario. | Executed. Not accepted. `experiments/E239/result.json`. |
 

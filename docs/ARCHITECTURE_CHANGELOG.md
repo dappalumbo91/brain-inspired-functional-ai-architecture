@@ -78,6 +78,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `adaptive-round` writes E265 once. Three strategies share the same setup and then receive four incremental trials. Historical trials stay in the ledger and do not raise the declared cap. Example-driven synthesis acquires the count more often than the original allocation or a four-program fold draw. The threshold grammar is not installed. D-043 records the run. The three loops remain a scaffold.
 
+`abstraction-round` writes E266 once. Four arms share the setup. Each later task has its own four trials, declared in advance as at most 24 incremental executions. One anti-unification step may propose an abstraction from retained source programs. On the replicates where that proposal was accepted, it tied exact retrieval and did not make a new threshold, an interval, or a sum easier to acquire. The abstraction is not installed. D-045 records the run. The three loops remain a scaffold.
+
 ## Not changed
 
 - Interface schema files.

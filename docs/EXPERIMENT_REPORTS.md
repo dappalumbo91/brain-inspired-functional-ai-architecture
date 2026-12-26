@@ -964,6 +964,24 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Reading.** Example-driven synthesis made better use of the four-trial cap on this family. That is a search comparison. It is not an accepted architecture and it is not general intelligence.
 
+## E266 — reusable computational abstractions
+
+**Status.** One run. Not accepted. Not installed. E264 and E265 were not modified. Result SHA-256 `68ad4fc7b631806a4c8fcbbc5f313f49615b2d61f298c6eaeff91be30a39d675`, 1522619 bytes. A second `abstraction-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-044 asked whether anti-unifying retained source programs would make later tasks cheaper or more reliable than fresh synthesis under the same four trials per task. The class cap stays 4. The counter is reset before each task, so the declared maximum is 24 incremental executions. Historical setup trials stay separate.
+
+**Family.** Count values greater than 0, count values less than 0, count values greater than 0.25, count values strictly inside (-0.1, 0.3), sum values greater than 0.25, and a new sample of the first count. The sum uses 0.25 because a zero-threshold sum matches a -0.1 threshold on the main alphabet. The shifted distribution places probes, including -0.05, 0.05, 0.2, and 0.27, that the training alphabet does not contain.
+
+**Abstractions.** Eighteen replicates retained both source counts at pivot 0. All 18 proposals were accepted, with direction as the only hole and savings 2. Their instantiations are those two programs and no others. Two replicates had fewer than two retained sources. Those proposals were rejected, kept, and followed by fresh synthesis. No abstraction was installed.
+
+**Result.** Later successes were 42 for fresh synthesis, 19 for exact retrieval, 24 for learned abstraction, and 0 for no expansion. Fresh synthesis acquired the new count on 20 of 20 and the sum on 19 of 20. It acquired the repeated count on 3 of 20 and hit the procedure cap on the other 17. Exact retrieval acquired only the repeated count, on 19 of 20. On the 18 accepted-abstraction replicates, learned abstraction matched exact retrieval exactly: 18 repeated counts, 134 later trials, and no new threshold, interval, or sum. Its two extra new-task successes are the fallback replicates. The registered rule therefore does not call the abstraction an improvement over fresh synthesis. The arm-level advantage over exact retrieval is those fallback replicates, not a new abstraction. The interval was outside every searched list.
+
+**What did not fail.** Every arm kept `range`, `min`, and the first affine relationship on 20 of 20. Every program that was acquired also passed the longer sequences and the shifted distribution. Wall time was 0.190 seconds. Process time was 0.172 seconds. Abstraction formation across all replicates took 0.000424 seconds. Resident memory of the whole process was 222,167,040 bytes. No GPU library was loaded.
+
+**Reading.** Reuse makes the same count available again. A library that freezes pivot 0 does not make a different threshold, an interval, or a sum easier to acquire. Fresh synthesis still reaches the new single-threshold tasks, and the procedure cap then blocks another stored copy of the original count. A compact library is not an accepted architecture.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.
