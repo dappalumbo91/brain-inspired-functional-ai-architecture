@@ -13,3 +13,7 @@ The draft is CC BY 4.0. The software is not.
 ## 2026-12-26 — E271
 
 The draft now includes the stream-271 selection and construction comparison. Part A and Part B are scored apart. E270's published task-solution count of 40 is described as 20 executions and 20 refusals. That published field is not rewritten, and E270 is not described as general objective understanding. E271 is not described as general semantic understanding. The comparison flags are reported, and the architecture is not accepted. The E269 and E270 numbers above are unchanged.
+
+## 2026-12-26 — E272
+
+The draft now includes the stream-272 variable-setpoint comparison. Part A and Part B are scored apart. E271's selection result and construction result stay separate, and E271 is not described as general semantic understanding. E272 is not described as generic parameter binding or as general semantic understanding. The comparison flags are reported, and the architecture is not accepted. The E269, E270, and E271 numbers above are unchanged.

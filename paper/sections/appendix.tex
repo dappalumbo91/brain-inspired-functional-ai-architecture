@@ -4,7 +4,7 @@
 
 The canonical repository is \url{https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture}. Release v1.0 is commit \path{486a03ed18eeda30abc75cdd40b4c62a54fb3293}. Its research-record zip is SHA-256 \path{38c465ccf14a5dc3570691220ea5f4db8af1f3b5c4b87e74487e9cc51f562c8d} (1,071,447 bytes, 236 zip entries). That digest is not inside the zip.
 
-Table~\ref{tab:pins} lists the Alpha results cited above. Each hash is the SHA-256 of that experiment's result file. E264 through E269 are in the v1.0 commit named above. E270 and E271 are later files and were not written back into that release. Decisions D-041 through D-051 are the matching log entries. D-040, D-042, D-044, D-046, D-048, and D-050 are the registrations and are not rewritten with the scores. D-053 and D-055 register E270 and E271. D-054 and D-056 record those scores. The registration entries are not rewritten with the scores.
+Table~\ref{tab:pins} lists the Alpha results cited above. Each hash is the SHA-256 of that experiment's result file. E264 through E269 are in the v1.0 commit named above. E270, E271, and E272 are later files and were not written back into that release. Decisions D-041 through D-051 are the matching log entries. D-040, D-042, D-044, D-046, D-048, and D-050 are the registrations and are not rewritten with the scores. D-053, D-055, and D-057 register E270, E271, and E272. D-054, D-056, and D-058 record those scores. The registration entries are not rewritten with the scores.
 
 \begin{table}[ht]
 \centering
@@ -29,15 +29,17 @@ E270 & \texttt{ff45de7bd607607fb4c711d4b72b1948} & 439,767 \\
  & \texttt{d95b5176961e52b2671d3b43b3d3c3fb} & \\
 E271 & \texttt{a483a1cada22eb625147b63029f62c50} & 1,186,723 \\
  & \texttt{c7d1af0c1594f00cc47e441239b54fab} & \\
+E272 & \texttt{85a567cb78ea0253a10a3535bb3ca0b2} & 8,626,932 \\
+ & \texttt{e6885f698e94436a2c096baf3d8c2123} & \\
 \bottomrule
 \end{tabular}
 \caption{Pinned result files. Each hash is split across two lines for the table. Earlier experiments E225 through E263 remain in the same repository and were not rewritten by these runs.}
 \label{tab:pins}
 \end{table}
 
-The suite at the E269 hash pin was 176 passed tests in 8.97 seconds. The suite at the E270 hash pin was 182 passed tests in 11.10 seconds. The suite at the E271 hash pin was 188 passed tests in 11.17 seconds. Earlier checkpoints remain the checkpoints of their own pins, including 170 passed in 9.11 seconds after E268 and 165 passed in 11.70 seconds after E267.
+The suite at the E269 hash pin was 176 passed tests in 8.97 seconds. The suite at the E270 hash pin was 182 passed tests in 11.10 seconds. The suite at the E271 hash pin was 188 passed tests in 11.17 seconds. The suite at the E272 hash pin was 196 passed tests in 8.62 seconds. Earlier checkpoints remain the checkpoints of their own pins, including 170 passed in 9.11 seconds after E268 and 165 passed in 11.70 seconds after E267.
 
-Official commands, each of which refuses a second call, are \path{python -m aia_research constructive-round}, \path{adaptive-round}, \path{abstraction-round}, \path{integrated-round}, \path{transfer-round}, \path{evidence-round}, \path{objective-round}, and \path{capability-round}. Tests do not call the official runners.
+Official commands, each of which refuses a second call, are \path{python -m aia_research constructive-round}, \path{adaptive-round}, \path{abstraction-round}, \path{integrated-round}, \path{transfer-round}, \path{evidence-round}, \path{objective-round}, \path{capability-round}, and \path{setpoint-round}. Tests do not call the official runners.
 
 Class caps in \texttt{Budget} are 64, 8, 4, 32, and 4, in the order episodes, procedures, parameter slots, design rows, and constructor trials.
 
