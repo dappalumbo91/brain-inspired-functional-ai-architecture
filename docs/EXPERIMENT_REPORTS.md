@@ -1104,6 +1104,28 @@ Median held-out error, independent / shared field / pairwise / hybrid: independe
 
 **Next step.** Ask whether the same facts still select or construct a count when the setpoint is not fixed at 0, or when the required behavior is outside these two counts, without a field that names the operation. Do not count a refusal as a completed task.
 
+## E272 — variable-setpoint selection and construction
+
+**Status.** One run. Not accepted. Not installed. E271 was not modified. The closed grammar was not expanded. The earlier abstraction step was not called. Result SHA-256 `85a567cb78ea0253a10a3535bb3ca0b2e6885f698e94436a2c096baf3d8c2123`, 8626932 bytes. A second `setpoint-round` refuses.
+
+**Evidence labels.** Implementation verification established. Synthetic mechanism evidence not established. Biological correspondence not established. Architectural evidence not established.
+
+**Question.** D-057 asks whether the E271 mechanisms still work when the setpoint is not zero. Part A asks whether independent numeric facts can select the strict count on the same side of an unfamiliar setpoint. Part B asks whether training rows can support construction of that missing count. The scores are not added. Generic parameter binding was inspected first and was not supported. `threshold:count:gt:0.25` remains a pivot baked into a name. The new mechanism is isolated in the experimental prototype.
+
+**Rule.** The policy sentence is the E270 sentence and is not parsed. The selector does not receive the request and does not use a direction name as a key. Held-out setpoints are 1.25, 0.05, 8.4, and −4.0. Known stored pivots are 0.5 and −1.5. The declared edge 2.0 is not retained, because the procedure cap is full. Empty training does not call the proposer. The session break does not clear a persistent procedure.
+
+**Part A result.** Stream 272, 20 identifiable replicates, worst draw attempt 0, 600 primary cases an arm. Parameter binding completed 240 tasks, 120 above and 120 below, including 160 on held-out setpoints, with 0 incorrect executions and 0 scored trials. The frozen E271 arm completed 0 and executed 20 incorrect thresholds, all the near-zero above alias of the unmodified probes. Exact-parameter retrieval completed 80, all on the two known pivots, and recorded 160 unavailable decisions on held-out sided cases. The shuffled arm matched the attached facts on 600 of 600, completed 0 nominal tasks, and handled 120 nominal decisions. Those 120 are the collision between an equal reference and a missing reference. Stream 2729 had the same decision counts. The generator was not changed.
+
+**Part B result.** 600 cases an arm. Retrieval-only completed 0 missing tasks and executed 120 already stored procedures. Parameterized construction completed 240 missing tasks, 160 of them held out, approved 240, reused 240 after the session break, and matched the later sequence on 240. Empty-training executions were 0. Wrong-pivot executions were 0. Scored trials were 720. Fresh construction completed 360 missing tasks with 960 scored trials. Fresh is not part of the comparison. The two relations are `more_heldout_tasks_without_more_incorrect_executions` and `more_heldout_missing_tasks`. Both flags are true. They are not one score. `architecture_improvement_claimed` is false.
+
+**Diagnostics.** Outside the primary scores, a stale applicability record was a refusal and the facts were not consulted, 20 of 20, on every Part A arm. The binding diagnostic did not pass the stored misleading request into the selector. A non-numeric reading abstained without execution, 20 of 20.
+
+**What did not fail.** Every arm kept `range`, `min`, and the first affine relationship on 20 of 20. Historical constructor trials were 2. Class caps stayed in place. Wall time was 0.432 seconds. Process time was 0.375 seconds. Resident memory was 249,987,072 bytes. The driver memory counter moved from 1144 MiB to 1149 MiB. `gpu_used` is false. Each reported cost, 1,562,500 ns, divides the whole-run process time by 240 completed tasks. Those equal quotients are not exclusive costs and are not equal work.
+
+**Reading.** Binding can use an observed nonzero setpoint as the threshold of an existing strict count, including setpoints that were not stored. Construction can add that count when the training rows identify one direction. The frozen zero-pivot procedures do not transfer, and at 0.05 the above-count aliases the zero pivot. A closed-over pivot is not a free parameter. This is not general semantic understanding and not an accepted architecture.
+
+**Next step.** Ask whether the architecture can select or acquire a behavior outside these two counts. A thresholded sum is already in the proposer and has not been scored. Do not expand the grammar for that question, and do not combine it with the setpoint result.
+
 ## E229 — adaptive topology
 
 **Hypothesis.** After a deleted-edge perturbation, recomputing the shortest path has a finite cost when the frozen path does not.

@@ -62,6 +62,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("evidence-round")
     sub.add_parser("objective-round")
     sub.add_parser("capability-round")
+    sub.add_parser("setpoint-round")
     sub.add_parser("milestone")
 
     args = parser.parse_args(argv)
@@ -255,6 +256,12 @@ def main(argv: list[str] | None = None) -> int:
         from aia_research.capability_round import write_capability_result
 
         written = write_capability_result(root)
+        print(json.dumps(written, indent=2))
+        return 0
+    if args.command == "setpoint-round":
+        from aia_research.setpoint_round import write_setpoint_result
+
+        written = write_setpoint_result(root)
         print(json.dumps(written, indent=2))
         return 0
     if args.command == "alpha-milestone":

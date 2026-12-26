@@ -90,6 +90,8 @@ D-038 keeps that result and states the governing objective. Research and archite
 
 `capability-round` writes E271 once. It does not revise E270. Part A selects between two stored counts by probe fit and does not read the request. Part B may construct a missing count from separate training rows. The scores are not combined. Nothing is installed. D-056 records the run. The three loops remain a scaffold. Probe fit is not a fourth loop.
 
+`setpoint-round` writes E272 once. It does not revise E271. Generic parameter binding was not already present. The experimental prototype instantiates the existing strict count at an observed nonzero setpoint and, separately, can construct that count when training rows identify one direction. The scores are not combined. The closed grammar is not expanded. Nothing is installed. D-058 records the run. The three loops remain a scaffold. Setpoint binding is not a fourth loop.
+
 ## Not changed
 
 - Interface schema files.
