@@ -17,3 +17,7 @@ The draft now includes the stream-271 selection and construction comparison. Par
 ## 2026-12-26 — E272
 
 The draft now includes the stream-272 variable-setpoint comparison. Part A and Part B are scored apart. E271's selection result and construction result stay separate, and E271 is not described as general semantic understanding. E272 is not described as generic parameter binding or as general semantic understanding. The comparison flags are reported, and the architecture is not accepted. The E269, E270, and E271 numbers above are unchanged.
+
+## 2026-12-26 — E273
+
+The draft now includes the stream-273 thresholded-sum comparison. E272 is described as a temporary procedure bound to an observed number. It is not described as a generic parameterized memory, and its numbers are unchanged. E273 scores acquisition of a strict sum above zero apart from choosing when a sum is appropriate. Fresh construction is separate and is not an advantage on this draw. A count whose number matches is not a completed sum. The comparison flag is reported, and the architecture is not accepted. The E269, E270, E271, and E272 numbers above are unchanged.
