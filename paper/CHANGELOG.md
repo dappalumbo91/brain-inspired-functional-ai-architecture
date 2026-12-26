@@ -9,3 +9,7 @@ Initial living draft. It records the project through E269 and D-051. Negative re
 The draft now includes the stream-270 objective comparison. The rule is a predefined side-of-setpoint check. It is not described as general objective understanding. The comparison flag is reported, and the architecture is not accepted. The E269 numbers above are unchanged.
 
 The draft is CC BY 4.0. The software is not.
+
+## 2026-12-26 — E271
+
+The draft now includes the stream-271 selection and construction comparison. Part A and Part B are scored apart. E270's published task-solution count of 40 is described as 20 executions and 20 refusals. That published field is not rewritten, and E270 is not described as general objective understanding. E271 is not described as general semantic understanding. The comparison flags are reported, and the architecture is not accepted. The E269 and E270 numbers above are unchanged.
