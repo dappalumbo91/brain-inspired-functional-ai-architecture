@@ -19,6 +19,7 @@ from architecture_alpha_0_4.store import (
     MASS_KEY,
     RELATIONSHIP,
     REQUIREMENT,
+    CurrentState,
     EnvironmentalRecord,
     EnvironmentStore,
     IdentityCurrent,
@@ -76,20 +77,30 @@ class ProjectionResult:
 
 
 def project_controller_view(store: EnvironmentStore, query: ProjectionQuery) -> ProjectionResult:
-    """Project the store's current log. Does not modify the store."""
+    """Project the store's current log.
+
+    Several calls at one log version share that version's derived state.
+    The call does not append a record. A historical prefix is projected
+    with ``_project_log`` and derives that prefix on its own.
+    """
 
     if not isinstance(store, EnvironmentStore):
         raise TypeError("store must be an EnvironmentStore")
     if not isinstance(query, ProjectionQuery):
         raise TypeError("query must be a ProjectionQuery")
-    return _project_log(store.log(), query)
+    return _project_log(store.log(), query, state=store.current_state())
 
 
-def _project_log(records: tuple[EnvironmentalRecord, ...], query: ProjectionQuery) -> ProjectionResult:
+def _project_log(
+    records: tuple[EnvironmentalRecord, ...],
+    query: ProjectionQuery,
+    state: CurrentState | None = None,
+) -> ProjectionResult:
     """Project one log tuple. A prefix tuple is an earlier log, not a rewrite."""
 
     _check_query(query)
-    state = derive_current(records)
+    if state is None:
+        state = derive_current(records)
     by_id = {record.record_id: record for record in records}
     requirements = _requirements(by_id, query.requirement_ids)
     objects: list[dict[str, Any]] = []
@@ -261,9 +272,12 @@ def _balance_sources(state: Any, requirement: EnvironmentalRecord) -> tuple[str,
     sources = [requirement.record_id]
     if requirement.record_id != INVENTORY_REQUIREMENT_ID:
         return tuple(sources)
+    pool = getattr(state, "_current_relationships", None)
+    if pool is None:
+        pool = state.current_records
     matches = [
         record
-        for record in state.current_records
+        for record in pool
         if record.record_kind == RELATIONSHIP
         and record.relationship_type == OCCUPANT_RELATIONSHIP
         and INVENTORY_REQUIREMENT_ID in record.endpoints

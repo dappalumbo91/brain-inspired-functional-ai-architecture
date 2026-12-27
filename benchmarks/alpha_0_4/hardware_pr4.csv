@@ -1,0 +1,23 @@
+item,value,note
+python,"3.11.15 (main, Jun  2 2026, 22:29:49) [MSC v.1944 64 bit (AMD64)]",Interpreter used for the optimized measurements and the paired baseline.
+platform,Windows-10-10.0.26300-SP0,
+v18_commit,e0ed87e992ad822ec1e3fd991df660c2f337942f,Worktree used for the paired baseline store.
+implementation_uses_gpu,no,"The profiled modules were imported without torch, cupy, or a CUDA runtime."
+cpu,"{
+  ""Name"": ""AMD Ryzen 7 8700F 8-Core Processor             "",
+  ""NumberOfLogicalProcessors"": 16
+}",CIM inventory. AdapterRAM is not discrete VRAM when nvidia-smi is present.
+memory,"{
+  ""TotalPhysicalMemory"": 33923244032
+}",CIM inventory. AdapterRAM is not discrete VRAM when nvidia-smi is present.
+os,"{
+  ""Caption"": ""Microsoft Windows 11 Home"",
+  ""Version"": ""10.0.26300"",
+  ""BuildNumber"": ""26300""
+}",CIM inventory. AdapterRAM is not discrete VRAM when nvidia-smi is present.
+gpu_cim,"{
+  ""Name"": ""NVIDIA GeForce RTX 5070"",
+  ""AdapterRAM"": 4293918720,
+  ""DriverVersion"": ""32.0.16.1088""
+}",CIM inventory. AdapterRAM is not discrete VRAM when nvidia-smi is present.
+nvidia_smi,"NVIDIA GeForce RTX 5070, 12227 MiB, 1150 MiB",Observed at process start. This profile does not allocate GPU memory.

@@ -1,0 +1,156 @@
+implementation,series,target_records,actual_records,operation,samples,warmup,median_wall_ns,p95_wall_ns,min_wall_ns,max_wall_ns,median_cpu_ns,p95_cpu_ns,tracemalloc_current_bytes,tracemalloc_peak_bytes,rss_bytes,rss_delta_from_baseline_bytes,aux_value,aux_unit,note
+optimized,process,0,0,interpreter_baseline,1,,,,,,,,,,40370176,0,,,"Resident set after imports and frozen-procedure retention, before the profiled stores."
+v1.8_paired,unrelated_history,56,56,construction,1,0,556000,,556000,556000,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,56,56,current_state_derivation,10,1,96800,168000,91900,168000,,,,,,,13,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,560,560,construction,1,0,8091700,,8091700,8091700,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,560,560,append,504,0,10350,34500,4900,96000,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,560,560,entity_admission,126,0,5600,10400,5200,31100,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,560,560,property_admission,252,0,18300,42800,9200,96000,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,560,560,current_state_derivation,10,1,5590850,6810900,5220300,6810900,,,,,,,139,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,5600,5600,construction,1,0,371110300,,371110300,371110300,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,5600,5600,append,5040,0,27950,209100,4900,667300,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,5600,5600,entity_admission,1260,0,5700,9300,5300,199700,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,5600,5600,property_admission,2520,0,129100,245000,26900,667300,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,5600,5600,current_state_derivation,10,1,528985050,546793300,508994000,546793300,,,,,,,1399,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,56000,56000,construction,1,0,36726723700,,36726723700,36726723700,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,56000,56000,append,50400,0,224300,2470300,5200,6147500,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,56000,56000,entity_admission,12600,0,6500,12000,5200,463100,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,56000,56000,property_admission,25200,0,1296600,2735600,215500,4735300,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,unrelated_history,56000,56000,current_state_derivation,1,0,74025754400,,74025754400,74025754400,,,,,,,13999,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,56,56,construction,1,0,567700,,567700,567700,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,56,56,current_state_derivation,10,1,94800,9706900,90800,9706900,,,,,,,13,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,560,560,construction,1,0,5161400,,5161400,5161400,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,560,560,append,504,0,7600,12300,5300,50700,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,560,560,property_admission,252,0,7800,12800,7300,50700,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,560,560,current_state_derivation,10,1,319200,335600,313800,335600,,,,,,,13,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,5600,5600,construction,1,0,65047500,,65047500,65047500,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,5600,5600,append,5040,0,7600,9900,5300,223400,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,5600,5600,property_admission,2520,0,7800,12200,7400,223400,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,5600,5600,current_state_derivation,10,1,2650500,3186200,2539500,3186200,,,,,,,13,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,56000,56000,construction,1,0,2979735600,,2979735600,2979735600,,,,,,,,,One construction window on the v1.8 store. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,56000,56000,append,50400,0,8100,13200,5900,10863200,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,56000,56000,property_admission,25200,0,8400,13600,7500,462000,,,,,,,,,Admission times from this construction window only. Same machine and workload shape. Not the stored v1.8 CSV.
+v1.8_paired,correction_history,56000,56000,current_state_derivation,10,1,36206650,39245200,32469300,39245200,,,,,,,13,identities,Paired v1.8 derive_current on a log tuple built outside the timer. Same machine and workload shape. Not the stored v1.8 CSV.
+optimized,unrelated_history,56,56,construction,1,0,2200400,,2200400,2200400,,,19826,25662,43401216,3031040,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,unrelated_history,56,56,current_state_derivation,10,1,68850,76000,39000,76000,0,0,,,43401216,3031040,13,identities,derive_current on a log tuple built outside the timer.
+optimized,unrelated_history,56,56,current_state_cache_hit,10,1,300,600,100,600,0,0,,,43401216,3031040,,,Second and later current_state calls at the same log version.
+optimized,unrelated_history,56,54,historical_prefix_54,10,1,38000,40200,37300,40200,0,0,,,43401216,3031040,,,derive_current on the original observation_order <= 54 prefix.
+optimized,unrelated_history,56,28,historical_prefix_half,10,1,27350,33300,26900,33300,0,0,,,43401216,3031040,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,unrelated_history,56,56,project_material_cold,10,1,107550,116200,100600,116200,0,0,,,43401216,3031040,,,One material projection after the derived-state cache is dropped.
+optimized,unrelated_history,56,56,project_material_warm,10,1,20050,46300,19300,46300,0,0,,,43401216,3031040,,,One material projection when the current log version is already derived.
+optimized,unrelated_history,56,56,project_material_warm_six,10,1,115150,138700,111400,138700,0,0,,,43401216,3031040,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,unrelated_history,56,56,record_retrieval,30,1,100,400,100,500,0,0,,,43401216,3031040,,,Record-id lookup of the original load-1 mass.
+optimized,unrelated_history,56,56,controller_execution,10,1,1361900,1902200,1202800,1902200,0,15625000,,,43401216,3031040,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,unrelated_history,56,56,end_to_end,10,1,1656300,2135700,1333200,2135700,0,15625000,,,43401216,3031040,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,unrelated_history,56,56,index_container_bytes,1,,,,,,,,,,43401216,3031040,5776,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,unrelated_history,56,56,derived_cache_bytes,1,,,,,,,,,,43401216,3031040,8104,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,unrelated_history,560,560,construction,1,0,19658000,,19658000,19658000,,,259640,306288,43732992,3362816,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,unrelated_history,560,560,append,504,0,27000,47800,19300,177100,,,,,43732992,3362816,,,Every admission in this construction window.
+optimized,unrelated_history,560,560,entity_admission,126,0,26600,47000,21300,177100,,,,,43732992,3362816,,,Entity-record admissions in this window.
+optimized,unrelated_history,560,560,property_admission,252,0,28500,50100,22800,138200,,,,,43732992,3362816,,,Property admissions. Unrelated properties name a just-added entity. Correction properties name load-1.
+optimized,unrelated_history,560,560,current_state_derivation,10,1,386850,421600,372100,421600,0,15625000,,,43732992,3362816,139,identities,derive_current on a log tuple built outside the timer.
+optimized,unrelated_history,560,560,current_state_cache_hit,10,1,150,400,100,400,0,0,,,43732992,3362816,,,Second and later current_state calls at the same log version.
+optimized,unrelated_history,560,54,historical_prefix_54,10,1,37200,45400,36700,45400,0,0,,,43732992,3362816,,,derive_current on the original observation_order <= 54 prefix.
+optimized,unrelated_history,560,280,historical_prefix_half,10,1,185700,191000,184600,191000,0,0,,,43732992,3362816,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,unrelated_history,560,560,project_material_cold,10,1,411300,418900,406200,418900,0,0,,,43732992,3362816,,,One material projection after the derived-state cache is dropped.
+optimized,unrelated_history,560,560,project_material_warm,10,1,31800,35100,31200,35100,0,0,,,43732992,3362816,,,One material projection when the current log version is already derived.
+optimized,unrelated_history,560,560,project_material_warm_six,10,1,186050,228000,184200,228000,0,0,,,43732992,3362816,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,unrelated_history,560,560,record_retrieval,30,1,100,200,100,200,0,0,,,43732992,3362816,,,Record-id lookup of the original load-1 mass.
+optimized,unrelated_history,560,560,controller_execution,10,1,1268850,1901800,1254400,1901800,0,15625000,,,43732992,3362816,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,unrelated_history,560,560,end_to_end,10,1,1906250,2732300,1835900,2732300,0,15625000,,,43732992,3362816,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,unrelated_history,560,560,index_container_bytes,1,,,,,,,,,,43732992,3362816,44320,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,unrelated_history,560,560,derived_cache_bytes,1,,,,,,,,,,43732992,3362816,80520,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,unrelated_history,5600,5600,construction,1,0,57441000,,57441000,57441000,,,,,45015040,4644864,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,unrelated_history,5600,5600,append,5040,0,6700,12700,5600,454900,,,,,45015040,4644864,,,Every admission in this construction window.
+optimized,unrelated_history,5600,5600,entity_admission,1260,0,6100,11100,5600,69700,,,,,45015040,4644864,,,Entity-record admissions in this window.
+optimized,unrelated_history,5600,5600,property_admission,2520,0,6700,11800,5900,454900,,,,,45015040,4644864,,,Property admissions. Unrelated properties name a just-added entity. Correction properties name load-1.
+optimized,unrelated_history,5600,5600,current_state_derivation,10,1,4736600,9463100,4410400,9463100,0,15625000,,,45015040,4644864,1399,identities,derive_current on a log tuple built outside the timer.
+optimized,unrelated_history,5600,5600,current_state_cache_hit,10,1,200,500,100,500,0,0,,,45015040,4644864,,,Second and later current_state calls at the same log version.
+optimized,unrelated_history,5600,54,historical_prefix_54,10,1,37350,43100,36500,43100,0,0,,,45015040,4644864,,,derive_current on the original observation_order <= 54 prefix.
+optimized,unrelated_history,5600,2800,historical_prefix_half,10,1,2126450,2467000,2024800,2467000,0,15625000,,,45015040,4644864,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,unrelated_history,5600,5600,project_material_cold,10,1,4962900,8747900,4505900,8747900,0,15625000,,,45015040,4644864,,,One material projection after the derived-state cache is dropped.
+optimized,unrelated_history,5600,5600,project_material_warm,10,1,201850,278700,189700,278700,0,0,,,45015040,4644864,,,One material projection when the current log version is already derived.
+optimized,unrelated_history,5600,5600,project_material_warm_six,10,1,1178200,1824100,1061100,1824100,0,15625000,,,45015040,4644864,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,unrelated_history,5600,5600,record_retrieval,30,1,100,300,100,300,0,0,,,45015040,4644864,,,Record-id lookup of the original load-1 mass.
+optimized,unrelated_history,5600,5600,controller_execution,10,1,1208050,2160700,1172700,2160700,0,15625000,,,45015040,4644864,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,unrelated_history,5600,5600,end_to_end,10,1,6719350,11355100,5962900,11355100,7812500,15625000,,,45015040,4644864,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,unrelated_history,5600,5600,index_container_bytes,1,,,,,,,,,,45015040,4644864,572032,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,unrelated_history,5600,5600,derived_cache_bytes,1,,,,,,,,,,45015040,4644864,824680,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,unrelated_history,56000,56000,construction,1,0,1138278000,,1138278000,1138278000,,,,,76656640,36286464,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,unrelated_history,56000,56000,append,50400,0,7300,42100,5800,11597500,,,,,76656640,36286464,,,Every admission in this construction window.
+optimized,unrelated_history,56000,56000,entity_admission,12600,0,7400,12600,5800,400800,,,,,76656640,36286464,,,Entity-record admissions in this window.
+optimized,unrelated_history,56000,56000,property_admission,25200,0,6700,11500,5900,11597500,,,,,76656640,36286464,,,Property admissions. Unrelated properties name a just-added entity. Correction properties name load-1.
+optimized,unrelated_history,56000,56000,current_state_derivation,10,1,94708750,128879700,86953000,128879700,93750000,125000000,,,76656640,36286464,13999,identities,derive_current on a log tuple built outside the timer.
+optimized,unrelated_history,56000,56000,current_state_cache_hit,10,1,150,1100,100,1100,0,0,,,76656640,36286464,,,Second and later current_state calls at the same log version.
+optimized,unrelated_history,56000,54,historical_prefix_54,10,1,36700,44500,36200,44500,0,0,,,76656640,36286464,,,derive_current on the original observation_order <= 54 prefix.
+optimized,unrelated_history,56000,28000,historical_prefix_half,10,1,55792550,59973900,26664800,59973900,46875000,62500000,,,76656640,36286464,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,unrelated_history,56000,56000,project_material_cold,10,1,102961450,128823200,89168400,128823200,101562500,125000000,,,76656640,36286464,,,One material projection after the derived-state cache is dropped.
+optimized,unrelated_history,56000,56000,project_material_warm,10,1,3804200,4511300,3535400,4511300,0,15625000,,,76656640,36286464,,,One material projection when the current log version is already derived.
+optimized,unrelated_history,56000,56000,project_material_warm_six,10,1,23528650,27614400,21362300,27614400,23437500,31250000,,,76656640,36286464,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,unrelated_history,56000,56000,record_retrieval,30,1,200,300,100,400,0,0,,,76656640,36286464,,,Record-id lookup of the original load-1 mass.
+optimized,unrelated_history,56000,56000,controller_execution,10,1,1289300,1485500,1235300,1485500,0,15625000,,,76656640,36286464,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,unrelated_history,56000,56000,end_to_end,10,1,108639750,125546000,92868400,125546000,101562500,125000000,,,76656640,36286464,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,unrelated_history,56000,56000,index_container_bytes,1,,,,,,,,,,76656640,36286464,4705888,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,unrelated_history,56000,56000,derived_cache_bytes,1,,,,,,,,,,76656640,36286464,8143064,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,correction_history,56,56,construction,1,0,1532800,,1532800,1532800,,,19410,25878,92041216,51671040,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,correction_history,56,56,current_state_derivation,10,1,39950,48700,37500,48700,0,0,,,92041216,51671040,13,identities,derive_current on a log tuple built outside the timer.
+optimized,correction_history,56,56,current_state_cache_hit,10,1,200,400,100,400,0,0,,,92041216,51671040,,,Second and later current_state calls at the same log version.
+optimized,correction_history,56,54,historical_prefix_54,10,1,54650,80900,47100,80900,0,0,,,92041216,51671040,,,derive_current on the original observation_order <= 54 prefix.
+optimized,correction_history,56,28,historical_prefix_half,10,1,26750,32600,25800,32600,0,0,,,92041216,51671040,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,correction_history,56,56,project_material_cold,10,1,65750,81400,61000,81400,0,0,,,92041216,51671040,,,One material projection after the derived-state cache is dropped.
+optimized,correction_history,56,56,project_material_warm,10,1,19700,27300,18900,27300,0,0,,,92041216,51671040,,,One material projection when the current log version is already derived.
+optimized,correction_history,56,56,project_material_warm_six,10,1,115800,138700,113900,138700,0,0,,,92041216,51671040,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,correction_history,56,56,record_retrieval,30,1,100,200,100,300,0,0,,,92041216,51671040,,,Record-id lookup of the original load-1 mass.
+optimized,correction_history,56,56,controller_execution,10,1,1256600,1394000,1242800,1394000,0,15625000,,,92041216,51671040,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,correction_history,56,56,end_to_end,10,1,1411300,1907700,1373600,1907700,0,15625000,,,92041216,51671040,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,correction_history,56,56,index_container_bytes,1,,,,,,,,,,92041216,51671040,5776,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,correction_history,56,56,derived_cache_bytes,1,,,,,,,,,,92041216,51671040,8104,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,correction_history,560,560,construction,1,0,18720600,,18720600,18720600,,,272576,323724,64008192,23638016,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,correction_history,560,560,append,504,0,29350,47000,20300,73900,,,,,64008192,23638016,,,Every admission in this construction window.
+optimized,correction_history,560,560,property_admission,252,0,31500,50300,25400,73900,,,,,64008192,23638016,,,Property admissions. Unrelated properties name a just-added entity. Correction properties name load-1.
+optimized,correction_history,560,560,current_state_derivation,10,1,114900,141300,109200,141300,0,0,,,64008192,23638016,13,identities,derive_current on a log tuple built outside the timer.
+optimized,correction_history,560,560,current_state_cache_hit,10,1,200,400,100,400,0,0,,,64008192,23638016,,,Second and later current_state calls at the same log version.
+optimized,correction_history,560,54,historical_prefix_54,10,1,37900,40700,36900,40700,0,0,,,64008192,23638016,,,derive_current on the original observation_order <= 54 prefix.
+optimized,correction_history,560,280,historical_prefix_half,10,1,69750,71400,68800,71400,0,0,,,64008192,23638016,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,correction_history,560,560,project_material_cold,10,1,153750,167000,147700,167000,0,0,,,64008192,23638016,,,One material projection after the derived-state cache is dropped.
+optimized,correction_history,560,560,project_material_warm,10,1,34550,51000,33900,51000,0,0,,,64008192,23638016,,,One material projection when the current log version is already derived.
+optimized,correction_history,560,560,project_material_warm_six,10,1,242550,370900,216100,370900,0,0,,,64008192,23638016,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,correction_history,560,560,record_retrieval,30,1,100,200,100,400,0,0,,,64008192,23638016,,,Record-id lookup of the original load-1 mass.
+optimized,correction_history,560,560,controller_execution,10,1,1257900,1474700,1244400,1474700,0,15625000,,,64008192,23638016,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,correction_history,560,560,end_to_end,10,1,1608950,1811800,1506000,1811800,0,15625000,,,64008192,23638016,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,correction_history,560,560,index_container_bytes,1,,,,,,,,,,64008192,23638016,56000,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,correction_history,560,560,derived_cache_bytes,1,,,,,,,,,,64008192,23638016,12136,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,correction_history,5600,5600,construction,1,0,55918100,,55918100,55918100,,,,,64999424,24629248,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,correction_history,5600,5600,append,5040,0,7400,11700,6000,196200,,,,,64999424,24629248,,,Every admission in this construction window.
+optimized,correction_history,5600,5600,property_admission,2520,0,7300,11300,6800,196200,,,,,64999424,24629248,,,Property admissions. Unrelated properties name a just-added entity. Correction properties name load-1.
+optimized,correction_history,5600,5600,current_state_derivation,10,1,870250,1433700,826700,1433700,0,0,,,64999424,24629248,13,identities,derive_current on a log tuple built outside the timer.
+optimized,correction_history,5600,5600,current_state_cache_hit,10,1,200,700,100,700,0,0,,,64999424,24629248,,,Second and later current_state calls at the same log version.
+optimized,correction_history,5600,54,historical_prefix_54,10,1,37400,39500,36300,39500,0,0,,,64999424,24629248,,,derive_current on the original observation_order <= 54 prefix.
+optimized,correction_history,5600,2800,historical_prefix_half,10,1,536200,692700,431100,692700,0,15625000,,,64999424,24629248,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,correction_history,5600,5600,project_material_cold,10,1,1173500,1510300,1120400,1510300,0,15625000,,,64999424,24629248,,,One material projection after the derived-state cache is dropped.
+optimized,correction_history,5600,5600,project_material_warm,10,1,307350,414200,260500,414200,0,0,,,64999424,24629248,,,One material projection when the current log version is already derived.
+optimized,correction_history,5600,5600,project_material_warm_six,10,1,1665300,2337500,1382100,2337500,0,15625000,,,64999424,24629248,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,correction_history,5600,5600,record_retrieval,30,1,200,300,100,400,0,0,,,64999424,24629248,,,Record-id lookup of the original load-1 mass.
+optimized,correction_history,5600,5600,controller_execution,10,1,1319550,1460600,1236500,1460600,0,15625000,,,64999424,24629248,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,correction_history,5600,5600,end_to_end,10,1,2884550,3372300,2702000,3372300,0,15625000,,,64999424,24629248,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,correction_history,5600,5600,index_container_bytes,1,,,,,,,,,,64999424,24629248,638208,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,correction_history,5600,5600,derived_cache_bytes,1,,,,,,,,,,64999424,24629248,52456,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,correction_history,56000,56000,construction,1,0,1831281100,,1831281100,1831281100,,,,,79790080,39419904,,,One construction window on the indexed store. Traced bytes include records and indexes.
+optimized,correction_history,56000,56000,append,50400,0,13300,48200,6900,13704900,,,,,79790080,39419904,,,Every admission in this construction window.
+optimized,correction_history,56000,56000,property_admission,25200,0,8900,14300,6900,7014700,,,,,79790080,39419904,,,Property admissions. Unrelated properties name a just-added entity. Correction properties name load-1.
+optimized,correction_history,56000,56000,current_state_derivation,10,1,13017000,17272400,12577500,17272400,15625000,15625000,,,79790080,39419904,13,identities,derive_current on a log tuple built outside the timer.
+optimized,correction_history,56000,56000,current_state_cache_hit,10,1,200,1000,100,1000,0,0,,,79790080,39419904,,,Second and later current_state calls at the same log version.
+optimized,correction_history,56000,54,historical_prefix_54,10,1,37800,41100,36100,41100,0,0,,,79790080,39419904,,,derive_current on the original observation_order <= 54 prefix.
+optimized,correction_history,56000,28000,historical_prefix_half,10,1,5613700,7330400,4146900,7330400,0,15625000,,,79790080,39419904,,,derive_current on the first half of the current log. Not the current-state cache.
+optimized,correction_history,56000,56000,project_material_cold,10,1,20662900,22618400,17467800,22618400,15625000,31250000,,,79790080,39419904,,,One material projection after the derived-state cache is dropped.
+optimized,correction_history,56000,56000,project_material_warm,10,1,5585850,8367600,4810000,8367600,0,15625000,,,79790080,39419904,,,One material projection when the current log version is already derived.
+optimized,correction_history,56000,56000,project_material_warm_six,10,1,31962800,35304000,30972300,35304000,31250000,46875000,,,79790080,39419904,6,projections,"Six material projections at one log version, timed as one batch."
+optimized,correction_history,56000,56000,record_retrieval,30,1,150,300,100,300,0,0,,,79790080,39419904,,,Record-id lookup of the original load-1 mass.
+optimized,correction_history,56000,56000,controller_execution,10,1,1297650,1874300,1244600,1874300,0,15625000,,,79790080,39419904,,,"Audit, selection, planning, validation, and execution of two already projected views."
+optimized,correction_history,56000,56000,end_to_end,10,1,27200400,29066100,25468000,29066100,31250000,31250000,,,79790080,39419904,,,"Cold cache, then inventory and material projections share one derivation, then the controller runs."
+optimized,correction_history,56000,56000,index_container_bytes,1,,,,,,,,,,79790080,39419904,6298352,bytes,getsizeof of index containers. Record objects are excluded. This is not process RSS.
+optimized,correction_history,56000,56000,derived_cache_bytes,1,,,,,,,,,,79790080,39419904,455656,bytes,getsizeof of the cached CurrentState graph. Record objects are excluded. The store keeps one version.
+optimized,correction_propagation,56000,56000,correction_append,10,0,567850,939400,143600,939400,,,,,92536832,52166656,,,One further correction of load-1. The original record is not overwritten. Later samples see a slightly longer log.
+optimized,correction_propagation,56000,56000,correction_derive,10,0,13495350,14592900,11761900,14592900,,,,,92536832,52166656,,,"derive_current after that correction, including log materialization. Later samples see a slightly longer log."
+optimized,correction_propagation,56000,56000,correction_project,10,0,19900000,21372700,17767300,21372700,,,,,92536832,52166656,,,Material projection after that correction. The cache misses because the version changed. Later samples see a slightly longer log.
+optimized,correction_propagation,56000,56000,correction_execute,10,0,1385400,1688200,1320500,1688200,,,,,92536832,52166656,,,Controller execution of the cached inventory view and the new material view. Later samples see a slightly longer log.

@@ -23,3 +23,5 @@ Column meanings for `measurements.csv`:
 - `note` — what the row includes, or why a larger size was not run.
 
 A 56-record row is a measurement of the fixture. It is not a scalability result. Rows marked as estimates in `note` were not measured.
+
+`profile_alpha_0_4_pr4.py` measures the indexed store and a paired run of the published v1.8 store. It writes `hardware_pr4.csv` and `measurements_pr4.csv`. It does not modify `hardware.csv` or `measurements.csv`. The `implementation` column is `optimized` or `v1.8_paired`. A paired row was measured again on this machine. It is not a copy of the v1.8 table.

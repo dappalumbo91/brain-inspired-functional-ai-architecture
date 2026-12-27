@@ -641,7 +641,7 @@ def test_package_does_not_import_the_controller_or_open_storage() -> None:
     }
     python_files = sorted(PACKAGE.glob("*.py"))
     # fixture.py is the integration boundary. The store and projection
-    # modules still do not import the controller, and store.py is unchanged.
+    # modules still do not import the controller.
     assert {path.name for path in python_files} == {"__init__.py", "fixture.py", "project.py", "store.py"}
     for path in python_files:
         tree = ast.parse(path.read_text(encoding="utf-8"))

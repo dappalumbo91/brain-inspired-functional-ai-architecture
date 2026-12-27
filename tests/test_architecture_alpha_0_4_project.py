@@ -869,7 +869,7 @@ def test_projection_package_does_not_import_the_controller() -> None:
     package = Path(__file__).resolve().parents[1] / "prototypes" / "architecture_alpha_0_4"
     python_files = sorted(package.glob("*.py"))
     # The integration fixture may call the existing controller. The projection
-    # module does not. store.py remains the PR1 implementation.
+    # module does not. The store does not import the controller.
     assert {path.name for path in python_files} == {"__init__.py", "fixture.py", "project.py", "store.py"}
     for path in python_files:
         tree = ast.parse(path.read_text(encoding="utf-8"))
