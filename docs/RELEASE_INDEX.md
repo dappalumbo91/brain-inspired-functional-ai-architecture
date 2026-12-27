@@ -103,4 +103,19 @@ This index records archive digests that were not inserted into the historical de
 
 ## v1.6
 
-v1.6 is built after this index. Its digest is the sibling `Brain_Inspired_Research_Record_v1.6.sha256` file and the GitHub release body. Inserting that digest into this index, into D-062, or into `docs/RELEASE_MANIFEST_v1.6.md` before the zip closes would change the digest. The E274 comparison is commit `e1f7b0d2f227307aebd84fd4cd90364fec838eb4`. v1.6 records that comparison and the manuscript through E274. It does not rebuild v1.5.
+- Commit: `73776a1e942bddd4bcceedc90e7e3662106ce197`
+- Experiment commit: `e1f7b0d2f227307aebd84fd4cd90364fec838eb4`
+- Archive: `Brain_Inspired_Research_Record_v1.6.zip`
+- SHA-256: `5531b23c426ba92962d7e6ddda8d8caf947a5a90ffe7425b4477eea81c21cde2`
+- Size: 1877784 bytes. Zip entries: 298.
+- Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v1.6
+- This digest was not incorporated into D-062, `docs/RELEASE_NOTES_v1.6.md`, `docs/RELEASE_MANIFEST_v1.6.md`, or the release index that the v1.6 zip contains. Those files stay as published. The archive records E274 and the manuscript through E274. It does not rebuild v1.5. The sidecar asset digest is `bf47b0f9b6315417c27007b5daaaaf84b594bcd5959928e209545ffabb0ce31d` and hashes the sidecar text.
+
+## v1.7
+
+- Commit: `6710fb9a9c3d6e57bf0dc06af4973d0e3303ef0a`
+- Archive: `Brain_Inspired_Research_Record_v1.7.zip`
+- SHA-256: `d1bde5d1932dc3fa8a8d6be6227399b06a925643d1c35084f78caa360fa1a99f`
+- Size: 2026528 bytes. Zip entries: 324.
+- Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v1.7
+- This digest was not incorporated into `docs/RELEASE_NOTES_v1.7.md`, `docs/RELEASE_MANIFEST_v1.7.md`, or the release index that the v1.7 zip contains. Those files stay as published. The archive records the Alpha 0.4 store, projection, and integration fixture, including PR1 and PR2. It does not rebuild v1.6. The sidecar asset digest is `4a0759bbd5c6c77a2b7007fbe7c2268aec001e0b995cb09277bf926e17a6ba25` and hashes the sidecar text.
