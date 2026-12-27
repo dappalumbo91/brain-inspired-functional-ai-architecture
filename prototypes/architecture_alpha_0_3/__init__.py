@@ -24,6 +24,13 @@ from architecture_alpha_0_3.audit import (  # noqa: E402
     normalize_field_name,
 )
 from architecture_alpha_0_3.execute import execute_retained
+from architecture_alpha_0_3.planning import (
+    consider_later_view,
+    execute_plan,
+    plan_views,
+    select_one,
+    validate_plan,
+)
 from architecture_alpha_0_3.registry import retain_approved, retain_frozen_procedures
 
 __all__ = [
@@ -33,8 +40,13 @@ __all__ = [
     "VIEW_FORBIDDEN",
     "ControllerViewError",
     "audit_controller_view",
+    "consider_later_view",
+    "execute_plan",
     "execute_retained",
     "normalize_field_name",
+    "plan_views",
     "retain_approved",
     "retain_frozen_procedures",
+    "select_one",
+    "validate_plan",
 ]

@@ -95,10 +95,15 @@ def test_package_reads_frozen_caps_and_leaves_the_runtime_alone() -> None:
     assert "architecture_alpha_0_3" not in runtime
     assert "architecture_alpha_0_3" not in cli
     imported = set()
+    prescribe_importers = set()
     for source in PACKAGE.glob("*.py"):
-        imported.update(_imported_names(source))
+        names = _imported_names(source)
+        imported.update(names)
+        if "prescribe" in names:
+            prescribe_importers.add(source.name)
     assert "aia_research.runtime" not in imported
-    assert "prescribe" not in imported
+    assert prescribe_importers == {"planning.py"}
+    assert "prescribe" not in _imported_names(PACKAGE / "audit.py")
     assert "audit_view" not in imported
     assert "_walk_keys" not in imported
     assert "generate_case" not in imported
