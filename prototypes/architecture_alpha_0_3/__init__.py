@@ -21,6 +21,7 @@ from architecture_alpha_0_3.audit import (  # noqa: E402
     VIEW_FORBIDDEN,
     ControllerViewError,
     audit_controller_view,
+    normalize_field_name,
 )
 
 __all__ = [
@@ -30,4 +31,5 @@ __all__ = [
     "VIEW_FORBIDDEN",
     "ControllerViewError",
     "audit_controller_view",
+    "normalize_field_name",
 ]
