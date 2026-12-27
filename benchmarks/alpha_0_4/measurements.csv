@@ -1,0 +1,216 @@
+series,target_records,actual_records,operation,samples,warmup,median_wall_ns,p95_wall_ns,min_wall_ns,max_wall_ns,median_cpu_ns,p95_cpu_ns,tracemalloc_current_bytes,tracemalloc_peak_bytes,rss_bytes,rss_delta_from_baseline_bytes,aux_value,aux_unit,note
+process,0,0,interpreter_baseline,1,,,,,,,,,,41979904,0,,,"Resident set after imports and frozen-procedure retention, before any environmental store."
+unrelated_history,56,56,store_construction_window,1,0,1809200,,1809200,1809200,0,,19834,26538,42012672,32768,56,appends,Wall time includes every admission in this growth window and no separate warm-up.
+unrelated_history,56,56,record_append,56,0,25350,33300,19800,51300,0,0,,,42012672,32768,354,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+unrelated_history,56,56,record_retrieval,30,3,200,600,100,1600,0,0,,,42012672,32768,,,Single-record lookup through the store index. The original corrected record stays addressable.
+unrelated_history,56,56,log_materialization,30,3,200,600,100,900,0,0,0,488,42012672,32768,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+unrelated_history,56,56,current_state_derivation,30,3,91000,93700,90300,95800,0,0,120,4264,42012672,32768,13,identities,derive_current on a log tuple built outside the timer.
+unrelated_history,56,56,current_state_from_store,30,3,92550,96600,91700,97900,0,0,,,42012672,32768,,,Includes log materialization plus derive_current.
+unrelated_history,56,56,historical_prefix_derivation,30,3,91900,94600,89500,96800,0,0,120,4224,42012672,32768,,,derive_current on the cached observation_order <= 54 prefix.
+unrelated_history,56,56,historical_prefix_from_store,30,3,94850,195400,88900,264800,0,0,,,42012672,32768,,,"Includes full log materialization, prefix filtering, and derive_current."
+unrelated_history,56,56,project_inventory,30,3,136750,142500,133500,158600,0,0,1584,12838,42012672,32768,,,Public projection of the fixed inventory query.
+unrelated_history,56,56,project_material,30,3,112550,117700,110100,117800,0,0,624,8226,42012672,32768,16,trace_fields,Public projection of the fixed material query.
+unrelated_history,56,56,project_missing,30,3,104000,306800,101000,327200,0,0,,,42012672,32768,,,Projection that keeps an absent mass absent.
+unrelated_history,56,56,project_stale,30,3,110250,117800,108800,124100,0,0,,,42012672,32768,,,Projection of a requirement whose validity label is not current.
+unrelated_history,56,56,project_contradictory,30,3,112950,116800,112000,116900,0,0,,,42012672,32768,,,Projection that names two different known requirement triples.
+unrelated_history,56,56,project_unknown,30,3,109800,113600,108700,113700,0,0,,,42012672,32768,,,Projection that names an unknown requirement triple.
+unrelated_history,56,56,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+unrelated_history,56,56,controller_audit,30,3,83650,86900,82900,132800,0,0,,,42012672,32768,,,Auditor on the projected material view. No scoring.
+unrelated_history,56,56,controller_selection,30,3,86350,91000,85400,91600,0,0,,,42012672,32768,,,Selection on the projected material view. The numeric result is not scored.
+unrelated_history,56,56,controller_plan,30,3,269900,278600,262100,279400,0,0,,,42012672,32768,,,"Plan construction in the fixture order: inventory view, then material view."
+unrelated_history,56,56,controller_validation,30,3,247100,265100,240800,281600,0,0,,,42012672,32768,,,Validation of the already built two-view plan. The procedure is not invoked.
+unrelated_history,56,56,controller_execution,30,3,255850,261800,254100,262500,0,0,,,42012672,32768,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+unrelated_history,56,56,controller_review_supported,30,3,99550,119800,96400,186400,0,0,,,42012672,32768,,,Later-view review for the same capability. This review does not execute.
+unrelated_history,56,56,controller_review_stale,30,3,166150,172700,158700,173900,0,0,,,42012672,32768,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+unrelated_history,56,56,controller_execute_stale_plan,30,3,1600,2700,1600,3000,0,0,,,42012672,32768,,,A one-view stale plan. The controller does not invoke a procedure.
+unrelated_history,56,56,end_to_end,30,3,1541100,1652100,1491200,1653900,0,15625000,1536,16244,42012672,32768,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+unrelated_history,560,56,scale_gate,0,,,,,,,,,,,,11010000,estimated_ns,"Estimate only, made before this size was scanned. Unrelated history uses a quadratic identity-times-record model. Correction history uses a linear record model. Selected scan mode: full."
+unrelated_history,560,560,store_construction_window,1,0,18669300,,18669300,18669300,15625000,,210584,261584,42835968,856064,504,appends,Wall time includes every admission in this growth window and no separate warm-up.
+unrelated_history,560,560,record_append,504,0,28200,46700,17500,118300,0,0,,,42835968,856064,417,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+unrelated_history,560,560,record_retrieval,20,2,100,200,100,200,0,0,,,42835968,856064,,,Single-record lookup through the store index. The original corrected record stays addressable.
+unrelated_history,560,560,log_materialization,20,2,800,900,800,1000,0,0,0,4520,42835968,856064,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+unrelated_history,560,560,current_state_derivation,20,2,5244350,5581200,4944400,5595400,0,15625000,120,34568,42835968,856064,139,identities,derive_current on a log tuple built outside the timer.
+unrelated_history,560,560,current_state_from_store,20,2,5281550,5531300,4967900,6185600,0,15625000,,,42835968,856064,,,Includes log materialization plus derive_current.
+unrelated_history,560,560,historical_prefix_derivation,20,2,88700,92200,87800,93500,0,0,120,4224,42835968,856064,,,derive_current on the cached observation_order <= 54 prefix.
+unrelated_history,560,560,historical_prefix_from_store,20,2,98050,99000,97300,102300,0,0,,,42835968,856064,,,"Includes full log materialization, prefix filtering, and derive_current."
+unrelated_history,560,560,project_inventory,20,2,5275450,5557500,5068700,5869900,0,15625000,1584,53686,42835968,856064,,,Public projection of the fixed inventory query.
+unrelated_history,560,560,project_material,20,2,5196350,5452100,5024900,5734200,0,15625000,624,52344,42835968,856064,16,trace_fields,Public projection of the fixed material query.
+unrelated_history,560,560,project_missing,20,2,5079100,5689800,4821300,5822000,0,15625000,,,42835968,856064,,,Projection that keeps an absent mass absent.
+unrelated_history,560,560,project_stale,20,2,5210500,8468900,5052900,8492800,0,15625000,,,42835968,856064,,,Projection of a requirement whose validity label is not current.
+unrelated_history,560,560,project_contradictory,20,2,5353400,5795900,5187900,5835000,0,15625000,,,42835968,856064,,,Projection that names two different known requirement triples.
+unrelated_history,560,560,project_unknown,20,2,5240450,5618100,4985000,6193700,0,15625000,,,42835968,856064,,,Projection that names an unknown requirement triple.
+unrelated_history,560,560,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+unrelated_history,560,560,controller_audit,20,2,82600,86600,82000,101700,0,0,,,42835968,856064,,,Auditor on the projected material view. No scoring.
+unrelated_history,560,560,controller_selection,20,2,85350,87600,84700,88900,0,0,,,42835968,856064,,,Selection on the projected material view. The numeric result is not scored.
+unrelated_history,560,560,controller_plan,20,2,266300,329000,258300,460200,0,0,,,42835968,856064,,,"Plan construction in the fixture order: inventory view, then material view."
+unrelated_history,560,560,controller_validation,20,2,243950,247100,238000,247800,0,0,,,42835968,856064,,,Validation of the already built two-view plan. The procedure is not invoked.
+unrelated_history,560,560,controller_execution,20,2,251700,258000,246400,273700,0,0,,,42835968,856064,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+unrelated_history,560,560,controller_review_supported,20,2,97200,99800,95600,100500,0,0,,,42835968,856064,,,Later-view review for the same capability. This review does not execute.
+unrelated_history,560,560,controller_review_stale,20,2,171000,218800,164800,237200,0,0,,,42835968,856064,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+unrelated_history,560,560,controller_execute_stale_plan,20,2,1600,1800,1500,2100,0,0,,,42835968,856064,,,A one-view stale plan. The controller does not invoke a procedure.
+unrelated_history,560,560,end_to_end,20,2,11774750,12459600,11407300,12695300,15625000,15625000,1536,60070,42835968,856064,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+unrelated_history,5600,560,scale_gate,0,,,,,,,,,,,,506920000,estimated_ns,"Estimate only, made before this size was scanned. Unrelated history uses a quadratic identity-times-record model. Correction history uses a linear record model. Selected scan mode: full."
+unrelated_history,5600,5600,store_construction_window,1,0,359793000,,359793000,359793000,343750000,,,,45826048,3846144,5040,appends,Wall time includes every admission in this growth window and no separate warm-up.
+unrelated_history,5600,5600,record_append,5040,0,28750,203900,5100,386800,0,0,,,45826048,3846144,,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+unrelated_history,5600,5600,record_retrieval,10,1,200,400,100,400,0,0,,,45826048,3846144,,,Single-record lookup through the store index. The original corrected record stays addressable.
+unrelated_history,5600,5600,log_materialization,10,1,7700,20200,7500,20200,0,0,0,44840,45826048,3846144,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+unrelated_history,5600,5600,current_state_derivation,10,1,540664350,641309700,499407100,641309700,531250000,625000000,96072,579784,45826048,3846144,1399,identities,derive_current on a log tuple built outside the timer.
+unrelated_history,5600,5600,current_state_from_store,10,1,529144100,560369800,495761500,560369800,523437500,562500000,,,45826048,3846144,,,Includes log materialization plus derive_current.
+unrelated_history,5600,5600,historical_prefix_derivation,10,1,148900,167000,135100,167000,0,0,120,4224,45826048,3846144,,,derive_current on the cached observation_order <= 54 prefix.
+unrelated_history,5600,5600,historical_prefix_from_store,10,1,187700,727400,183700,727400,0,0,,,45826048,3846144,,,"Includes full log materialization, prefix filtering, and derive_current."
+unrelated_history,5600,5600,project_inventory,10,1,527884950,536447100,492206600,536447100,500000000,531250000,114728,892736,45826048,3846144,,,Public projection of the fixed inventory query.
+unrelated_history,5600,5600,project_material,10,1,535127700,545806400,514987500,545806400,531250000,546875000,95952,876120,45826048,3846144,16,trace_fields,Public projection of the fixed material query.
+unrelated_history,5600,5600,project_missing,10,1,525736500,540136600,511493600,540136600,515625000,546875000,,,45826048,3846144,,,Projection that keeps an absent mass absent.
+unrelated_history,5600,5600,project_stale,10,1,515767500,573674700,499845000,573674700,515625000,531250000,,,45826048,3846144,,,Projection of a requirement whose validity label is not current.
+unrelated_history,5600,5600,project_contradictory,10,1,510350550,528294900,503426600,528294900,500000000,515625000,,,45826048,3846144,,,Projection that names two different known requirement triples.
+unrelated_history,5600,5600,project_unknown,10,1,518209100,558005300,504931400,558005300,515625000,562500000,,,45826048,3846144,,,Projection that names an unknown requirement triple.
+unrelated_history,5600,5600,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+unrelated_history,5600,5600,controller_audit,10,1,87050,93200,84800,93200,0,0,,,45826048,3846144,,,Auditor on the projected material view. No scoring.
+unrelated_history,5600,5600,controller_selection,10,1,87550,200200,84300,200200,0,0,,,45826048,3846144,,,Selection on the projected material view. The numeric result is not scored.
+unrelated_history,5600,5600,controller_plan,10,1,361900,547400,269100,547400,0,0,,,45826048,3846144,,,"Plan construction in the fixture order: inventory view, then material view."
+unrelated_history,5600,5600,controller_validation,10,1,265950,459200,246800,459200,0,0,,,45826048,3846144,,,Validation of the already built two-view plan. The procedure is not invoked.
+unrelated_history,5600,5600,controller_execution,10,1,279700,506900,271000,506900,0,0,,,45826048,3846144,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+unrelated_history,5600,5600,controller_review_supported,10,1,134650,185000,100700,185000,0,0,,,45826048,3846144,,,Later-view review for the same capability. This review does not execute.
+unrelated_history,5600,5600,controller_review_stale,10,1,310300,434900,176300,434900,0,0,,,45826048,3846144,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+unrelated_history,5600,5600,controller_execute_stale_plan,10,1,2950,6600,2600,6600,0,0,,,45826048,3846144,,,A one-view stale plan. The controller does not invoke a procedure.
+unrelated_history,5600,5600,end_to_end,10,1,1056636600,1089710800,1014400400,1089710800,1015625000,1062500000,97232,979414,45826048,3846144,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+unrelated_history,56000,5600,scale_gate,0,,,,,,,,,,,,51875910000,estimated_ns,"Estimate only, made before this size was scanned. Unrelated history uses a quadratic identity-times-record model. Correction history uses a linear record model. Selected scan mode: once."
+unrelated_history,56000,56000,store_construction_window,1,0,37341389800,,37341389800,37341389800,35671875000,,,,70774784,28794880,50400,appends,Wall time includes every admission in this growth window and no separate warm-up.
+unrelated_history,56000,56000,record_append,50400,0,222150,2410400,5400,9909300,0,0,,,70774784,28794880,,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+unrelated_history,56000,56000,record_retrieval,5,1,200,,100,400,0,,,,71204864,29224960,,,Single-record lookup through the store index. The original corrected record stays addressable.
+unrelated_history,56000,56000,log_materialization,5,1,89500,,88700,159600,0,,0,448040,71204864,29224960,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+unrelated_history,56000,56000,current_state_derivation,1,0,66372841200,,66372841200,66372841200,65625000000,,224368,7426352,71204864,29224960,13999,identities,derive_current on a log tuple built outside the timer.
+unrelated_history,56000,56000,current_state_from_store,1,0,67369238900,,67369238900,67369238900,66281250000,,,,71204864,29224960,,,Includes log materialization plus derive_current.
+unrelated_history,56000,56000,historical_prefix_derivation,1,0,183000,,183000,183000,0,,120,4224,71204864,29224960,,,derive_current on the cached observation_order <= 54 prefix.
+unrelated_history,56000,56000,historical_prefix_from_store,1,0,1538600,,1538600,1538600,0,,,,71204864,29224960,,,"Includes full log materialization, prefix filtering, and derive_current."
+unrelated_history,56000,56000,project_inventory,1,0,64511445900,,64511445900,64511445900,64187500000,,226408,10164032,71204864,29224960,,,Public projection of the fixed inventory query.
+unrelated_history,56000,56000,project_material,1,0,65143071300,,65143071300,65143071300,64828125000,,225600,10164032,71204864,29224960,16,trace_fields,Public projection of the fixed material query.
+unrelated_history,56000,56000,project_missing,1,0,79046120100,,79046120100,79046120100,77640625000,,,,71204864,29224960,,,Projection that keeps an absent mass absent.
+unrelated_history,56000,56000,project_stale,1,0,75994296600,,75994296600,75994296600,74359375000,,,,71204864,29224960,,,Projection of a requirement whose validity label is not current.
+unrelated_history,56000,56000,project_contradictory,1,0,80139221400,,80139221400,80139221400,78578125000,,,,71204864,29224960,,,Projection that names two different known requirement triples.
+unrelated_history,56000,56000,project_unknown,1,0,75807978100,,75807978100,75807978100,73578125000,,,,71204864,29224960,,,Projection that names an unknown requirement triple.
+unrelated_history,56000,56000,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+unrelated_history,56000,56000,controller_audit,5,1,122600,,119600,123700,0,,,,71204864,29224960,,,Auditor on the projected material view. No scoring.
+unrelated_history,56000,56000,controller_selection,5,1,130500,,129600,140000,0,,,,71204864,29224960,,,Selection on the projected material view. The numeric result is not scored.
+unrelated_history,56000,56000,controller_plan,5,1,421600,,413700,423200,0,,,,71204864,29224960,,,"Plan construction in the fixture order: inventory view, then material view."
+unrelated_history,56000,56000,controller_validation,5,1,387200,,381000,401300,0,,,,71204864,29224960,,,Validation of the already built two-view plan. The procedure is not invoked.
+unrelated_history,56000,56000,controller_execution,5,1,411600,,384500,480500,0,,,,71204864,29224960,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+unrelated_history,56000,56000,controller_review_supported,5,1,177900,,175400,181400,0,,,,71204864,29224960,,,Later-view review for the same capability. This review does not execute.
+unrelated_history,56000,56000,controller_review_stale,5,1,292000,,278100,299700,0,,,,71204864,29224960,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+unrelated_history,56000,56000,controller_execute_stale_plan,5,1,3000,,3000,4000,0,,,,71204864,29224960,,,A one-view stale plan. The controller does not invoke a procedure.
+unrelated_history,56000,56000,end_to_end,1,0,155496465100,,155496465100,155496465100,151859375000,,233472,10397518,71204864,29224960,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+correction_history,56,56,store_construction_window,1,0,3399300,,3399300,3399300,0,,19418,26602,55279616,13299712,56,appends,Wall time includes every admission in this growth window and no separate warm-up.
+correction_history,56,56,record_append,56,0,41950,70800,25800,459900,0,0,,,55279616,13299712,346,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+correction_history,56,56,record_retrieval,30,3,200,400,100,400,0,0,,,55279616,13299712,,,Single-record lookup through the store index. The original corrected record stays addressable.
+correction_history,56,56,log_materialization,30,3,300,400,200,23900,0,0,0,488,55279616,13299712,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+correction_history,56,56,current_state_derivation,30,3,97150,157300,95500,157400,0,0,120,4264,55279616,13299712,13,identities,derive_current on a log tuple built outside the timer.
+correction_history,56,56,current_state_from_store,30,3,157400,386500,154200,659000,0,0,,,55279616,13299712,,,Includes log materialization plus derive_current.
+correction_history,56,56,historical_prefix_derivation,30,3,155600,180000,92400,193100,0,0,120,4224,55279616,13299712,,,derive_current on the cached observation_order <= 54 prefix.
+correction_history,56,56,historical_prefix_from_store,30,3,110300,203700,94100,484500,0,0,,,55279616,13299712,,,"Includes full log materialization, prefix filtering, and derive_current."
+correction_history,56,56,project_inventory,30,3,247350,285800,151100,298300,0,0,1584,12838,55279616,13299712,,,Public projection of the fixed inventory query.
+correction_history,56,56,project_material,30,3,121450,149000,115900,175300,0,0,624,8226,55279616,13299712,16,trace_fields,Public projection of the fixed material query.
+correction_history,56,56,project_missing,30,3,108850,224800,106800,458600,0,0,,,55279616,13299712,,,Projection that keeps an absent mass absent.
+correction_history,56,56,project_stale,30,3,118750,126900,113300,130000,0,0,,,55279616,13299712,,,Projection of a requirement whose validity label is not current.
+correction_history,56,56,project_contradictory,30,3,126100,152500,121200,157900,0,0,,,55279616,13299712,,,Projection that names two different known requirement triples.
+correction_history,56,56,project_unknown,30,3,122050,586900,113800,603500,0,0,,,55279616,13299712,,,Projection that names an unknown requirement triple.
+correction_history,56,56,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+correction_history,56,56,controller_audit,30,3,83900,162500,81400,164200,0,0,,,55279616,13299712,,,Auditor on the projected material view. No scoring.
+correction_history,56,56,controller_selection,30,3,85500,140900,84100,160800,0,0,,,55279616,13299712,,,Selection on the projected material view. The numeric result is not scored.
+correction_history,56,56,controller_plan,30,3,273900,505000,258900,587000,0,0,,,55279616,13299712,,,"Plan construction in the fixture order: inventory view, then material view."
+correction_history,56,56,controller_validation,30,3,249350,397200,232400,398700,0,0,,,55279616,13299712,,,Validation of the already built two-view plan. The procedure is not invoked.
+correction_history,56,56,controller_execution,30,3,257600,332100,247400,380700,0,0,,,55279616,13299712,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+correction_history,56,56,controller_review_supported,30,3,100450,136200,97000,142400,0,0,,,55279616,13299712,,,Later-view review for the same capability. This review does not execute.
+correction_history,56,56,controller_review_stale,30,3,172800,186700,160300,190900,0,0,,,55279616,13299712,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+correction_history,56,56,controller_execute_stale_plan,30,3,2100,2900,1600,3100,0,0,,,55279616,13299712,,,A one-view stale plan. The controller does not invoke a procedure.
+correction_history,56,56,end_to_end,30,3,1610100,2054700,1513700,2676600,0,15625000,1536,16244,55279616,13299712,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+correction_history,56,56,correction_append,5,0,33200,,30000,58800,0,,,,55296000,13316096,,,"Appends one correction observation and one replacement mass. The original record is not overwritten. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,56,56,correction_derive,5,0,111400,,102200,188600,0,,,,55296000,13316096,,,"Derives current state after that correction, including log materialization. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,56,56,correction_project,5,0,136600,,127600,158400,0,,,,55296000,13316096,,,"Projects the material query after that correction. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,56,56,correction_execute,5,0,1484300,,1288900,1740900,0,,,,55296000,13316096,,,"Executes the cached inventory view and the new material view. The new sum is not scored inside the timer. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,560,66,scale_gate,0,,,,,,,,,,,,1104727,estimated_ns,"Estimate only, made before this size was scanned. Unrelated history uses a quadratic identity-times-record model. Correction history uses a linear record model. Selected scan mode: full."
+correction_history,560,560,store_construction_window,1,0,17737700,,17737700,17737700,15625000,,204719,258671,55681024,13701120,494,appends,Wall time includes every admission in this growth window and no separate warm-up.
+correction_history,560,560,record_append,494,0,28650,47200,19600,71600,0,0,,,55681024,13701120,414,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+correction_history,560,560,record_retrieval,20,2,200,200,100,300,0,0,,,55681024,13701120,,,Single-record lookup through the store index. The original corrected record stays addressable.
+correction_history,560,560,log_materialization,20,2,800,1000,800,1100,0,0,0,4520,55681024,13701120,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+correction_history,560,560,current_state_derivation,20,2,317200,390900,310800,561200,0,0,120,18648,55681024,13701120,13,identities,derive_current on a log tuple built outside the timer.
+correction_history,560,560,current_state_from_store,20,2,324250,575300,307200,582200,0,0,,,55681024,13701120,,,Includes log materialization plus derive_current.
+correction_history,560,560,historical_prefix_derivation,20,2,94600,140600,93400,146500,0,0,120,4224,55681024,13701120,,,derive_current on the cached observation_order <= 54 prefix.
+correction_history,560,560,historical_prefix_from_store,20,2,104850,107500,100700,112400,0,0,,,55681024,13701120,,,"Includes full log materialization, prefix filtering, and derive_current."
+correction_history,560,560,project_inventory,20,2,402400,527000,381000,543200,0,0,1584,41736,55681024,13701120,,,Public projection of the fixed inventory query.
+correction_history,560,560,project_material,20,2,367650,398200,348300,466200,0,0,624,37516,55681024,13701120,16,trace_fields,Public projection of the fixed material query.
+correction_history,560,560,project_missing,20,2,364400,551200,337100,821800,0,0,,,55681024,13701120,,,Projection that keeps an absent mass absent.
+correction_history,560,560,project_stale,20,2,370250,383400,351700,402300,0,0,,,55681024,13701120,,,Projection of a requirement whose validity label is not current.
+correction_history,560,560,project_contradictory,20,2,389300,689600,374200,707200,0,0,,,55681024,13701120,,,Projection that names two different known requirement triples.
+correction_history,560,560,project_unknown,20,2,371450,625300,344700,656200,0,0,,,55681024,13701120,,,Projection that names an unknown requirement triple.
+correction_history,560,560,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+correction_history,560,560,controller_audit,20,2,82000,86600,81400,87100,0,0,,,55681024,13701120,,,Auditor on the projected material view. No scoring.
+correction_history,560,560,controller_selection,20,2,87850,117700,86700,136100,0,0,,,55681024,13701120,,,Selection on the projected material view. The numeric result is not scored.
+correction_history,560,560,controller_plan,20,2,263200,508800,252300,595200,0,0,,,55681024,13701120,,,"Plan construction in the fixture order: inventory view, then material view."
+correction_history,560,560,controller_validation,20,2,252300,312600,238100,381200,0,0,,,55681024,13701120,,,Validation of the already built two-view plan. The procedure is not invoked.
+correction_history,560,560,controller_execution,20,2,259150,321000,247500,340100,0,0,,,55681024,13701120,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+correction_history,560,560,controller_review_supported,20,2,99850,108400,97100,129200,0,0,,,55681024,13701120,,,Later-view review for the same capability. This review does not execute.
+correction_history,560,560,controller_review_stale,20,2,183700,257100,168400,262900,0,0,,,55681024,13701120,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+correction_history,560,560,controller_execute_stale_plan,20,2,2300,2900,2100,3100,0,0,,,55681024,13701120,,,A one-view stale plan. The controller does not invoke a procedure.
+correction_history,560,560,end_to_end,20,2,2151750,2797800,2016100,3127400,0,15625000,1536,45242,55681024,13701120,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+correction_history,560,560,correction_append,10,0,30100,63400,26800,63400,0,0,,,55767040,13787136,,,"Appends one correction observation and one replacement mass. The original record is not overwritten. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,560,560,correction_derive,10,0,345550,404800,341100,404800,0,0,,,55767040,13787136,,,"Derives current state after that correction, including log materialization. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,560,560,correction_project,10,0,397300,500700,385400,500700,0,0,,,55767040,13787136,,,"Projects the material query after that correction. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,560,560,correction_execute,10,0,1372300,1857100,1253800,1857100,0,15625000,,,55767040,13787136,,,"Executes the cached inventory view and the new material view. The new sum is not scored inside the timer. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,5600,580,scale_gate,0,,,,,,,,,,,,3541517,estimated_ns,"Estimate only, made before this size was scanned. Unrelated history uses a quadratic identity-times-record model. Correction history uses a linear record model. Selected scan mode: full."
+correction_history,5600,5600,store_construction_window,1,0,74958500,,74958500,74958500,46875000,,,,56643584,14663680,5020,appends,Wall time includes every admission in this growth window and no separate warm-up.
+correction_history,5600,5600,record_append,5020,0,7800,13100,5400,196200,0,0,,,56643584,14663680,,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+correction_history,5600,5600,record_retrieval,10,1,200,300,100,300,0,0,,,56655872,14675968,,,Single-record lookup through the store index. The original corrected record stays addressable.
+correction_history,5600,5600,log_materialization,10,1,11100,19400,7400,19400,0,0,0,44840,56655872,14675968,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+correction_history,5600,5600,current_state_derivation,10,1,2732000,3543700,2376200,3543700,0,15625000,120,202880,56655872,14675968,13,identities,derive_current on a log tuple built outside the timer.
+correction_history,5600,5600,current_state_from_store,10,1,2614800,2935700,2457100,2935700,0,15625000,,,56655872,14675968,,,Includes log materialization plus derive_current.
+correction_history,5600,5600,historical_prefix_derivation,10,1,95500,120500,94100,120500,0,0,120,4224,56655872,14675968,,,derive_current on the cached observation_order <= 54 prefix.
+correction_history,5600,5600,historical_prefix_from_store,10,1,186700,195100,176400,195100,0,0,,,56655872,14675968,,,"Includes full log materialization, prefix filtering, and derive_current."
+correction_history,5600,5600,project_inventory,10,1,3096350,3841900,2859300,3841900,0,15625000,1584,470536,56655872,14675968,,,Public projection of the fixed inventory query.
+correction_history,5600,5600,project_material,10,1,2945150,3989800,2686100,3989800,0,15625000,624,466316,56655872,14675968,16,trace_fields,Public projection of the fixed material query.
+correction_history,5600,5600,project_missing,10,1,2739900,3893000,2656400,3893000,0,15625000,,,56655872,14675968,,,Projection that keeps an absent mass absent.
+correction_history,5600,5600,project_stale,10,1,2818350,3834300,2664700,3834300,0,15625000,,,56655872,14675968,,,Projection of a requirement whose validity label is not current.
+correction_history,5600,5600,project_contradictory,10,1,3024850,3508200,2900200,3508200,0,15625000,,,56655872,14675968,,,Projection that names two different known requirement triples.
+correction_history,5600,5600,project_unknown,10,1,3267400,4131400,2814500,4131400,0,15625000,,,56655872,14675968,,,Projection that names an unknown requirement triple.
+correction_history,5600,5600,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+correction_history,5600,5600,controller_audit,10,1,145900,159500,139500,159500,0,0,,,56655872,14675968,,,Auditor on the projected material view. No scoring.
+correction_history,5600,5600,controller_selection,10,1,145400,155100,135900,155100,0,0,,,56655872,14675968,,,Selection on the projected material view. The numeric result is not scored.
+correction_history,5600,5600,controller_plan,10,1,458200,463900,439400,463900,0,15625000,,,56655872,14675968,,,"Plan construction in the fixture order: inventory view, then material view."
+correction_history,5600,5600,controller_validation,10,1,421400,458900,402200,458900,0,0,,,56655872,14675968,,,Validation of the already built two-view plan. The procedure is not invoked.
+correction_history,5600,5600,controller_execution,10,1,254750,379000,252700,379000,0,0,,,56655872,14675968,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+correction_history,5600,5600,controller_review_supported,10,1,97550,108000,95800,108000,0,0,,,56655872,14675968,,,Later-view review for the same capability. This review does not execute.
+correction_history,5600,5600,controller_review_stale,10,1,177050,225000,168000,225000,0,15625000,,,56655872,14675968,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+correction_history,5600,5600,controller_execute_stale_plan,10,1,2950,5300,2100,5300,0,0,,,56655872,14675968,,,A one-view stale plan. The controller does not invoke a procedure.
+correction_history,5600,5600,end_to_end,10,1,8512200,11764500,6974900,11764500,15625000,15625000,3128,474042,56655872,14675968,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+correction_history,5600,5600,correction_append,10,0,35400,48300,30500,48300,0,0,,,56934400,14954496,,,"Appends one correction observation and one replacement mass. The original record is not overwritten. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,5600,5600,correction_derive,10,0,2599950,3358500,2496500,3358500,0,15625000,,,56934400,14954496,,,"Derives current state after that correction, including log materialization. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,5600,5600,correction_project,10,0,2890150,3717100,2740200,3717100,0,15625000,,,56934400,14954496,,,"Projects the material query after that correction. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,5600,5600,correction_execute,10,0,1351650,2096900,1296700,2096900,0,0,,,56934400,14954496,,,"Executes the cached inventory view and the new material view. The new sum is not scored inside the timer. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,56000,5620,scale_gate,0,,,,,,,,,,,,27672170,estimated_ns,"Estimate only, made before this size was scanned. Unrelated history uses a quadratic identity-times-record model. Correction history uses a linear record model. Selected scan mode: full."
+correction_history,56000,56000,store_construction_window,1,0,3181186700,,3181186700,3181186700,484375000,,,,75411456,33431552,50380,appends,Wall time includes every admission in this growth window and no separate warm-up.
+correction_history,56000,56000,record_append,50380,0,8300,13900,5900,9886000,0,0,,,75411456,33431552,,python_bytes_per_append_window,Each sample is one admission while the log grows. There is no warm-up. The aux value divides traced Python bytes by appends when tracing was on.
+correction_history,56000,56000,record_retrieval,5,1,200,,100,500,0,,,,75567104,33587200,,,Single-record lookup through the store index. The original corrected record stays addressable.
+correction_history,56000,56000,log_materialization,5,1,89500,,89000,108000,0,,0,448040,75567104,33587200,,,Copies the full admitted log into a tuple. This is the input to derivation and projection.
+correction_history,56000,56000,current_state_derivation,5,1,31007200,,29102600,32078400,31250000,,120,2811288,75567104,33587200,13,identities,derive_current on a log tuple built outside the timer.
+correction_history,56000,56000,current_state_from_store,5,1,32721400,,29709800,35051200,31250000,,,,75567104,33587200,,,Includes log materialization plus derive_current.
+correction_history,56000,56000,historical_prefix_derivation,5,1,137900,,101600,172400,0,,120,4224,75567104,33587200,,,derive_current on the cached observation_order <= 54 prefix.
+correction_history,56000,56000,historical_prefix_from_store,5,1,1089800,,1038600,1205500,0,,,,75567104,33587200,,,"Includes full log materialization, prefix filtering, and derive_current."
+correction_history,56000,56000,project_inventory,5,1,37265900,,35048400,38699700,31250000,,1584,5449400,75567104,33587200,,,Public projection of the fixed inventory query.
+correction_history,56000,56000,project_material,5,1,37229300,,33970400,37714100,31250000,,624,5445180,75567104,33587200,16,trace_fields,Public projection of the fixed material query.
+correction_history,56000,56000,project_missing,5,1,35643400,,34986900,38444500,31250000,,,,75567104,33587200,,,Projection that keeps an absent mass absent.
+correction_history,56000,56000,project_stale,5,1,38125700,,34521300,43599100,31250000,,,,75567104,33587200,,,Projection of a requirement whose validity label is not current.
+correction_history,56000,56000,project_contradictory,5,1,38593100,,36730400,38946100,31250000,,,,75567104,33587200,,,Projection that names two different known requirement triples.
+correction_history,56000,56000,project_unknown,5,1,35990600,,35135900,40210600,31250000,,,,75567104,33587200,,,Projection that names an unknown requirement triple.
+correction_history,56000,56000,projection_trace_size,1,,,,,,,,,,,,16,cited_record_ids,"Material trace fields=16. This is a size, not a time."
+correction_history,56000,56000,controller_audit,5,1,83500,,82400,90100,0,,,,75567104,33587200,,,Auditor on the projected material view. No scoring.
+correction_history,56000,56000,controller_selection,5,1,92600,,88400,96900,0,,,,75567104,33587200,,,Selection on the projected material view. The numeric result is not scored.
+correction_history,56000,56000,controller_plan,5,1,277900,,277400,280500,0,,,,75567104,33587200,,,"Plan construction in the fixture order: inventory view, then material view."
+correction_history,56000,56000,controller_validation,5,1,266700,,253500,316300,0,,,,75567104,33587200,,,Validation of the already built two-view plan. The procedure is not invoked.
+correction_history,56000,56000,controller_execution,5,1,271000,,263100,283300,0,,,,75567104,33587200,,,Execution of the already built plan. Expected outputs are not compared inside the timer.
+correction_history,56000,56000,controller_review_supported,5,1,106500,,104100,110300,0,,,,75567104,33587200,,,Later-view review for the same capability. This review does not execute.
+correction_history,56000,56000,controller_review_stale,5,1,174100,,170400,180400,0,,,,75567104,33587200,,,"Stale later view. Each sample deep-copies the executed record first, then reviews that copy. The copy keeps invalidation off the retained plan."
+correction_history,56000,56000,controller_execute_stale_plan,5,1,2900,,2500,3500,0,,,,75567104,33587200,,,A one-view stale plan. The controller does not invoke a procedure.
+correction_history,56000,56000,end_to_end,5,1,76689900,,72933900,78013200,78125000,,3128,5452906,75567104,33587200,,,"Project inventory, project material, then audit, select, plan, validate, and execute. No expected-output scoring."
+correction_history,56000,56000,correction_append,10,0,47850,71000,46600,71000,0,0,,,74915840,32935936,,,"Appends one correction observation and one replacement mass. The original record is not overwritten. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,56000,56000,correction_derive,10,0,31562400,34116700,29156400,34116700,31250000,46875000,,,74915840,32935936,,,"Derives current state after that correction, including log materialization. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,56000,56000,correction_project,10,0,36591550,39893400,32839400,39893400,31250000,46875000,,,74915840,32935936,,,"Projects the material query after that correction. Samples advance the same log, so later samples see a slightly longer history."
+correction_history,56000,56000,correction_execute,10,0,1521150,2482200,1339300,2482200,0,0,,,74915840,32935936,,,"Executes the cached inventory view and the new material view. The new sum is not scored inside the timer. Samples advance the same log, so later samples see a slightly longer history."
