@@ -17,6 +17,7 @@ assert SUM_NAME == "threshold:sum:gt:0"
 assert isinstance(FORBIDDEN_KEYS, tuple) and len(FORBIDDEN_KEYS) == 9
 assert Candidate().self_approve is False
 
+from architecture_alpha_0_3.development import check_empty_evidence, retain_without_approval
 from architecture_alpha_0_3.audit import (  # noqa: E402
     VIEW_FORBIDDEN,
     ControllerViewError,
@@ -40,12 +41,14 @@ __all__ = [
     "VIEW_FORBIDDEN",
     "ControllerViewError",
     "audit_controller_view",
+    "check_empty_evidence",
     "consider_later_view",
     "execute_plan",
     "execute_retained",
     "normalize_field_name",
     "plan_views",
     "retain_approved",
+    "retain_without_approval",
     "retain_frozen_procedures",
     "select_one",
     "validate_plan",
