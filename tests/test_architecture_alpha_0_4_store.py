@@ -634,7 +634,9 @@ def test_package_does_not_import_the_controller_or_open_storage() -> None:
     }
     banned_names = {"prescribe", "CognitiveRuntime", "open", "sqlite3"}
     python_files = sorted(PACKAGE.glob("*.py"))
-    assert {path.name for path in python_files} == {"__init__.py", "store.py"}
+    # The projection module is a later file in this package. The store
+    # class still has no projection method, and store.py is unchanged.
+    assert {path.name for path in python_files} == {"__init__.py", "project.py", "store.py"}
     for path in python_files:
         tree = ast.parse(path.read_text(encoding="utf-8"))
         for node in ast.walk(tree):
