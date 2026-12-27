@@ -853,29 +853,49 @@ def test_views_pass_audit_and_carry_no_scorer_or_procedure_fields() -> None:
 
 
 def test_projection_package_does_not_import_the_controller() -> None:
-    banned_modules = {
-        "architecture_alpha",
-        "architecture_alpha_0_3",
-        "aia_research",
+    banned_names = {
+        "prescribe",
+        "CognitiveRuntime",
+        "open",
         "sqlite3",
+        "execute_retained",
+        "environmental_view",
     }
-    banned_names = {"prescribe", "CognitiveRuntime", "open", "sqlite3"}
+    direct_controller = {
+        "architecture_alpha.operation_selection",
+        "architecture_alpha_0_3.fixture",
+        "architecture_alpha_0_3.execute",
+    }
     package = Path(__file__).resolve().parents[1] / "prototypes" / "architecture_alpha_0_4"
     python_files = sorted(package.glob("*.py"))
-    assert {path.name for path in python_files} == {"__init__.py", "project.py", "store.py"}
+    # The integration fixture may call the existing controller. The projection
+    # module does not. store.py remains the PR1 implementation.
+    assert {path.name for path in python_files} == {"__init__.py", "fixture.py", "project.py", "store.py"}
     for path in python_files:
         tree = ast.parse(path.read_text(encoding="utf-8"))
-        for node in ast.walk(tree):
-            if isinstance(node, ast.Import):
-                modules = [alias.name for alias in node.names]
-            elif isinstance(node, ast.ImportFrom):
-                modules = [node.module or ""]
-                assert banned_names.isdisjoint(alias.name for alias in node.names)
-            else:
-                continue
-            for module in modules:
-                assert module.split(".", 1)[0] not in banned_modules
         text = path.read_text(encoding="utf-8")
         assert "sqlite" not in text.casefold()
         assert "CognitiveRuntime" not in text
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                modules = [alias.name for alias in node.names]
+                names: list[str] = []
+            elif isinstance(node, ast.ImportFrom):
+                modules = [node.module or ""]
+                names = [alias.name for alias in node.names]
+            else:
+                continue
+            assert banned_names.isdisjoint(names)
+            for module in modules:
+                root = module.split(".", 1)[0]
+                if path.name == "fixture.py":
+                    assert root not in {"aia_research", "sqlite3"}
+                    assert module not in direct_controller
+                else:
+                    assert root not in {
+                        "architecture_alpha",
+                        "architecture_alpha_0_3",
+                        "aia_research",
+                        "sqlite3",
+                    }
     assert not hasattr(EnvironmentStore, "project_controller_view")

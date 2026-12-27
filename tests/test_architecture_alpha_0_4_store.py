@@ -626,29 +626,48 @@ def test_supersession_chains_keep_every_record() -> None:
 
 
 def test_package_does_not_import_the_controller_or_open_storage() -> None:
-    banned_modules = {
-        "architecture_alpha",
-        "architecture_alpha_0_3",
-        "aia_research",
+    banned_names = {
+        "prescribe",
+        "CognitiveRuntime",
+        "open",
         "sqlite3",
+        "execute_retained",
+        "environmental_view",
     }
-    banned_names = {"prescribe", "CognitiveRuntime", "open", "sqlite3"}
+    direct_controller = {
+        "architecture_alpha.operation_selection",
+        "architecture_alpha_0_3.fixture",
+        "architecture_alpha_0_3.execute",
+    }
     python_files = sorted(PACKAGE.glob("*.py"))
-    # The projection module is a later file in this package. The store
-    # class still has no projection method, and store.py is unchanged.
-    assert {path.name for path in python_files} == {"__init__.py", "project.py", "store.py"}
+    # fixture.py is the integration boundary. The store and projection
+    # modules still do not import the controller, and store.py is unchanged.
+    assert {path.name for path in python_files} == {"__init__.py", "fixture.py", "project.py", "store.py"}
     for path in python_files:
         tree = ast.parse(path.read_text(encoding="utf-8"))
+        text = path.read_text(encoding="utf-8")
+        assert "sqlite" not in text.casefold()
+        assert "CognitiveRuntime" not in text
         for node in ast.walk(tree):
             if isinstance(node, ast.Import):
                 modules = [alias.name for alias in node.names]
+                names: list[str] = []
             elif isinstance(node, ast.ImportFrom):
                 modules = [node.module or ""]
-                assert banned_names.isdisjoint(alias.name for alias in node.names)
+                names = [alias.name for alias in node.names]
             else:
                 continue
+            assert banned_names.isdisjoint(names)
             for module in modules:
-                assert module.split(".", 1)[0] not in banned_modules
-        assert "sqlite" not in path.read_text(encoding="utf-8").casefold()
-        assert "CognitiveRuntime" not in path.read_text(encoding="utf-8")
+                root = module.split(".", 1)[0]
+                if path.name == "fixture.py":
+                    assert root not in {"aia_research", "sqlite3"}
+                    assert module not in direct_controller
+                else:
+                    assert root not in {
+                        "architecture_alpha",
+                        "architecture_alpha_0_3",
+                        "aia_research",
+                        "sqlite3",
+                    }
     assert not hasattr(EnvironmentStore, "project_controller_view")
