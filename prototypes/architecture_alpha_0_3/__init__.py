@@ -23,6 +23,7 @@ from architecture_alpha_0_3.audit import (  # noqa: E402
     audit_controller_view,
     normalize_field_name,
 )
+from architecture_alpha_0_3.execute import execute_retained
 from architecture_alpha_0_3.registry import retain_approved, retain_frozen_procedures
 
 __all__ = [
@@ -32,6 +33,7 @@ __all__ = [
     "VIEW_FORBIDDEN",
     "ControllerViewError",
     "audit_controller_view",
+    "execute_retained",
     "normalize_field_name",
     "retain_approved",
     "retain_frozen_procedures",
