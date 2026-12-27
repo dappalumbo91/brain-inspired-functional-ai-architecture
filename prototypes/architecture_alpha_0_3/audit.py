@@ -16,8 +16,11 @@ inspected so a nested key cannot hide. The view object is not modified.
 
 This function validates the object it is given. It does not prove that
 scorer information is absent from an external variable, shared state,
-another argument, or any other side channel. That boundary belongs to the
-later controller interface.
+another argument, or any other side channel. It is a lexical denylist.
+`ExpectedOperation` stays allowed because it is not an approved spelling
+of a forbidden key. A later controller must build its view from an
+explicit allowed schema. It must not forward an arbitrary dictionary and
+assume these checks have caught every answer-bearing field.
 """
 
 from __future__ import annotations
