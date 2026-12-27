@@ -33,6 +33,7 @@ from architecture_alpha_0_3.planning import (
     validate_plan,
 )
 from architecture_alpha_0_3.registry import retain_approved, retain_frozen_procedures
+from architecture_alpha_0_3.fixture import run_fixed_fixture
 
 __all__ = [
     "COUNT_NAME",
@@ -50,6 +51,7 @@ __all__ = [
     "retain_approved",
     "retain_without_approval",
     "retain_frozen_procedures",
+    "run_fixed_fixture",
     "select_one",
     "validate_plan",
 ]
