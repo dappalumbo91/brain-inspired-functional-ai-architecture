@@ -119,3 +119,12 @@ This index records archive digests that were not inserted into the historical de
 - Size: 2026528 bytes. Zip entries: 324.
 - Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v1.7
 - This digest was not incorporated into `docs/RELEASE_NOTES_v1.7.md`, `docs/RELEASE_MANIFEST_v1.7.md`, or the release index that the v1.7 zip contains. Those files stay as published. The archive records the Alpha 0.4 store, projection, and integration fixture, including PR1 and PR2. It does not rebuild v1.6. The sidecar asset digest is `4a0759bbd5c6c77a2b7007fbe7c2268aec001e0b995cb09277bf926e17a6ba25` and hashes the sidecar text.
+
+## v1.8
+
+- Commit: `e0ed87e992ad822ec1e3fd991df660c2f337942f`
+- Archive: `Brain_Inspired_Research_Record_v1.8.zip`
+- SHA-256: `0aaff231b4a3a2436f52de7c391f08c8792c142206341bf7868cd328a3e62cf1`
+- Size: 2060185 bytes. Zip entries: 332.
+- Release: https://github.com/dappalumbo91/brain-inspired-functional-ai-architecture/releases/tag/v1.8
+- This digest was not incorporated into `docs/RELEASE_NOTES_v1.8.md`, `docs/RELEASE_MANIFEST_v1.8.md`, or the release index that the v1.8 zip contains. Those files stay as published. The archive records the Alpha 0.4 resource characterization. It does not rebuild v1.7. The sidecar asset digest is `8668d71d485b60ed1bd4f1d7df3fb8e59ddf2db8e689369273d900a63a2453d3` and hashes the sidecar text.
